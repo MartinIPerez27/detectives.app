@@ -10,6 +10,7 @@ import ProfilePage from './pages/ProfilePage';
 import CategoryPage from './pages/CategoryPage';
 import HomePage from './pages/HomePage';
 import PlayPage from './pages/PlayPage';
+import RacePage from './pages/RacePage';
 import SettingsPage from './pages/SettingsPage';
 import { useSave } from './store/gameStore';
 
@@ -43,6 +44,7 @@ function Screen() {
   if (page === 'ayuda') return <HelpPage />;
   if (page === 'perfil') return <ProfilePage />;
   if (page === 'diario') return <DailyPage />;
+  if (page === 'contrarreloj') return <RacePage />;
   if (categoryId === CULPRIT.id) {
     if (page === 'c') return <CategoryPage key={CULPRIT.id} category={CULPRIT} />;
     if (page === 'jugar') return <CulpritPage key={hash} id={Number(level)} />;

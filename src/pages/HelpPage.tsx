@@ -8,6 +8,7 @@ const STEPS: [string, string][] = [
   ['Saber del tema', 'Algunas pistas usan lo que sabés de la categoría. Son un atajo: el caso se resuelve igual sin ellas.'],
   ['Los botones', 'El lápiz anota posibilidades, la esponja las borra y la lamparita revela una celda a cambio de monedas.'],
   ['Modo Culpable', 'Desapareció algo. Completá la grilla, leé las declaraciones de los testigos y acusá a una persona. Acusar mal cuesta una vida.'],
+  ['Contrarreloj', 'Casos chicos seguidos. Cada uno resuelto suma tiempo y cada error resta. Al terminar ganás monedas por cada caso.'],
   ['Monedas y racha', 'Cada caso nuevo da monedas. Sin errores hay premio extra, y la racha lo agranda.'],
 ];
 

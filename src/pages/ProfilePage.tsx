@@ -20,6 +20,7 @@ export default function ProfilePage() {
     ['Mejor racha', save.bestStreak],
     ['Tiempo resolviendo', duration(seconds)],
     ['Promedio por caso', duration(solved.length ? Math.round(seconds / solved.length) : 0)],
+    ['Récord contrarreloj', save.raceBest],
     ['Casos del día', Object.keys(save.daily).length],
     ['Días seguidos', dailyStreak(Object.keys(save.daily), today())],
   ];

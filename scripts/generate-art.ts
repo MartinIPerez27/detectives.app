@@ -50,6 +50,7 @@ mkdirSync('public/assets/marcas', { recursive: true });
 // Category tiles and fact pictures use the set's own names.
 ITEMS.detective ??= 'detective';
 ITEMS.calendar ??= 'calendar';
+ITEMS.stopwatch ??= 'stopwatch';
 for (const c of CATEGORIES) {
   ITEMS[c.icon] ??= c.icon;
   for (const f of JSON.parse(readFileSync(`data/facts/${c.id}.json`, 'utf8')) as Fact[]) {

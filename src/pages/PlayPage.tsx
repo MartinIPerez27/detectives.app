@@ -8,6 +8,7 @@ import Modal from '../components/Modal';
 import PuzzleGrid from '../components/PuzzleGrid';
 import ShopModal, { type ShopItem } from '../components/ShopModal';
 import { play } from '../components/SoundManager';
+import { share } from '../components/share';
 import { primary, secondary } from '../components/ui';
 import { CULPRIT, CULPRIT_SEED, mystery } from '../engine/culprit';
 import { LEVELS, PRICES, blockOf } from '../engine/economy';
@@ -39,13 +40,6 @@ export default function PlayPage({ category, id, day, culprit }: { category: Cat
 
 const fingerprint = (level: Level) =>
   [...JSON.stringify([level.solution, level.rows.map((r) => r.values.map((v) => v.id))])].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0, 0);
-
-/** Phone share sheet (WhatsApp and friends); where there is none, copy to the clipboard. */
-function share(text: string) {
-  const url = location.origin + location.pathname;
-  if (navigator.share) navigator.share({ text, url }).catch(() => {});
-  else navigator.clipboard?.writeText(`${text} ${url}`).then(() => alert('Copiado.'), () => {});
-}
 
 function Board({ category, level, day, culprit }: { category: Category; level: Level; day?: string; culprit?: boolean }) {
   const section = culprit ? CULPRIT : category;

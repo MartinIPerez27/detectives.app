@@ -36,10 +36,16 @@ export default function HomePage() {
           <Art name="calendar" size={20} />
           {save.daily[day] ? 'Caso del día resuelto' : `Caso del día: ${dailyCase(day).category.name}`}
         </a>
-        <a href={`#/c/${CULPRIT.id}`} className={`${secondary} mt-3`}>
-          <Art name={CULPRIT.icon} size={20} />
-          Modo Culpable
-        </a>
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          <a href={`#/c/${CULPRIT.id}`} className={secondary}>
+            <Art name={CULPRIT.icon} size={20} />
+            Culpable
+          </a>
+          <a href="#/contrarreloj" className={secondary}>
+            <Art name="stopwatch" size={20} />
+            Contrarreloj
+          </a>
+        </div>
         <a href="#/ayuda" className="mt-1 grid min-h-11 place-items-center text-sm font-bold underline">Cómo se juega</a>
       </div>
       <div className="flex gap-2 overflow-x-auto px-3 py-3">

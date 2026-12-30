@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { START_COINS, THEMES, reward } from '../engine/economy';
+import { RACE_COINS } from '../engine/race';
 
 const KEY = 'detectives_v1';
 
@@ -27,6 +28,8 @@ export interface Save {
   last: string | null;
   /** Solved daily cases by date. */
   daily: Record<string, { seconds: number; perfect: boolean }>;
+  /** Most cases solved in one race against the clock. */
+  raceBest: number;
   /** Face the player chose. */
   avatar: string;
   extraLife: boolean;
@@ -37,7 +40,7 @@ export interface Save {
 }
 
 const fresh = (): Save => ({
-  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null, daily: {}, avatar: '',
+  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null, daily: {}, raceBest: 0, avatar: '',
   extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, sound: true, vibration: true,
 });
 
@@ -130,6 +133,12 @@ export function finishCase(category: string, level: number, p: Progress) {
     },
   });
   return earned;
+}
+
+export function finishRace(solved: number) {
+  const record = solved > state.raceBest;
+  update((s) => ({ raceBest: Math.max(s.raceBest, solved), coins: s.coins + solved * RACE_COINS }));
+  return { record, best: state.raceBest };
 }
 
 export const DAILY_COINS = 100;
