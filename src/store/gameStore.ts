@@ -1,0 +1,113 @@
+import { useSyncExternalStore } from 'react';
+import { START_COINS, THEMES, reward } from '../engine/economy';
+
+const KEY = 'detectives_v1';
+
+export interface Progress {
+  /** "row:value" of every confirmed value. */
+  placed: string[];
+  /** "row:col" -> value ids the player crossed out. */
+  notes: Record<string, string[]>;
+  lives: number;
+  errors: number;
+  seconds: number;
+  /** Restarted after losing: no perfect bonus. */
+  retried: boolean;
+}
+
+export interface Save {
+  v: 1;
+  coins: number;
+  done: Record<string, Record<string, { perfect: boolean; seconds: number }>>;
+  streak: number;
+  bestStreak: number;
+  current: Record<string, Progress>;
+  last: string | null;
+  extraLife: boolean;
+  themes: string[];
+  theme: string;
+  dark: boolean;
+  sound: boolean;
+  vibration: boolean;
+}
+
+const fresh = (): Save => ({
+  v: 1, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null,
+  extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, dark: false, sound: true, vibration: true,
+});
+
+const isObject = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
+
+/** Accepts only our own shape; anything unexpected keeps the default. */
+export function parseSave(text: string): Save | null {
+  try {
+    const raw: unknown = JSON.parse(text);
+    if (!isObject(raw) || raw.v !== 1) return null;
+    const out: Record<string, unknown> = { ...fresh() };
+    for (const [key, def] of Object.entries(out)) {
+      const value = raw[key];
+      if (key === 'last') out[key] = typeof value === 'string' ? value : null;
+      else if (Array.isArray(def)) { if (Array.isArray(value)) out[key] = value.filter((x) => typeof x === 'string'); }
+      else if (isObject(def)) { if (isObject(value)) out[key] = value; }
+      else if (typeof value === typeof def) out[key] = value;
+    }
+    return out as unknown as Save;
+  } catch {
+    return null;
+  }
+}
+
+const read = () => { try { return parseSave(localStorage.getItem(KEY) ?? ''); } catch { return null; } };
+let state: Save = read() ?? fresh();
+const listeners = new Set<() => void>();
+
+export function update(patch: Partial<Save> | ((s: Save) => Partial<Save>)) {
+  state = { ...state, ...(typeof patch === 'function' ? patch(state) : patch) };
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* storage full or blocked: keep playing */ }
+  listeners.forEach((l) => l());
+}
+
+export const getSave = () => state;
+export const useSave = () =>
+  useSyncExternalStore((l) => (listeners.add(l), () => void listeners.delete(l)), getSave);
+
+export const maxLives = (s: Save) => (s.extraLife ? 4 : 3);
+export const newProgress = (retried = false): Progress => ({ placed: [], notes: {}, lives: maxLives(state), errors: 0, seconds: 0, retried });
+
+export function spend(price: number): boolean {
+  if (state.coins < price) return false;
+  update({ coins: state.coins - price });
+  return true;
+}
+
+export function saveProgress(key: string, p: Progress) {
+  update((s) => ({ current: { ...s.current, [key]: p }, last: key }));
+}
+
+/** Records a solved case; coins only the first time. */
+export function finishCase(category: string, level: number, p: Progress) {
+  const key = `${category}:${level}`;
+  const current = { ...state.current };
+  delete current[key];
+  const previous = state.done[category]?.[level];
+  const perfect = p.errors === 0 && !p.retried;
+  const streak = previous ? state.streak : perfect ? state.streak + 1 : 0;
+  const earned = previous ? { lines: [], total: 0 } : reward(level, perfect ? streak : 0);
+  update({
+    current,
+    last: null,
+    streak,
+    bestStreak: Math.max(state.bestStreak, streak),
+    coins: state.coins + earned.total,
+    done: {
+      ...state.done,
+      [category]: {
+        ...state.done[category],
+        [level]: { perfect: perfect || !!previous?.perfect, seconds: Math.min(p.seconds, previous?.seconds ?? Infinity) },
+      },
+    },
+  });
+  return earned;
+}
+
+export const resetSave = () => update(fresh());

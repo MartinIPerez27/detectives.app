@@ -1,0 +1,674 @@
+[
+ {
+  "id": "apple",
+  "name": "Apple",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1970",
+   "rubro": "tecnología"
+  },
+  "triviaHints": [
+   "del logo de la manzana mordida"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "apple"
+  }
+ },
+ {
+  "id": "google",
+  "name": "Google",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1990",
+   "rubro": "internet"
+  },
+  "triviaHints": [
+   "del buscador que nació en Stanford"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "google"
+  }
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1970",
+   "rubro": "software"
+  },
+  "triviaHints": [
+   "que creó Windows"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "M"
+  }
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1990",
+   "rubro": "comercio en línea"
+  },
+  "triviaHints": [
+   "que empezó vendiendo libros por internet"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "netflix",
+  "name": "Netflix",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1990",
+   "rubro": "streaming"
+  },
+  "triviaHints": [
+   "que empezó alquilando DVD por correo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "netflix"
+  }
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "attrs": {
+   "pais": "Suecia",
+   "decada": "2000",
+   "rubro": "música"
+  },
+  "triviaHints": [
+   "de la lista anual \"Wrapped\""
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "spotify"
+  }
+ },
+ {
+  "id": "nike",
+  "name": "Nike",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1960",
+   "rubro": "indumentaria"
+  },
+  "triviaHints": [
+   "del lema \"Just Do It\""
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "nike"
+  }
+ },
+ {
+  "id": "adidas",
+  "name": "Adidas",
+  "attrs": {
+   "pais": "Alemania",
+   "decada": "1940",
+   "rubro": "indumentaria"
+  },
+  "triviaHints": [
+   "de las tres tiras"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "adidas"
+  }
+ },
+ {
+  "id": "puma",
+  "name": "Puma",
+  "attrs": {
+   "pais": "Alemania",
+   "decada": "1940",
+   "rubro": "indumentaria"
+  },
+  "triviaHints": [
+   "fundada por el hermano de Adi Dassler"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "puma"
+  }
+ },
+ {
+  "id": "coca-cola",
+  "name": "Coca-Cola",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1890",
+   "rubro": "bebidas"
+  },
+  "triviaHints": [
+   "de la fórmula secreta creada en Atlanta"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "cocacola"
+  }
+ },
+ {
+  "id": "mcdonald-s",
+  "name": "McDonald's",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1940",
+   "rubro": "comida rápida"
+  },
+  "triviaHints": [
+   "de los arcos dorados"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "mcdonalds"
+  }
+ },
+ {
+  "id": "starbucks",
+  "name": "Starbucks",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1970",
+   "rubro": "cafeterías"
+  },
+  "triviaHints": [
+   "de la sirena de dos colas"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "starbucks"
+  }
+ },
+ {
+  "id": "disney",
+  "name": "Disney",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1920",
+   "rubro": "entretenimiento"
+  },
+  "triviaHints": [
+   "de Mickey Mouse"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "D"
+  }
+ },
+ {
+  "id": "nintendo",
+  "name": "Nintendo",
+  "attrs": {
+   "pais": "Japón",
+   "decada": "1880",
+   "rubro": "videojuegos"
+  },
+  "triviaHints": [
+   "de Mario y Zelda"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "N"
+  }
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation",
+  "attrs": {
+   "pais": "Japón",
+   "decada": "1990",
+   "rubro": "videojuegos"
+  },
+  "triviaHints": [
+   "de la consola de Sony"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "playstation"
+  }
+ },
+ {
+  "id": "sega",
+  "name": "Sega",
+  "attrs": {
+   "pais": "Japón",
+   "decada": "1960",
+   "rubro": "videojuegos"
+  },
+  "triviaHints": [
+   "de Sonic"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "sega"
+  }
+ },
+ {
+  "id": "sony",
+  "name": "Sony",
+  "attrs": {
+   "pais": "Japón",
+   "decada": "1940",
+   "rubro": "electrónica"
+  },
+  "triviaHints": [
+   "que inventó el Walkman"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "sony"
+  }
+ },
+ {
+  "id": "toyota",
+  "name": "Toyota",
+  "attrs": {
+   "pais": "Japón",
+   "decada": "1930",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "del modelo Corolla"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "toyota"
+  }
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung",
+  "attrs": {
+   "pais": "Corea del Sur",
+   "decada": "1930",
+   "rubro": "electrónica"
+  },
+  "triviaHints": [
+   "de los celulares Galaxy"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "samsung"
+  }
+ },
+ {
+  "id": "lg",
+  "name": "LG",
+  "attrs": {
+   "pais": "Corea del Sur",
+   "decada": "1940",
+   "rubro": "electrónica"
+  },
+  "triviaHints": [
+   "del lema \"Life's Good\""
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "lg"
+  }
+ },
+ {
+  "id": "ferrari",
+  "name": "Ferrari",
+  "attrs": {
+   "pais": "Italia",
+   "decada": "1940",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "del cavallino rampante"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "ferrari"
+  }
+ },
+ {
+  "id": "fiat",
+  "name": "Fiat",
+  "attrs": {
+   "pais": "Italia",
+   "decada": "1890",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "de Turín que fabricó el 600"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "fiat"
+  }
+ },
+ {
+  "id": "lamborghini",
+  "name": "Lamborghini",
+  "attrs": {
+   "pais": "Italia",
+   "decada": "1960",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "del logo del toro"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "lamborghini"
+  }
+ },
+ {
+  "id": "ford",
+  "name": "Ford",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1900",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "que fabricó el Modelo T"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "ford"
+  }
+ },
+ {
+  "id": "tesla",
+  "name": "Tesla",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "2000",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "de autos eléctricos que lleva el apellido de un inventor serbio"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "tesla"
+  }
+ },
+ {
+  "id": "volkswagen",
+  "name": "Volkswagen",
+  "attrs": {
+   "pais": "Alemania",
+   "decada": "1930",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "que creó el Escarabajo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "volkswagen"
+  }
+ },
+ {
+  "id": "bmw",
+  "name": "BMW",
+  "attrs": {
+   "pais": "Alemania",
+   "decada": "1910",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "de Baviera con la hélice azul y blanca"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "bmw"
+  }
+ },
+ {
+  "id": "audi",
+  "name": "Audi",
+  "attrs": {
+   "pais": "Alemania",
+   "decada": "1900",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "de los cuatro anillos"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "audi"
+  }
+ },
+ {
+  "id": "renault",
+  "name": "Renault",
+  "attrs": {
+   "pais": "Francia",
+   "decada": "1890",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "del logo del rombo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "renault"
+  }
+ },
+ {
+  "id": "peugeot",
+  "name": "Peugeot",
+  "attrs": {
+   "pais": "Francia",
+   "decada": "1810",
+   "rubro": "automóviles"
+  },
+  "triviaHints": [
+   "del león en el logo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "peugeot"
+  }
+ },
+ {
+  "id": "ikea",
+  "name": "IKEA",
+  "attrs": {
+   "pais": "Suecia",
+   "decada": "1940",
+   "rubro": "muebles"
+  },
+  "triviaHints": [
+   "de los muebles para armar en casa"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "ikea"
+  }
+ },
+ {
+  "id": "h-m",
+  "name": "H&M",
+  "attrs": {
+   "pais": "Suecia",
+   "decada": "1940",
+   "rubro": "indumentaria"
+  },
+  "triviaHints": [
+   "sueca de moda rápida"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "handm"
+  }
+ },
+ {
+  "id": "zara",
+  "name": "Zara",
+  "attrs": {
+   "pais": "España",
+   "decada": "1970",
+   "rubro": "indumentaria"
+  },
+  "triviaHints": [
+   "de Amancio Ortega"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "zara"
+  }
+ },
+ {
+  "id": "lego",
+  "name": "Lego",
+  "attrs": {
+   "pais": "Dinamarca",
+   "decada": "1930",
+   "rubro": "juguetes"
+  },
+  "triviaHints": [
+   "de los ladrillitos encastrables"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "L"
+  }
+ },
+ {
+  "id": "nokia",
+  "name": "Nokia",
+  "attrs": {
+   "pais": "Finlandia",
+   "decada": "1860",
+   "rubro": "telecomunicaciones"
+  },
+  "triviaHints": [
+   "del celular 1100"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "nokia"
+  }
+ },
+ {
+  "id": "huawei",
+  "name": "Huawei",
+  "attrs": {
+   "pais": "China",
+   "decada": "1980",
+   "rubro": "telecomunicaciones"
+  },
+  "triviaHints": [
+   "de Shenzhen que dirige Ren Zhengfei"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "huawei"
+  }
+ },
+ {
+  "id": "xiaomi",
+  "name": "Xiaomi",
+  "attrs": {
+   "pais": "China",
+   "decada": "2010",
+   "rubro": "electrónica"
+  },
+  "triviaHints": [
+   "de los celulares Redmi"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "xiaomi"
+  }
+ },
+ {
+  "id": "mercado-libre",
+  "name": "Mercado Libre",
+  "attrs": {
+   "pais": "Argentina",
+   "decada": "1990",
+   "rubro": "comercio en línea"
+  },
+  "triviaHints": [
+   "del apretón de manos fundada por Marcos Galperin"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "M"
+  }
+ },
+ {
+  "id": "ypf",
+  "name": "YPF",
+  "attrs": {
+   "pais": "Argentina",
+   "decada": "1920",
+   "rubro": "energía"
+  },
+  "triviaHints": [
+   "petrolera que impulsó Enrique Mosconi"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "Y"
+  }
+ },
+ {
+  "id": "arcor",
+  "name": "Arcor",
+  "attrs": {
+   "pais": "Argentina",
+   "decada": "1950",
+   "rubro": "alimentos"
+  },
+  "triviaHints": [
+   "de golosinas nacida en Arroyito"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "intel",
+  "name": "Intel",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1960",
+   "rubro": "semiconductores"
+  },
+  "triviaHints": [
+   "de los procesadores Core"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "intel"
+  }
+ },
+ {
+  "id": "red-bull",
+  "name": "Red Bull",
+  "attrs": {
+   "pais": "Austria",
+   "decada": "1980",
+   "rubro": "bebidas"
+  },
+  "triviaHints": [
+   "de la bebida que \"te da alas\""
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "redbull"
+  }
+ }
+]

@@ -1,0 +1,642 @@
+[
+ {
+  "id": "ar",
+  "name": "Argentina",
+  "attrs": {
+   "capital": "Buenos Aires",
+   "moneda": "peso argentino"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de las cataratas del Iguazú compartidas con Brasil y del tango rioplatense"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "br",
+  "name": "Brasil",
+  "attrs": {
+   "capital": "Brasilia",
+   "moneda": "real"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "del Cristo Redentor de Río"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "pe",
+  "name": "Perú",
+  "attrs": {
+   "capital": "Lima",
+   "moneda": "sol"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de Machu Picchu"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pe"
+  }
+ },
+ {
+  "id": "cl",
+  "name": "Chile",
+  "attrs": {
+   "capital": "Santiago",
+   "moneda": "peso chileno"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de la Isla de Pascua"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cl"
+  }
+ },
+ {
+  "id": "uy",
+  "name": "Uruguay",
+  "attrs": {
+   "capital": "Montevideo",
+   "moneda": "peso uruguayo"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de Colonia del Sacramento"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "uy"
+  }
+ },
+ {
+  "id": "co",
+  "name": "Colombia",
+  "attrs": {
+   "capital": "Bogotá",
+   "moneda": "peso colombiano"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de Cartagena de Indias"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "co"
+  }
+ },
+ {
+  "id": "mx",
+  "name": "México",
+  "attrs": {
+   "capital": "Ciudad de México",
+   "moneda": "peso mexicano"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de Chichén Itzá"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "mx"
+  }
+ },
+ {
+  "id": "cu",
+  "name": "Cuba",
+  "attrs": {
+   "capital": "La Habana",
+   "moneda": "peso cubano"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "del Malecón habanero"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cu"
+  }
+ },
+ {
+  "id": "ca",
+  "name": "Canadá",
+  "attrs": {
+   "capital": "Ottawa",
+   "moneda": "dólar canadiense"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "de la hoja de arce en la bandera"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ca"
+  }
+ },
+ {
+  "id": "us",
+  "name": "Estados Unidos",
+  "attrs": {
+   "capital": "Washington D. C.",
+   "moneda": "dólar estadounidense"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "del Gran Cañón"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "bo",
+  "name": "Bolivia",
+  "attrs": {
+   "capital": "Sucre",
+   "moneda": "boliviano"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "del Salar de Uyuni"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "bo"
+  }
+ },
+ {
+  "id": "py",
+  "name": "Paraguay",
+  "attrs": {
+   "capital": "Asunción",
+   "moneda": "guaraní"
+  },
+  "continent": "América",
+  "triviaHints": [
+   "del guaraní como lengua cooficial"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "py"
+  }
+ },
+ {
+  "id": "es",
+  "name": "España",
+  "attrs": {
+   "capital": "Madrid",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de la Sagrada Familia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "fr",
+  "name": "Francia",
+  "attrs": {
+   "capital": "París",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de la Torre Eiffel"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "it",
+  "name": "Italia",
+  "attrs": {
+   "capital": "Roma",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "del Coliseo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "de",
+  "name": "Alemania",
+  "attrs": {
+   "capital": "Berlín",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de la Puerta de Brandeburgo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "gb",
+  "name": "Reino Unido",
+  "attrs": {
+   "capital": "Londres",
+   "moneda": "libra esterlina"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "del Big Ben"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "pt",
+  "name": "Portugal",
+  "attrs": {
+   "capital": "Lisboa",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "del fado"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pt"
+  }
+ },
+ {
+  "id": "gr",
+  "name": "Grecia",
+  "attrs": {
+   "capital": "Atenas",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "del Partenón"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gr"
+  }
+ },
+ {
+  "id": "no",
+  "name": "Noruega",
+  "attrs": {
+   "capital": "Oslo",
+   "moneda": "corona noruega"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de los fiordos de Bergen"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "no"
+  }
+ },
+ {
+  "id": "se",
+  "name": "Suecia",
+  "attrs": {
+   "capital": "Estocolmo",
+   "moneda": "corona sueca"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de los premios Nobel científicos"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "se"
+  }
+ },
+ {
+  "id": "ch",
+  "name": "Suiza",
+  "attrs": {
+   "capital": "Berna",
+   "moneda": "franco suizo"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "del monte Cervino y los relojes"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ch"
+  }
+ },
+ {
+  "id": "pl",
+  "name": "Polonia",
+  "attrs": {
+   "capital": "Varsovia",
+   "moneda": "zloty"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de Chopin y Copérnico"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pl"
+  }
+ },
+ {
+  "id": "ru",
+  "name": "Rusia",
+  "attrs": {
+   "capital": "Moscú",
+   "moneda": "rublo"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de la Plaza Roja"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ru"
+  }
+ },
+ {
+  "id": "ie",
+  "name": "Irlanda",
+  "attrs": {
+   "capital": "Dublín",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "del Día de San Patricio"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ie"
+  }
+ },
+ {
+  "id": "nl",
+  "name": "Países Bajos",
+  "attrs": {
+   "capital": "Ámsterdam",
+   "moneda": "euro"
+  },
+  "continent": "Europa",
+  "triviaHints": [
+   "de los tulipanes y los canales"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nl"
+  }
+ },
+ {
+  "id": "jp",
+  "name": "Japón",
+  "attrs": {
+   "capital": "Tokio",
+   "moneda": "yen"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "del monte Fuji"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "jp"
+  }
+ },
+ {
+  "id": "cn",
+  "name": "China",
+  "attrs": {
+   "capital": "Pekín",
+   "moneda": "yuan"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "de la Gran Muralla"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cn"
+  }
+ },
+ {
+  "id": "in",
+  "name": "India",
+  "attrs": {
+   "capital": "Nueva Delhi",
+   "moneda": "rupia india"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "del Taj Mahal"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "in"
+  }
+ },
+ {
+  "id": "th",
+  "name": "Tailandia",
+  "attrs": {
+   "capital": "Bangkok",
+   "moneda": "baht"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "que antes se llamaba Siam"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "th"
+  }
+ },
+ {
+  "id": "kr",
+  "name": "Corea del Sur",
+  "attrs": {
+   "capital": "Seúl",
+   "moneda": "won"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "del K-pop"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "kr"
+  }
+ },
+ {
+  "id": "vn",
+  "name": "Vietnam",
+  "attrs": {
+   "capital": "Hanói",
+   "moneda": "dong"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "de la bahía de Ha Long"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "vn"
+  }
+ },
+ {
+  "id": "tr",
+  "name": "Turquía",
+  "attrs": {
+   "capital": "Ankara",
+   "moneda": "lira turca"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "de Capadocia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "tr"
+  }
+ },
+ {
+  "id": "il",
+  "name": "Israel",
+  "attrs": {
+   "capital": "Jerusalén",
+   "moneda": "shéquel"
+  },
+  "continent": "Asia",
+  "triviaHints": [
+   "de Tel Aviv"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "il"
+  }
+ },
+ {
+  "id": "eg",
+  "name": "Egipto",
+  "attrs": {
+   "capital": "El Cairo",
+   "moneda": "libra egipcia"
+  },
+  "continent": "África",
+  "triviaHints": [
+   "de las pirámides de Guiza"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "eg"
+  }
+ },
+ {
+  "id": "ke",
+  "name": "Kenia",
+  "attrs": {
+   "capital": "Nairobi",
+   "moneda": "chelín keniano"
+  },
+  "continent": "África",
+  "triviaHints": [
+   "de la reserva Masái Mara"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ke"
+  }
+ },
+ {
+  "id": "za",
+  "name": "Sudáfrica",
+  "attrs": {
+   "capital": "Pretoria",
+   "moneda": "rand"
+  },
+  "continent": "África",
+  "triviaHints": [
+   "de Nelson Mandela"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "za"
+  }
+ },
+ {
+  "id": "ma",
+  "name": "Marruecos",
+  "attrs": {
+   "capital": "Rabat",
+   "moneda": "dírham marroquí"
+  },
+  "continent": "África",
+  "triviaHints": [
+   "de la ciudad de Marrakech"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ma"
+  }
+ },
+ {
+  "id": "au",
+  "name": "Australia",
+  "attrs": {
+   "capital": "Canberra",
+   "moneda": "dólar australiano"
+  },
+  "continent": "Oceanía",
+  "triviaHints": [
+   "de la Ópera de Sídney"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "au"
+  }
+ },
+ {
+  "id": "nz",
+  "name": "Nueva Zelanda",
+  "attrs": {
+   "capital": "Wellington",
+   "moneda": "dólar neozelandés"
+  },
+  "continent": "Oceanía",
+  "triviaHints": [
+   "de los maoríes"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nz"
+  }
+ }
+]

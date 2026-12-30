@@ -1,0 +1,44 @@
+# Detectives
+
+Puzles de deducción por grillas, en español argentino. PWA sin backend que funciona sin conexión.
+
+Primera versión jugable: Geografía, Mitología y Marcas, 200 casos cada una.
+
+## Publicar en GitHub Pages
+
+1. En GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. Cada push a `main` compila y publica (`.github/workflows/deploy.yml`). Si el primer intento falló porque Pages no estaba activado, en **Actions** elegí el workflow y tocá **Re-run all jobs**.
+3. La dirección es `https://<usuario>.github.io/<repo>/`.
+4. En el celular o la tablet: abrí la dirección en Chrome y elegí **Agregar a pantalla principal**.
+
+## Desarrollo
+
+```bash
+npm ci
+npm run dev             # servidor local
+npm test                # solver y economía
+npm run generate:levels # regenera los casos desde data/facts
+npm run verify:levels   # falla si algún caso no tiene solución única
+npm run build           # chequeo de tipos y build
+```
+
+## Cómo funciona un caso
+
+- Las columnas son posiciones (A a F) y las filas son quién, qué eligió y sus datos.
+- Celda con diagonal: lleva dos personas. Hilo rojo: dos columnas comparten la opción.
+- Las pistas "Saber del tema" son un atajo: todo caso se resuelve sin ellas.
+
+| Casos | Columnas × filas | Se suma |
+| --- | --- | --- |
+| 1 a 20 | 2 × 2 | Pistas directas |
+| 21 a 55 | 3 × 3 | Vecindad |
+| 56 a 105 | 4 × 3 | Celdas compartidas |
+| 106 a 155 | 5 × 4 | Celdas divididas y candados |
+| 156 a 200 | 6 × 4 | Dos de cada una |
+
+## Agregar una categoría
+
+1. `data/facts/<id>.json` con al menos 40 entidades.
+2. Registrarla en `src/engine/categories.ts`.
+3. Definir sus filas y frases en `SPECS` (`scripts/generate-levels.ts`).
+4. `npm run generate:levels && npm run verify:levels`.

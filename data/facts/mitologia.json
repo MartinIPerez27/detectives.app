@@ -1,0 +1,674 @@
+[
+ {
+  "id": "zeus",
+  "name": "Zeus",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "el cielo y el trueno",
+   "simbolo": "rayo"
+  },
+  "triviaHints": [
+   "que destronó a su padre Cronos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "Z"
+  }
+ },
+ {
+  "id": "poseidon",
+  "name": "Poseidón",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "el mar",
+   "simbolo": "tridente"
+  },
+  "triviaHints": [
+   "que persiguió a Odiseo por cegar a Polifemo"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "P"
+  }
+ },
+ {
+  "id": "hades",
+  "name": "Hades",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "el inframundo",
+   "simbolo": "casco de invisibilidad"
+  },
+  "triviaHints": [
+   "que raptó a Perséfone"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "atenea",
+  "name": "Atenea",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "la sabiduría",
+   "simbolo": "lechuza"
+  },
+  "triviaHints": [
+   "que nació de la cabeza de su padre"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "apolo",
+  "name": "Apolo",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "la música y las artes",
+   "simbolo": "lira"
+  },
+  "triviaHints": [
+   "del oráculo de Delfos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "artemisa",
+  "name": "Artemisa",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "la caza",
+   "simbolo": "arco de plata"
+  },
+  "triviaHints": [
+   "hermana melliza de Apolo"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "ares",
+  "name": "Ares",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "la guerra violenta",
+   "simbolo": "lanza"
+  },
+  "triviaHints": [
+   "amante de Afrodita e hijo de Hera"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "afrodita",
+  "name": "Afrodita",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "el amor griego",
+   "simbolo": "paloma"
+  },
+  "triviaHints": [
+   "nacida de la espuma del mar"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "hermes",
+  "name": "Hermes",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "los mensajeros",
+   "simbolo": "sandalias aladas"
+  },
+  "triviaHints": [
+   "que de bebé robó el ganado de Apolo"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "hefesto",
+  "name": "Hefesto",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "la forja",
+   "simbolo": "yunque"
+  },
+  "triviaHints": [
+   "que fabricó las armas de Aquiles"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "demeter",
+  "name": "Deméter",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "las cosechas",
+   "simbolo": "espiga de trigo"
+  },
+  "triviaHints": [
+   "madre de Perséfone"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "D"
+  }
+ },
+ {
+  "id": "dioniso",
+  "name": "Dioniso",
+  "attrs": {
+   "mitologia": "griega",
+   "dominio": "el vino",
+   "simbolo": "tirso"
+  },
+  "triviaHints": [
+   "de las bacantes"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "D"
+  }
+ },
+ {
+  "id": "odin",
+  "name": "Odín",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "la sabiduría rúnica",
+   "simbolo": "lanza Gungnir"
+  },
+  "triviaHints": [
+   "que entregó un ojo para beber del pozo de Mimir"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "O"
+  }
+ },
+ {
+  "id": "thor",
+  "name": "Thor",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "las tormentas",
+   "simbolo": "martillo Mjölnir"
+  },
+  "triviaHints": [
+   "que pelea con la serpiente Jörmungandr"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "T"
+  }
+ },
+ {
+  "id": "loki",
+  "name": "Loki",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "el engaño",
+   "simbolo": "red de pesca"
+  },
+  "triviaHints": [
+   "padre del lobo Fenrir"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "L"
+  }
+ },
+ {
+  "id": "freyja",
+  "name": "Freyja",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "la fertilidad y el amor",
+   "simbolo": "collar Brisingamen"
+  },
+  "triviaHints": [
+   "del carro tirado por gatos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "F"
+  }
+ },
+ {
+  "id": "heimdall",
+  "name": "Heimdall",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "la vigilancia",
+   "simbolo": "cuerno Gjallarhorn"
+  },
+  "triviaHints": [
+   "que cuida el puente Bifröst"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "tyr",
+  "name": "Tyr",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "la justicia guerrera",
+   "simbolo": "mano perdida"
+  },
+  "triviaHints": [
+   "al que Fenrir le arrancó una mano"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "T"
+  }
+ },
+ {
+  "id": "hela",
+  "name": "Hela",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "el reino de los muertos nórdico",
+   "simbolo": "rostro mitad vivo y mitad muerto"
+  },
+  "triviaHints": [
+   "hija de Loki que gobierna Helheim"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "balder",
+  "name": "Balder",
+  "attrs": {
+   "mitologia": "nórdica",
+   "dominio": "la luz y la belleza",
+   "simbolo": "muérdago"
+  },
+  "triviaHints": [
+   "que murió por una rama de muérdago"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "B"
+  }
+ },
+ {
+  "id": "ra",
+  "name": "Ra",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "el sol",
+   "simbolo": "disco solar"
+  },
+  "triviaHints": [
+   "que cada noche combate a la serpiente Apofis"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "R"
+  }
+ },
+ {
+  "id": "osiris",
+  "name": "Osiris",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "la resurrección",
+   "simbolo": "cayado y mayal"
+  },
+  "triviaHints": [
+   "al que su hermano Seth descuartizó"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "O"
+  }
+ },
+ {
+  "id": "isis",
+  "name": "Isis",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "la magia",
+   "simbolo": "trono sobre la cabeza"
+  },
+  "triviaHints": [
+   "que reunió los restos de su esposo Osiris"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "I"
+  }
+ },
+ {
+  "id": "anubis",
+  "name": "Anubis",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "la momificación",
+   "simbolo": "cabeza de chacal"
+  },
+  "triviaHints": [
+   "que pesa el corazón de los difuntos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "horus",
+  "name": "Horus",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "la realeza",
+   "simbolo": "ojo udjat"
+  },
+  "triviaHints": [
+   "con cabeza de halcón hijo de Isis"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "seth",
+  "name": "Seth",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "el caos y el desierto",
+   "simbolo": "cetro was"
+  },
+  "triviaHints": [
+   "que asesinó a Osiris"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "S"
+  }
+ },
+ {
+  "id": "thot",
+  "name": "Thot",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "la escritura",
+   "simbolo": "cabeza de ibis"
+  },
+  "triviaHints": [
+   "al que se atribuye la invención de los jeroglíficos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "T"
+  }
+ },
+ {
+  "id": "bastet",
+  "name": "Bastet",
+  "attrs": {
+   "mitologia": "egipcia",
+   "dominio": "el hogar y los gatos",
+   "simbolo": "sistro"
+  },
+  "triviaHints": [
+   "venerada en la ciudad de Bubastis"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "B"
+  }
+ },
+ {
+  "id": "quetzalcoatl",
+  "name": "Quetzalcóatl",
+  "attrs": {
+   "mitologia": "azteca",
+   "dominio": "el viento",
+   "simbolo": "serpiente emplumada"
+  },
+  "triviaHints": [
+   "que según el mito se fue al mar y prometió volver"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "Q"
+  }
+ },
+ {
+  "id": "huitzilopochtli",
+  "name": "Huitzilopochtli",
+  "attrs": {
+   "mitologia": "azteca",
+   "dominio": "la guerra mexica",
+   "simbolo": "colibrí"
+  },
+  "triviaHints": [
+   "que guio a los mexicas hasta Tenochtitlán"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "H"
+  }
+ },
+ {
+  "id": "tlaloc",
+  "name": "Tláloc",
+  "attrs": {
+   "mitologia": "azteca",
+   "dominio": "la lluvia",
+   "simbolo": "anteojeras y colmillos"
+  },
+  "triviaHints": [
+   "que compartía el Templo Mayor con el dios de la guerra"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "T"
+  }
+ },
+ {
+  "id": "tezcatlipoca",
+  "name": "Tezcatlipoca",
+  "attrs": {
+   "mitologia": "azteca",
+   "dominio": "la noche",
+   "simbolo": "espejo humeante"
+  },
+  "triviaHints": [
+   "rival de la serpiente emplumada"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "T"
+  }
+ },
+ {
+  "id": "inti",
+  "name": "Inti",
+  "attrs": {
+   "mitologia": "inca",
+   "dominio": "el sol andino",
+   "simbolo": "máscara de oro"
+  },
+  "triviaHints": [
+   "honrado en el Inti Raymi"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "I"
+  }
+ },
+ {
+  "id": "viracocha",
+  "name": "Viracocha",
+  "attrs": {
+   "mitologia": "inca",
+   "dominio": "la creación andina",
+   "simbolo": "dos varas"
+  },
+  "triviaHints": [
+   "creador que emergió del lago Titicaca"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "V"
+  }
+ },
+ {
+  "id": "pachamama",
+  "name": "Pachamama",
+  "attrs": {
+   "mitologia": "andina",
+   "dominio": "la tierra",
+   "simbolo": "ofrenda enterrada"
+  },
+  "triviaHints": [
+   "a la que se le convida cada primero de agosto"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "P"
+  }
+ },
+ {
+  "id": "shiva",
+  "name": "Shiva",
+  "attrs": {
+   "mitologia": "hindú",
+   "dominio": "la destrucción y renovación",
+   "simbolo": "tercer ojo"
+  },
+  "triviaHints": [
+   "que baila la danza cósmica"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "S"
+  }
+ },
+ {
+  "id": "vishnu",
+  "name": "Vishnu",
+  "attrs": {
+   "mitologia": "hindú",
+   "dominio": "la preservación",
+   "simbolo": "disco Sudarshana"
+  },
+  "triviaHints": [
+   "que encarnó como Krishna"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "V"
+  }
+ },
+ {
+  "id": "ganesha",
+  "name": "Ganesha",
+  "attrs": {
+   "mitologia": "hindú",
+   "dominio": "los comienzos",
+   "simbolo": "cabeza de elefante"
+  },
+  "triviaHints": [
+   "que remueve los obstáculos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "G"
+  }
+ },
+ {
+  "id": "amaterasu",
+  "name": "Amaterasu",
+  "attrs": {
+   "mitologia": "japonesa",
+   "dominio": "el sol japonés",
+   "simbolo": "espejo sagrado"
+  },
+  "triviaHints": [
+   "que se escondió en una cueva y dejó al mundo a oscuras"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  }
+ },
+ {
+  "id": "susanoo",
+  "name": "Susanoo",
+  "attrs": {
+   "mitologia": "japonesa",
+   "dominio": "las tempestades",
+   "simbolo": "espada Kusanagi"
+  },
+  "triviaHints": [
+   "que venció a la serpiente de ocho cabezas"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "S"
+  }
+ },
+ {
+  "id": "morrigan",
+  "name": "Morrigan",
+  "attrs": {
+   "mitologia": "celta",
+   "dominio": "el destino en la batalla",
+   "simbolo": "cuervo"
+  },
+  "triviaHints": [
+   "que acosó al héroe Cú Chulainn"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "M"
+  }
+ },
+ {
+  "id": "dagda",
+  "name": "Dagda",
+  "attrs": {
+   "mitologia": "celta",
+   "dominio": "la abundancia",
+   "simbolo": "caldero"
+  },
+  "triviaHints": [
+   "padre de Brigid"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "D"
+  }
+ }
+]
