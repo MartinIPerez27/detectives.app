@@ -2,7 +2,7 @@
 
 Puzles de deducción por grillas, en español argentino. PWA sin backend que funciona sin conexión.
 
-15 categorías con 200 casos cada una (3000 en total).
+19 categorías con 1000 casos cada una (19.000 en total). Cada caso se genera en el dispositivo al abrirlo: el mismo número sale siempre igual.
 
 ## Publicar en GitHub Pages
 
@@ -18,7 +18,6 @@ npm ci
 npm run dev             # servidor local
 npm test                # solver y economía
 npm run generate:art    # personajes e íconos
-npm run generate:levels # regenera los casos desde data/facts
 npm run verify:levels   # falla si algún caso no tiene solución única
 npm run build           # chequeo de tipos y build
 ```
@@ -31,21 +30,23 @@ npm run build           # chequeo de tipos y build
 
 | Casos | Columnas × filas | Se suma |
 | --- | --- | --- |
-| 1 a 20 | 2 × 2 | Pistas directas |
-| 21 a 55 | 3 × 3 | Vecindad |
-| 56 a 105 | 4 × 3 | Celdas compartidas |
-| 106 a 155 | 5 × 4 | Celdas divididas y candados |
-| 156 a 200 | 6 × 4 | Dos de cada una |
+| 1 a 200 | 2 × 2 | Pistas directas |
+| 201 a 400 | 3 × 3 | Vecindad |
+| 401 a 600 | 4 × 3 | Celdas compartidas |
+| 601 a 800 | 5 × 4 | Celdas divididas y candados |
+| 801 a 1000 | 6 × 4 | Dos de cada una |
 
 ## Agregar una categoría
 
 1. `data/facts/<id>.json` con al menos 40 entidades.
 2. Registrarla en `src/engine/categories.ts`.
-3. Definir sus frases en `SPECS` (`scripts/generate-levels.ts`).
-4. `npm run generate:levels && npm run verify:levels`.
+3. Definir sus frases en `SPECS` (`src/engine/generator.ts`).
+4. `npm run generate:art && npm run verify:levels`.
 
 ## Créditos de arte
 
 - Personajes: [Open Peeps](https://www.openpeeps.com/) de Pablo Stanley (CC0), vía DiceBear.
 - Objetos: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) de Microsoft (MIT).
 - Tipografía: Baloo 2 (SIL OFL). Logos: Simple Icons y Wikimedia Commons (las marcas son de sus dueños). Datos cotejados con Wikipedia en español. Banderas: flag-icons.
+
+Escudos de clubes, equipos y escuderías: tomados de los artículos de Wikipedia en inglés. Son marcas registradas de sus dueños y se usan solo para identificarlos en este juego gratuito; si el titular lo pide, se retiran.

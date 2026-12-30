@@ -1,16 +1,12 @@
-import type { Level } from '../types';
+import type { Fact, Level } from '../types';
+import { buildLevel } from './generator';
 
-const cache = new Map<string, Promise<Level[]>>();
+// One chunk per bank; the service worker precaches them all.
+const banks = import.meta.glob<Fact[]>('../../data/facts/*.json', { import: 'default' });
 
-export function loadLevels(category: string): Promise<Level[]> {
-  let p = cache.get(category);
-  if (!p) {
-    p = fetch(`${import.meta.env.BASE_URL}levels/${category}.json`).then((r) => {
-      if (!r.ok) throw new Error(String(r.status));
-      return r.json();
-    });
-    p.catch(() => cache.delete(category));
-    cache.set(category, p);
-  }
-  return p;
+export async function loadLevel(category: string, id: number): Promise<Level> {
+  const facts = await banks[`../../data/facts/${category}.json`]();
+  // Let "Abriendo expediente" paint before the solver takes the thread.
+  await new Promise((done) => setTimeout(done, 30));
+  return buildLevel(category, facts, id);
 }

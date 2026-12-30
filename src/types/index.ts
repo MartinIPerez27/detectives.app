@@ -5,6 +5,10 @@ export type Visual =
 export interface Fact {
   id: string;
   name: string;
+  /** Kind of thing within a category (club, jugador...). */
+  kind?: string;
+  /** A case never shows two entities of the same group. */
+  group?: string;
   attrs: Record<string, string>;
   triviaHints: string[];
   visual: Visual;

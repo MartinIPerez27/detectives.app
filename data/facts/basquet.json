@@ -1,0 +1,996 @@
+[
+ {
+  "id": "los-angeles-lakers",
+  "name": "Los Angeles Lakers",
+  "kind": "equipo",
+  "group": "LA",
+  "attrs": {},
+  "triviaHints": [
+   "de camiseta púrpura y oro"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/los-angeles-lakers.png"
+  }
+ },
+ {
+  "id": "boston-celtics",
+  "name": "Boston Celtics",
+  "kind": "equipo",
+  "group": "Boston",
+  "attrs": {},
+  "triviaHints": [
+   "del parquet del Garden y el trébol"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/boston-celtics.png"
+  }
+ },
+ {
+  "id": "chicago-bulls",
+  "name": "Chicago Bulls",
+  "kind": "equipo",
+  "group": "Chicago",
+  "attrs": {},
+  "triviaHints": [
+   "donde brilló Michael Jordan"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/chicago-bulls.png"
+  }
+ },
+ {
+  "id": "golden-state-warriors",
+  "name": "Golden State Warriors",
+  "kind": "equipo",
+  "group": "San Francisco",
+  "attrs": {},
+  "triviaHints": [
+   "de los Splash Brothers"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/golden-state-warriors.png"
+  }
+ },
+ {
+  "id": "san-antonio-spurs",
+  "name": "San Antonio Spurs",
+  "kind": "equipo",
+  "group": "San Antonio",
+  "attrs": {},
+  "triviaHints": [
+   "donde jugó Manu Ginóbili"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/san-antonio-spurs.png"
+  }
+ },
+ {
+  "id": "miami-heat",
+  "name": "Miami Heat",
+  "kind": "equipo",
+  "group": "Miami",
+  "attrs": {},
+  "triviaHints": [
+   "campeón con Wade en 2006"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/miami-heat.png"
+  }
+ },
+ {
+  "id": "new-york-knicks",
+  "name": "New York Knicks",
+  "kind": "equipo",
+  "group": "Nueva York",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Madison Square Garden"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/new-york-knicks.png"
+  }
+ },
+ {
+  "id": "brooklyn-nets",
+  "name": "Brooklyn Nets",
+  "kind": "equipo",
+  "group": "Brooklyn",
+  "attrs": {},
+  "triviaHints": [
+   "de camiseta blanca y negra en Brooklyn"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/brooklyn-nets.png"
+  }
+ },
+ {
+  "id": "philadelphia-76ers",
+  "name": "Philadelphia 76ers",
+  "kind": "equipo",
+  "group": "Filadelfia",
+  "attrs": {},
+  "triviaHints": [
+   "donde jugó Allen Iverson"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/philadelphia-76ers.png"
+  }
+ },
+ {
+  "id": "toronto-raptors",
+  "name": "Toronto Raptors",
+  "kind": "equipo",
+  "group": "Toronto",
+  "attrs": {},
+  "triviaHints": [
+   "único equipo canadiense de la liga"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/toronto-raptors.png"
+  }
+ },
+ {
+  "id": "milwaukee-bucks",
+  "name": "Milwaukee Bucks",
+  "kind": "equipo",
+  "group": "Milwaukee",
+  "attrs": {},
+  "triviaHints": [
+   "campeón con Antetokounmpo en 2021"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/milwaukee-bucks.png"
+  }
+ },
+ {
+  "id": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers",
+  "kind": "equipo",
+  "group": "Cleveland",
+  "attrs": {},
+  "triviaHints": [
+   "campeón en 2016 remontando un 1-3"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/cleveland-cavaliers.png"
+  }
+ },
+ {
+  "id": "detroit-pistons",
+  "name": "Detroit Pistons",
+  "kind": "equipo",
+  "group": "Detroit",
+  "attrs": {},
+  "triviaHints": [
+   "de los Bad Boys"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/detroit-pistons.png"
+  }
+ },
+ {
+  "id": "indiana-pacers",
+  "name": "Indiana Pacers",
+  "kind": "equipo",
+  "group": "Indianápolis",
+  "attrs": {},
+  "triviaHints": [
+   "donde jugó Reggie Miller"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/indiana-pacers.png"
+  }
+ },
+ {
+  "id": "atlanta-hawks",
+  "name": "Atlanta Hawks",
+  "kind": "equipo",
+  "group": "Atlanta",
+  "attrs": {},
+  "triviaHints": [
+   "donde volaba Dominique Wilkins"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/atlanta-hawks.png"
+  }
+ },
+ {
+  "id": "charlotte-hornets",
+  "name": "Charlotte Hornets",
+  "kind": "equipo",
+  "group": "Charlotte",
+  "attrs": {},
+  "triviaHints": [
+   "del logo de la avispa"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/charlotte-hornets.png"
+  }
+ },
+ {
+  "id": "orlando-magic",
+  "name": "Orlando Magic",
+  "kind": "equipo",
+  "group": "Orlando",
+  "attrs": {},
+  "triviaHints": [
+   "donde debutó Shaquille O'Neal"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/orlando-magic.png"
+  }
+ },
+ {
+  "id": "washington-wizards",
+  "name": "Washington Wizards",
+  "kind": "equipo",
+  "group": "Washington",
+  "attrs": {},
+  "triviaHints": [
+   "de la capital estadounidense"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/washington-wizards.png"
+  }
+ },
+ {
+  "id": "dallas-mavericks",
+  "name": "Dallas Mavericks",
+  "kind": "equipo",
+  "group": "Dallas",
+  "attrs": {},
+  "triviaHints": [
+   "campeón con Nowitzki en 2011"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/dallas-mavericks.png"
+  }
+ },
+ {
+  "id": "houston-rockets",
+  "name": "Houston Rockets",
+  "kind": "equipo",
+  "group": "Houston",
+  "attrs": {},
+  "triviaHints": [
+   "bicampeón con Olajuwon"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/houston-rockets.png"
+  }
+ },
+ {
+  "id": "memphis-grizzlies",
+  "name": "Memphis Grizzlies",
+  "kind": "equipo",
+  "group": "Memphis",
+  "attrs": {},
+  "triviaHints": [
+   "del logo del oso pardo"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/memphis-grizzlies.png"
+  }
+ },
+ {
+  "id": "new-orleans-pelicans",
+  "name": "New Orleans Pelicans",
+  "kind": "equipo",
+  "group": "Nueva Orleans",
+  "attrs": {},
+  "triviaHints": [
+   "del pelícano"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/new-orleans-pelicans.png"
+  }
+ },
+ {
+  "id": "denver-nuggets",
+  "name": "Denver Nuggets",
+  "kind": "equipo",
+  "group": "Denver",
+  "attrs": {},
+  "triviaHints": [
+   "campeón con Jokić en 2023"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/denver-nuggets.png"
+  }
+ },
+ {
+  "id": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves",
+  "kind": "equipo",
+  "group": "Minneapolis",
+  "attrs": {},
+  "triviaHints": [
+   "donde debutó Kevin Garnett"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/minnesota-timberwolves.png"
+  }
+ },
+ {
+  "id": "oklahoma-city-thunder",
+  "name": "Oklahoma City Thunder",
+  "kind": "equipo",
+  "group": "Oklahoma",
+  "attrs": {},
+  "triviaHints": [
+   "heredero de los SuperSonics"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/oklahoma-city-thunder.png"
+  }
+ },
+ {
+  "id": "portland-trail-blazers",
+  "name": "Portland Trail Blazers",
+  "kind": "equipo",
+  "group": "Portland",
+  "attrs": {},
+  "triviaHints": [
+   "campeón en 1977 con Bill Walton"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/portland-trail-blazers.png"
+  }
+ },
+ {
+  "id": "utah-jazz",
+  "name": "Utah Jazz",
+  "kind": "equipo",
+  "group": "Salt Lake City",
+  "attrs": {},
+  "triviaHints": [
+   "de la dupla Stockton y Malone"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/utah-jazz.png"
+  }
+ },
+ {
+  "id": "phoenix-suns",
+  "name": "Phoenix Suns",
+  "kind": "equipo",
+  "group": "Phoenix",
+  "attrs": {},
+  "triviaHints": [
+   "finalista con Barkley en 1993"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/phoenix-suns.png"
+  }
+ },
+ {
+  "id": "sacramento-kings",
+  "name": "Sacramento Kings",
+  "kind": "equipo",
+  "group": "Sacramento",
+  "attrs": {},
+  "triviaHints": [
+   "de camiseta violeta en Sacramento"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/sacramento-kings.png"
+  }
+ },
+ {
+  "id": "los-angeles-clippers",
+  "name": "Los Angeles Clippers",
+  "kind": "equipo",
+  "group": "Los Ángeles Clippers",
+  "attrs": {},
+  "triviaHints": [
+   "que comparte ciudad con los Lakers"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/los-angeles-clippers.png"
+  }
+ },
+ {
+  "id": "michael-jordan",
+  "name": "Michael Jordan",
+  "kind": "jugador",
+  "group": "Chicago",
+  "attrs": {},
+  "triviaHints": [
+   "de los seis anillos con Chicago"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "scottie-pippen",
+  "name": "Scottie Pippen",
+  "kind": "jugador",
+  "group": "Chicago",
+  "attrs": {},
+  "triviaHints": [
+   "el ladero de Jordan en los Bulls"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "lebron-james",
+  "name": "LeBron James",
+  "kind": "jugador",
+  "group": "Cleveland",
+  "attrs": {},
+  "triviaHints": [
+   "máximo anotador histórico de la liga"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "kobe-bryant",
+  "name": "Kobe Bryant",
+  "kind": "jugador",
+  "group": "Lakers",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo 81 puntos en un partido"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "magic-johnson",
+  "name": "Magic Johnson",
+  "kind": "jugador",
+  "group": "Lakers",
+  "attrs": {},
+  "triviaHints": [
+   "del Showtime de los 80"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "larry-bird",
+  "name": "Larry Bird",
+  "kind": "jugador",
+  "group": "Boston",
+  "attrs": {},
+  "triviaHints": [
+   "rival eterno de Magic"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "bill-russell",
+  "name": "Bill Russell",
+  "kind": "jugador",
+  "group": "Boston",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó once anillos"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "kareem-abdul-jabbar",
+  "name": "Kareem Abdul-Jabbar",
+  "kind": "jugador",
+  "group": "Milwaukee",
+  "attrs": {},
+  "triviaHints": [
+   "del gancho del cielo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "wilt-chamberlain",
+  "name": "Wilt Chamberlain",
+  "kind": "jugador",
+  "group": "Filadelfia",
+  "attrs": {},
+  "triviaHints": [
+   "que anotó 100 puntos en un partido"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "shaquille-o-neal",
+  "name": "Shaquille O'Neal",
+  "kind": "jugador",
+  "group": "Orlando",
+  "attrs": {},
+  "triviaHints": [
+   "pívot que rompía tableros"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "tim-duncan",
+  "name": "Tim Duncan",
+  "kind": "jugador",
+  "group": "San Antonio",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Gran Fundamental"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "stephen-curry",
+  "name": "Stephen Curry",
+  "kind": "jugador",
+  "group": "Golden State",
+  "attrs": {},
+  "triviaHints": [
+   "máximo triplista de la historia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "kevin-durant",
+  "name": "Kevin Durant",
+  "kind": "jugador",
+  "group": "Oklahoma",
+  "attrs": {},
+  "triviaHints": [
+   "apodado Slim Reaper"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "allen-iverson",
+  "name": "Allen Iverson",
+  "kind": "jugador",
+  "group": "Filadelfia",
+  "attrs": {},
+  "triviaHints": [
+   "apodado The Answer"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "karl-malone",
+  "name": "Karl Malone",
+  "kind": "jugador",
+  "group": "Utah",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Cartero"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "john-stockton",
+  "name": "John Stockton",
+  "kind": "jugador",
+  "group": "Utah",
+  "attrs": {},
+  "triviaHints": [
+   "líder histórico en asistencias"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "charles-barkley",
+  "name": "Charles Barkley",
+  "kind": "jugador",
+  "group": "Phoenix",
+  "attrs": {},
+  "triviaHints": [
+   "apodado Sir Charles"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "hakeem-olajuwon",
+  "name": "Hakeem Olajuwon",
+  "kind": "jugador",
+  "group": "Houston",
+  "attrs": {},
+  "triviaHints": [
+   "del Dream Shake"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ng"
+  }
+ },
+ {
+  "id": "dirk-nowitzki",
+  "name": "Dirk Nowitzki",
+  "kind": "jugador",
+  "group": "Dallas",
+  "attrs": {},
+  "triviaHints": [
+   "alemán del tiro a una pierna"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "giannis-antetokounmpo",
+  "name": "Giannis Antetokounmpo",
+  "kind": "jugador",
+  "group": "Milwaukee",
+  "attrs": {},
+  "triviaHints": [
+   "apodado The Greek Freak"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gr"
+  }
+ },
+ {
+  "id": "nikola-jokic",
+  "name": "Nikola Jokić",
+  "kind": "jugador",
+  "group": "Denver",
+  "attrs": {},
+  "triviaHints": [
+   "serbio tres veces MVP"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "rs"
+  }
+ },
+ {
+  "id": "luka-doncic",
+  "name": "Luka Dončić",
+  "kind": "jugador",
+  "group": "Dallas",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó la Euroliga con Real Madrid a los 19"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "si"
+  }
+ },
+ {
+  "id": "tony-parker",
+  "name": "Tony Parker",
+  "kind": "jugador",
+  "group": "San Antonio",
+  "attrs": {},
+  "triviaHints": [
+   "base francés de los Spurs"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "pau-gasol",
+  "name": "Pau Gasol",
+  "kind": "jugador",
+  "group": "Lakers",
+  "attrs": {},
+  "triviaHints": [
+   "campeón con Lakers en 2009 y 2010"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "yao-ming",
+  "name": "Yao Ming",
+  "kind": "jugador",
+  "group": "Houston",
+  "attrs": {},
+  "triviaHints": [
+   "gigante chino de 2,29 metros"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cn"
+  }
+ },
+ {
+  "id": "manu-ginobili",
+  "name": "Manu Ginóbili",
+  "kind": "jugador",
+  "group": "San Antonio",
+  "attrs": {},
+  "triviaHints": [
+   "oro olímpico en Atenas 2004"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "luis-scola",
+  "name": "Luis Scola",
+  "kind": "jugador",
+  "group": "Houston",
+  "attrs": {},
+  "triviaHints": [
+   "capitán argentino que jugó cinco Mundiales"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "andres-nocioni",
+  "name": "Andrés Nocioni",
+  "kind": "jugador",
+  "group": "Chicago",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Chapu"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "facundo-campazzo",
+  "name": "Facundo Campazzo",
+  "kind": "jugador",
+  "group": "Denver",
+  "attrs": {},
+  "triviaHints": [
+   "base cordobés de la Generación que siguió a la Dorada"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "fabricio-oberto",
+  "name": "Fabricio Oberto",
+  "kind": "jugador",
+  "group": "San Antonio",
+  "attrs": {},
+  "triviaHints": [
+   "cordobés campeón con los Spurs en 2007"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "pepe-sanchez",
+  "name": "Pepe Sánchez",
+  "kind": "jugador",
+  "group": "Filadelfia",
+  "attrs": {},
+  "triviaHints": [
+   "primer argentino en jugar en la liga, en 2000"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "carmelo-anthony",
+  "name": "Carmelo Anthony",
+  "kind": "jugador",
+  "group": "Nueva York",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó tres oros olímpicos"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "dwyane-wade",
+  "name": "Dwyane Wade",
+  "kind": "jugador",
+  "group": "Miami",
+  "attrs": {},
+  "triviaHints": [
+   "apodado Flash"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "dream-team",
+  "name": "Dream Team",
+  "kind": "seleccion",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "que deslumbró en Barcelona 1992"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "generacion-dorada",
+  "name": "Generación Dorada",
+  "kind": "seleccion",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó el oro en Atenas 2004"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "espana-de-basquet",
+  "name": "España de básquet",
+  "kind": "seleccion",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "campeona del mundo en 2006 y 2019"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "serbia-de-basquet",
+  "name": "Serbia de básquet",
+  "kind": "seleccion",
+  "group": "Serbia",
+  "attrs": {},
+  "triviaHints": [
+   "plata olímpica en Río 2016"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "rs"
+  }
+ },
+ {
+  "id": "francia-de-basquet",
+  "name": "Francia de básquet",
+  "kind": "seleccion",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "plata olímpica en París 2024"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "lituania-de-basquet",
+  "name": "Lituania de básquet",
+  "kind": "seleccion",
+  "group": "Lituania",
+  "attrs": {},
+  "triviaHints": [
+   "donde el básquet es casi una religión"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "lt"
+  }
+ },
+ {
+  "id": "alemania-de-basquet",
+  "name": "Alemania de básquet",
+  "kind": "seleccion",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "campeona del mundo en 2023"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "australia-de-basquet",
+  "name": "Australia de básquet",
+  "kind": "seleccion",
+  "group": "Australia",
+  "attrs": {},
+  "triviaHints": [
+   "apodada los Boomers"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "au"
+  }
+ }
+]

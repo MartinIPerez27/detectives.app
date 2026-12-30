@@ -5,9 +5,8 @@
   "scripts": {
     "dev": "vite",
     "generate:art": "tsx scripts/generate-art.ts",
-    "generate:levels": "tsx scripts/generate-levels.ts",
     "verify:levels": "tsx scripts/verify-levels.ts",
-    "test": "tsx --test src/engine/*.test.ts",
+    "test": "tsx --test src/engine/*.test.ts src/store/*.test.ts",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },

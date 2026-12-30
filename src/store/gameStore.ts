@@ -18,7 +18,7 @@ export interface Progress {
 }
 
 export interface Save {
-  v: 1;
+  v: 2;
   coins: number;
   done: Record<string, Record<string, { perfect: boolean; seconds: number }>>;
   streak: number;
@@ -33,17 +33,29 @@ export interface Save {
 }
 
 const fresh = (): Save => ({
-  v: 1, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null,
+  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null,
   extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, sound: true, vibration: true,
 });
 
 const isObject = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
 
+/** Version 1 had 200 cases per category: each block now starts at a multiple of 200. */
+function fromV1(save: Save): Save {
+  const firsts = [1, 21, 56, 106, 156];
+  const move = (id: number) => {
+    const block = firsts.filter((f) => id >= f).length - 1;
+    return block * 200 + id - firsts[block] + 1;
+  };
+  const done = Object.fromEntries(Object.entries(save.done).map(([cat, levels]) => [cat, Object.fromEntries(Object.entries(levels).map(([id, r]) => [move(Number(id)), r]))]));
+  const [cat, id] = save.last?.split(':') ?? [];
+  return { ...save, v: 2, done, current: {}, last: cat ? `${cat}:${move(Number(id))}` : null };
+}
+
 /** Accepts only our own shape; anything unexpected keeps the default. */
 export function parseSave(text: string): Save | null {
   try {
     const raw: unknown = JSON.parse(text);
-    if (!isObject(raw) || raw.v !== 1) return null;
+    if (!isObject(raw) || (raw.v !== 1 && raw.v !== 2)) return null;
     const out: Record<string, unknown> = { ...fresh() };
     for (const [key, def] of Object.entries(out)) {
       const value = raw[key];
@@ -52,7 +64,7 @@ export function parseSave(text: string): Save | null {
       else if (isObject(def)) { if (isObject(value)) out[key] = value; }
       else if (typeof value === typeof def) out[key] = value;
     }
-    return out as unknown as Save;
+    return raw.v === 1 ? fromV1(out as unknown as Save) : (out as unknown as Save);
   } catch {
     return null;
   }

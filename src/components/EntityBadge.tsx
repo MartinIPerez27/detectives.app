@@ -2,9 +2,11 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import type { Value, Visual } from '../types';
 import { asset } from './Art';
 
+const isLight = (hex: string) => [1, 3, 5].reduce((sum, i, n) => sum + parseInt(hex.slice(i, i + 2), 16) * [0.3, 0.59, 0.11][n], 0) > 140;
+
 function Monogram({ text, color }: { text: string; color?: string }) {
   return (
-    <span aria-hidden="true" className={`grid aspect-square h-full place-items-center rounded-full border-2 border-white text-[0.8em] leading-none font-extrabold ${color ? 'text-ink' : 'bg-red text-white'}`} style={{ background: color }}>
+    <span aria-hidden="true" className={`grid aspect-square h-full place-items-center rounded-full border-2 border-white text-[0.8em] leading-none font-extrabold ${color ? '' : 'bg-red text-white'}`} style={color ? { background: color, color: isLight(color) ? '#2a2440' : '#fff' } : undefined}>
       {text}
     </span>
   );
@@ -20,7 +22,7 @@ export function Picture({ visual, label }: { visual: Visual; label: string }) {
     : visual.type === 'simple-icon' ? asset(`marcas/${visual.value}.svg`)
     : `${import.meta.env.BASE_URL}${visual.value}`;
   // Logos keep a white chip so dark marks stay visible.
-  const chip = visual.type === 'flag' ? 'rounded-[5px] border-2 border-white' : visual.type === 'simple-icon' || visual.type === 'image' ? 'rounded-lg bg-white p-1' : '';
+  const chip = visual.type === 'flag' ? 'rounded-[5px] border-2 border-white' : visual.type === 'simple-icon' || visual.type === 'image' ? 'rounded-lg bg-white p-0.5' : '';
   return <img src={src} alt="" draggable={false} onError={() => setBroken(true)} className={`max-h-full max-w-full object-contain ${chip}`} />;
 }
 
@@ -34,7 +36,7 @@ function fit(box: HTMLElement) {
   let font = parseFloat(getComputedStyle(label).fontSize);
   let side = picture?.offsetHeight ?? 0;
   const shrinkFont = () => (label.style.fontSize = `${(font -= 0.5)}px`);
-  while (font > 7 && label.scrollWidth > label.clientWidth) shrinkFont();
+  while (font > 6 && label.scrollWidth > label.clientWidth) shrinkFont();
   while (box.offsetHeight > host.clientHeight) {
     if (picture && side > 16) picture.style.height = picture.style.width = `${(side -= 2)}px`;
     else if (font > 7) shrinkFont();

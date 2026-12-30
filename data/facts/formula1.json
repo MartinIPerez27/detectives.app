@@ -1,0 +1,959 @@
+[
+ {
+  "id": "ferrari",
+  "name": "Ferrari",
+  "kind": "escuderia",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "del Cavallino Rampante"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/ferrari.png"
+  }
+ },
+ {
+  "id": "mclaren",
+  "name": "McLaren",
+  "kind": "escuderia",
+  "group": "Woking",
+  "attrs": {},
+  "triviaHints": [
+   "de color papaya"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/mclaren.png"
+  }
+ },
+ {
+  "id": "mercedes",
+  "name": "Mercedes",
+  "kind": "escuderia",
+  "group": "Brackley",
+  "attrs": {},
+  "triviaHints": [
+   "de las Flechas de Plata"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/mercedes.png"
+  }
+ },
+ {
+  "id": "red-bull-racing",
+  "name": "Red Bull Racing",
+  "kind": "escuderia",
+  "group": "Milton Keynes",
+  "attrs": {},
+  "triviaHints": [
+   "de las bebidas energéticas"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/red-bull-racing.png"
+  }
+ },
+ {
+  "id": "williams",
+  "name": "Williams",
+  "kind": "escuderia",
+  "group": "Grove",
+  "attrs": {},
+  "triviaHints": [
+   "fundada por Frank Williams"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/williams.png"
+  }
+ },
+ {
+  "id": "renault",
+  "name": "Renault",
+  "kind": "escuderia",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "francesa que hizo bicampeón a Alonso"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/renault.png"
+  }
+ },
+ {
+  "id": "lotus",
+  "name": "Lotus",
+  "kind": "escuderia",
+  "group": "Hethel",
+  "attrs": {},
+  "triviaHints": [
+   "de Colin Chapman"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "LOT",
+   "color": "#0b4d2c"
+  }
+ },
+ {
+  "id": "brabham",
+  "name": "Brabham",
+  "kind": "escuderia",
+  "group": "Surrey",
+  "attrs": {},
+  "triviaHints": [
+   "fundada por un piloto australiano"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/brabham.png"
+  }
+ },
+ {
+  "id": "benetton",
+  "name": "Benetton",
+  "kind": "escuderia",
+  "group": "Enstone",
+  "attrs": {},
+  "triviaHints": [
+   "de la marca de ropa donde ganó Schumacher"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/benetton.jpg"
+  }
+ },
+ {
+  "id": "tyrrell",
+  "name": "Tyrrell",
+  "kind": "escuderia",
+  "group": "Ockham",
+  "attrs": {},
+  "triviaHints": [
+   "que corrió con un auto de seis ruedas"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "TYR",
+   "color": "#27408b"
+  }
+ },
+ {
+  "id": "brawn-gp",
+  "name": "Brawn GP",
+  "kind": "escuderia",
+  "group": "2009",
+  "attrs": {},
+  "triviaHints": [
+   "campeona en su única temporada"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "BGP",
+   "color": "#d8ff00"
+  }
+ },
+ {
+  "id": "aston-martin",
+  "name": "Aston Martin",
+  "kind": "escuderia",
+  "group": "Silverstone",
+  "attrs": {},
+  "triviaHints": [
+   "de color verde británico actual"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/aston-martin.png"
+  }
+ },
+ {
+  "id": "alpine",
+  "name": "Alpine",
+  "kind": "escuderia",
+  "group": "Enstone azul",
+  "attrs": {},
+  "triviaHints": [
+   "sucesora de Renault de color azul"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "ALP",
+   "color": "#0090ff"
+  }
+ },
+ {
+  "id": "haas",
+  "name": "Haas",
+  "kind": "escuderia",
+  "group": "Kannapolis",
+  "attrs": {},
+  "triviaHints": [
+   "estadounidense debutante en 2016"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/haas.png"
+  }
+ },
+ {
+  "id": "sauber",
+  "name": "Sauber",
+  "kind": "escuderia",
+  "group": "Hinwil",
+  "attrs": {},
+  "triviaHints": [
+   "suiza de Hinwil"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/sauber.jpg"
+  }
+ },
+ {
+  "id": "minardi",
+  "name": "Minardi",
+  "kind": "escuderia",
+  "group": "Faenza",
+  "attrs": {},
+  "triviaHints": [
+   "modesta italiana de Faenza"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "MIN",
+   "color": "#222222"
+  }
+ },
+ {
+  "id": "fangio",
+  "name": "Fangio",
+  "kind": "piloto",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "pentacampeón en los años 50"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "reutemann",
+  "name": "Reutemann",
+  "kind": "piloto",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que después fue gobernador"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "colapinto",
+  "name": "Colapinto",
+  "kind": "piloto",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que debutó en 2024 con Williams"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "froilan-gonzalez",
+  "name": "Froilán González",
+  "kind": "piloto",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que dio a Ferrari su primer triunfo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "ayrton-senna",
+  "name": "Ayrton Senna",
+  "kind": "piloto",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "del casco amarillo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "nelson-piquet",
+  "name": "Nelson Piquet",
+  "kind": "piloto",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "brasileño tricampeón en los 80"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "fittipaldi",
+  "name": "Fittipaldi",
+  "kind": "piloto",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "primer campeón mundial brasileño"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "barrichello",
+  "name": "Barrichello",
+  "kind": "piloto",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "compañero de Schumacher en Ferrari"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "alain-prost",
+  "name": "Alain Prost",
+  "kind": "piloto",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Profesor"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "michael-schumacher",
+  "name": "Michael Schumacher",
+  "kind": "piloto",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "heptacampeón con cinco títulos en Ferrari"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "sebastian-vettel",
+  "name": "Sebastian Vettel",
+  "kind": "piloto",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "tetracampeón seguido con Red Bull"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "lewis-hamilton",
+  "name": "Lewis Hamilton",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "heptacampeón nacido en Stevenage"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "max-verstappen",
+  "name": "Max Verstappen",
+  "kind": "piloto",
+  "group": "Países Bajos",
+  "attrs": {},
+  "triviaHints": [
+   "el más joven en ganar un Gran Premio"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nl"
+  }
+ },
+ {
+  "id": "fernando-alonso",
+  "name": "Fernando Alonso",
+  "kind": "piloto",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "bicampeón asturiano"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "carlos-sainz",
+  "name": "Carlos Sainz",
+  "kind": "piloto",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "hijo de un campeón de rally"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "charles-leclerc",
+  "name": "Charles Leclerc",
+  "kind": "piloto",
+  "group": "mc",
+  "attrs": {},
+  "triviaHints": [
+   "monegasco de Ferrari"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "mc"
+  }
+ },
+ {
+  "id": "lando-norris",
+  "name": "Lando Norris",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "que corre para McLaren desde 2019"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "niki-lauda",
+  "name": "Niki Lauda",
+  "kind": "piloto",
+  "group": "at",
+  "attrs": {},
+  "triviaHints": [
+   "que volvió tras un grave accidente en Nürburgring"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "at"
+  }
+ },
+ {
+  "id": "jackie-stewart",
+  "name": "Jackie Stewart",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "escocés tricampeón"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "jim-clark",
+  "name": "Jim Clark",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "escocés bicampeón con Lotus"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "stirling-moss",
+  "name": "Stirling Moss",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "el campeón sin corona"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "james-hunt",
+  "name": "James Hunt",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "campeón en 1976"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "nigel-mansell",
+  "name": "Nigel Mansell",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "del bigote, campeón en 1992"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "damon-hill",
+  "name": "Damon Hill",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "hijo de campeón y campeón en 1996"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "jenson-button",
+  "name": "Jenson Button",
+  "kind": "piloto",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "campeón con Brawn"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "mika-hakkinen",
+  "name": "Mika Häkkinen",
+  "kind": "piloto",
+  "group": "fi",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Finlandés Volador"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fi"
+  }
+ },
+ {
+  "id": "kimi-raikkonen",
+  "name": "Kimi Räikkönen",
+  "kind": "piloto",
+  "group": "fi",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Hombre de Hielo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fi"
+  }
+ },
+ {
+  "id": "nico-rosberg",
+  "name": "Nico Rosberg",
+  "kind": "piloto",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "que se retiró recién campeón en 2016"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "mario-andretti",
+  "name": "Mario Andretti",
+  "kind": "piloto",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "campeón estadounidense en 1978"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "jack-brabham",
+  "name": "Jack Brabham",
+  "kind": "piloto",
+  "group": "au",
+  "attrs": {},
+  "triviaHints": [
+   "que salió campeón con su propio auto"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "au"
+  }
+ },
+ {
+  "id": "monaco",
+  "name": "Mónaco",
+  "kind": "circuito",
+  "group": "Mónaco",
+  "attrs": {},
+  "triviaHints": [
+   "callejero con el famoso túnel"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "mc"
+  }
+ },
+ {
+  "id": "monza",
+  "name": "Monza",
+  "kind": "circuito",
+  "group": "Monza",
+  "attrs": {},
+  "triviaHints": [
+   "llamado el templo de la velocidad"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "silverstone",
+  "name": "Silverstone",
+  "kind": "circuito",
+  "group": "Silverstone",
+  "attrs": {},
+  "triviaHints": [
+   "que albergó el primer Gran Premio del mundial"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "spa-francorchamps",
+  "name": "Spa-Francorchamps",
+  "kind": "circuito",
+  "group": "Spa-Francorchamps",
+  "attrs": {},
+  "triviaHints": [
+   "de la curva Eau Rouge"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "be"
+  }
+ },
+ {
+  "id": "interlagos",
+  "name": "Interlagos",
+  "kind": "circuito",
+  "group": "Interlagos",
+  "attrs": {},
+  "triviaHints": [
+   "de San Pablo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "suzuka",
+  "name": "Suzuka",
+  "kind": "circuito",
+  "group": "Suzuka",
+  "attrs": {},
+  "triviaHints": [
+   "con forma de ocho"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "jp"
+  }
+ },
+ {
+  "id": "nurburgring",
+  "name": "Nürburgring",
+  "kind": "circuito",
+  "group": "Nürburgring",
+  "attrs": {},
+  "triviaHints": [
+   "conocido como el Infierno Verde"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "montreal",
+  "name": "Montreal",
+  "kind": "circuito",
+  "group": "Montreal",
+  "attrs": {},
+  "triviaHints": [
+   "que lleva el nombre de Gilles Villeneuve"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ca"
+  }
+ },
+ {
+  "id": "melbourne",
+  "name": "Melbourne",
+  "kind": "circuito",
+  "group": "Melbourne",
+  "attrs": {},
+  "triviaHints": [
+   "del parque Albert"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "au"
+  }
+ },
+ {
+  "id": "autodromo-hermanos-rodriguez",
+  "name": "Autódromo Hermanos Rodríguez",
+  "kind": "circuito",
+  "group": "Autódromo Hermanos Rodríguez",
+  "attrs": {},
+  "triviaHints": [
+   "de la Ciudad de México"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "mx"
+  }
+ },
+ {
+  "id": "austin",
+  "name": "Austin",
+  "kind": "circuito",
+  "group": "Austin",
+  "attrs": {},
+  "triviaHints": [
+   "llamado Circuito de las Américas"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "marina-bay",
+  "name": "Marina Bay",
+  "kind": "circuito",
+  "group": "Marina Bay",
+  "attrs": {},
+  "triviaHints": [
+   "primera carrera nocturna de la categoría"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "sg"
+  }
+ },
+ {
+  "id": "yas-marina",
+  "name": "Yas Marina",
+  "kind": "circuito",
+  "group": "Yas Marina",
+  "attrs": {},
+  "triviaHints": [
+   "que cierra la temporada en Abu Dabi"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ae"
+  }
+ },
+ {
+  "id": "zandvoort",
+  "name": "Zandvoort",
+  "kind": "circuito",
+  "group": "Zandvoort",
+  "attrs": {},
+  "triviaHints": [
+   "entre las dunas holandesas"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nl"
+  }
+ },
+ {
+  "id": "hungaroring",
+  "name": "Hungaroring",
+  "kind": "circuito",
+  "group": "Hungaroring",
+  "attrs": {},
+  "triviaHints": [
+   "cercano a Budapest"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "hu"
+  }
+ },
+ {
+  "id": "red-bull-ring",
+  "name": "Red Bull Ring",
+  "kind": "circuito",
+  "group": "Red Bull Ring",
+  "attrs": {},
+  "triviaHints": [
+   "en las montañas de Estiria"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "at"
+  }
+ },
+ {
+  "id": "barcelona-cataluna",
+  "name": "Barcelona-Cataluña",
+  "kind": "circuito",
+  "group": "Barcelona-Cataluña",
+  "attrs": {},
+  "triviaHints": [
+   "de Montmeló"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "baku",
+  "name": "Bakú",
+  "kind": "circuito",
+  "group": "Bakú",
+  "attrs": {},
+  "triviaHints": [
+   "callejero junto a la ciudad vieja"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "az"
+  }
+ },
+ {
+  "id": "bahrein",
+  "name": "Bahréin",
+  "kind": "circuito",
+  "group": "Bahréin",
+  "attrs": {},
+  "triviaHints": [
+   "del desierto en Sakhir"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "bh"
+  }
+ },
+ {
+  "id": "las-vegas",
+  "name": "Las Vegas",
+  "kind": "circuito",
+  "group": "Las Vegas",
+  "attrs": {},
+  "triviaHints": [
+   "que corre por el Strip"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "oscar-galvez",
+  "name": "Oscar Gálvez",
+  "kind": "circuito",
+  "group": "Oscar Gálvez",
+  "attrs": {},
+  "triviaHints": [
+   "de Buenos Aires donde se corrió el GP argentino"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "imola",
+  "name": "Imola",
+  "kind": "circuito",
+  "group": "Imola",
+  "attrs": {},
+  "triviaHints": [
+   "donde murió Senna"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ }
+]

@@ -10,7 +10,8 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // The app asks before switching to a new version (see UpdateBanner).
+      registerType: 'prompt',
       manifest: {
         name: 'Detectives',
         short_name: 'Detectives',
@@ -26,8 +27,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Every case is precached, so all categories work offline from the first visit.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
+        // The fact banks are chunks, so every category works offline from the first visit.
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,woff2}'],
       },
     }),
   ],

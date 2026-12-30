@@ -1,20 +1,31 @@
-// Fails (exit 1) unless every stored level has exactly one solution without its knowledge clues.
+// Fails (exit 1) unless every case the app can build has exactly one solution without its extra clues.
 import { readFileSync } from 'node:fs';
 import { CATEGORIES } from '../src/engine/categories';
+import { LEVELS } from '../src/engine/economy';
+import { buildLevel } from '../src/engine/generator';
 import { boardOf, countSolutions, holds } from '../src/engine/solver';
-import type { Level } from '../src/types';
+import type { Fact } from '../src/types';
 
 let bad = 0;
 let total = 0;
+let slowest = 0;
+let slowestCase = '';
 for (const { id } of CATEGORIES) {
-  const levels: Level[] = JSON.parse(readFileSync(`public/levels/${id}.json`, 'utf8'));
-  if (levels.length !== 200) { console.error(`${id}: ${levels.length} levels, expected 200`); bad++; }
-  for (const level of levels) {
+  const facts: Fact[] = JSON.parse(readFileSync(`data/facts/${id}.json`, 'utf8'));
+  for (let n = 1; n <= LEVELS; n++) {
+    const start = performance.now();
+    const level = buildLevel(id, facts, n);
+    const took = performance.now() - start;
+    if (took > slowest) { slowest = took; slowestCase = `${id} #${n}`; }
+    if (took > 1000) console.log(`slow: ${id} #${n} ${Math.round(took)} ms`);
     total++;
     const truthful = level.clues.every((c) => holds(c, c.refs.map(([r, v]) => level.solution[r][v])));
     const count = countSolutions(boardOf(level.cols, level.solution), level.clues.filter((c) => !c.know && !c.hidden));
-    if (!truthful || count !== 1) { console.error(`${id} #${level.id}: solutions=${count} truthful=${truthful}`); bad++; }
+    const groups = level.rows.flatMap((r) => r.values.map((v) => facts.find((f) => f.id === v.id)?.group).filter(Boolean));
+    if (new Set(groups).size !== groups.length) { console.error(`${id} #${n}: repeated club/country ${groups}`); bad++; }
+    if (!truthful || count !== 1) { console.error(`${id} #${n}: solutions=${count} truthful=${truthful}`); bad++; }
   }
+  console.log(id, 'ok');
 }
-console.log(`${total - bad}/${total} levels with exactly one solution`);
+console.log(`${total - bad}/${total} cases with exactly one solution, slowest ${slowestCase} ${Math.round(slowest)} ms`);
 process.exit(bad ? 1 : 0);

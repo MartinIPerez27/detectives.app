@@ -1,0 +1,702 @@
+[
+ {
+  "id": "wimbledon",
+  "name": "Wimbledon",
+  "kind": "torneo",
+  "group": "Wimbledon",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega sobre césped en Londres"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "strawberry"
+  }
+ },
+ {
+  "id": "roland-garros",
+  "name": "Roland Garros",
+  "kind": "torneo",
+  "group": "Roland Garros",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en polvo de ladrillo en París"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "us-open",
+  "name": "US Open",
+  "kind": "torneo",
+  "group": "US Open",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en Flushing Meadows"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "statue-of-liberty"
+  }
+ },
+ {
+  "id": "australian-open",
+  "name": "Australian Open",
+  "kind": "torneo",
+  "group": "Australian Open",
+  "attrs": {},
+  "triviaHints": [
+   "el primer Grand Slam de cada año"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kangaroo"
+  }
+ },
+ {
+  "id": "copa-davis",
+  "name": "Copa Davis",
+  "kind": "torneo",
+  "group": "Copa Davis",
+  "attrs": {},
+  "triviaHints": [
+   "que Argentina ganó en 2016"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  }
+ },
+ {
+  "id": "billie-jean-king-cup",
+  "name": "Billie Jean King Cup",
+  "kind": "torneo",
+  "group": "Billie Jean King Cup",
+  "attrs": {},
+  "triviaHints": [
+   "el mundial femenino por equipos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  }
+ },
+ {
+  "id": "atp-finals",
+  "name": "ATP Finals",
+  "kind": "torneo",
+  "group": "ATP Finals",
+  "attrs": {},
+  "triviaHints": [
+   "que reúne a los ocho mejores del año"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  }
+ },
+ {
+  "id": "indian-wells",
+  "name": "Indian Wells",
+  "kind": "torneo",
+  "group": "Indian Wells",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en el desierto de California"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert"
+  }
+ },
+ {
+  "id": "miami-open",
+  "name": "Miami Open",
+  "kind": "torneo",
+  "group": "Miami Open",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en Florida después de Indian Wells"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "palm-tree"
+  }
+ },
+ {
+  "id": "montecarlo",
+  "name": "Montecarlo",
+  "kind": "torneo",
+  "group": "Montecarlo",
+  "attrs": {},
+  "triviaHints": [
+   "sobre polvo de ladrillo frente al Mediterráneo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  }
+ },
+ {
+  "id": "roma",
+  "name": "Roma",
+  "kind": "torneo",
+  "group": "Roma",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en el Foro Itálico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  }
+ },
+ {
+  "id": "madrid-open",
+  "name": "Madrid Open",
+  "kind": "torneo",
+  "group": "Madrid Open",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en la altura de la capital española"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  }
+ },
+ {
+  "id": "argentina-open",
+  "name": "Argentina Open",
+  "kind": "torneo",
+  "group": "Argentina Open",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega en el Buenos Aires Lawn Tennis Club"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "juegos-olimpicos",
+  "name": "Juegos Olímpicos",
+  "kind": "torneo",
+  "group": "Juegos Olímpicos",
+  "attrs": {},
+  "triviaHints": [
+   "que entrega oro, plata y bronce"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sports-medal"
+  }
+ },
+ {
+  "id": "federer",
+  "name": "Federer",
+  "kind": "jugador",
+  "group": "Suiza",
+  "attrs": {},
+  "triviaHints": [
+   "de ocho títulos en Wimbledon"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ch"
+  }
+ },
+ {
+  "id": "nadal",
+  "name": "Nadal",
+  "kind": "jugador",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "de catorce Roland Garros"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "djokovic",
+  "name": "Djokovic",
+  "kind": "jugador",
+  "group": "Serbia",
+  "attrs": {},
+  "triviaHints": [
+   "de diez títulos en Australia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "rs"
+  }
+ },
+ {
+  "id": "andy-murray",
+  "name": "Andy Murray",
+  "kind": "jugador",
+  "group": "Reino Unido",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó dos oros olímpicos en singles"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb"
+  }
+ },
+ {
+  "id": "alcaraz",
+  "name": "Alcaraz",
+  "kind": "jugador",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "número uno más joven de la historia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "sinner",
+  "name": "Sinner",
+  "kind": "jugador",
+  "group": "it",
+  "attrs": {},
+  "triviaHints": [
+   "italiano campeón en Australia 2024"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "medvedev",
+  "name": "Medvedev",
+  "kind": "jugador",
+  "group": "Rusia",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó el US Open 2021"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ru"
+  }
+ },
+ {
+  "id": "wawrinka",
+  "name": "Wawrinka",
+  "kind": "jugador",
+  "group": "Suiza",
+  "attrs": {},
+  "triviaHints": [
+   "del revés a una mano y tres Grand Slams"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ch"
+  }
+ },
+ {
+  "id": "sampras",
+  "name": "Sampras",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "apodado Pistol Pete"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "agassi",
+  "name": "Agassi",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó los cuatro Grand Slam y el oro"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "mcenroe",
+  "name": "McEnroe",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "famoso por sus enojos con los árbitros"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "connors",
+  "name": "Connors",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó cinco US Open"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "bjorn-borg",
+  "name": "Björn Borg",
+  "kind": "jugador",
+  "group": "se",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó cinco Wimbledon seguidos"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "se"
+  }
+ },
+ {
+  "id": "lendl",
+  "name": "Lendl",
+  "kind": "jugador",
+  "group": "cz",
+  "attrs": {},
+  "triviaHints": [
+   "que jugó ocho finales seguidas del US Open"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cz"
+  }
+ },
+ {
+  "id": "becker",
+  "name": "Becker",
+  "kind": "jugador",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó Wimbledon a los 17 años"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "kuerten",
+  "name": "Kuerten",
+  "kind": "jugador",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "apodado Guga, tres veces campeón en París"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "vilas",
+  "name": "Vilas",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó cuatro Grand Slam"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "del-potro",
+  "name": "Del Potro",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "campeón del US Open 2009"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "nalbandian",
+  "name": "Nalbandian",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "finalista de Wimbledon 2002"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "gaudio",
+  "name": "Gaudio",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "campeón de Roland Garros 2004"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "coria",
+  "name": "Coria",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Mago"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "clerc",
+  "name": "Clerc",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "compañero y rival de Vilas"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "schwartzman",
+  "name": "Schwartzman",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Peque"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "delbonis",
+  "name": "Delbonis",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó el punto decisivo de la Davis 2016"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "serena-williams",
+  "name": "Serena Williams",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "de 23 Grand Slam individuales"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "venus-williams",
+  "name": "Venus Williams",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "hermana mayor, cinco veces campeona de Wimbledon"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "steffi-graf",
+  "name": "Steffi Graf",
+  "kind": "jugador",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "que logró el Golden Slam en 1988"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "navratilova",
+  "name": "Navratilova",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó nueve Wimbledon"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "chris-evert",
+  "name": "Chris Evert",
+  "kind": "jugador",
+  "group": "Estados Unidos",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó siete Roland Garros"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "us"
+  }
+ },
+ {
+  "id": "monica-seles",
+  "name": "Monica Seles",
+  "kind": "jugador",
+  "group": "Serbia",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó Roland Garros a los 16"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "rs"
+  }
+ },
+ {
+  "id": "sharapova",
+  "name": "Sharapova",
+  "kind": "jugador",
+  "group": "Rusia",
+  "attrs": {},
+  "triviaHints": [
+   "campeona de Wimbledon a los 17"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ru"
+  }
+ },
+ {
+  "id": "sabatini",
+  "name": "Sabatini",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "campeona del US Open 1990"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "paola-suarez",
+  "name": "Paola Suárez",
+  "kind": "jugador",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "número uno del mundo en dobles"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "iga-swiatek",
+  "name": "Iga Świątek",
+  "kind": "jugador",
+  "group": "pl",
+  "attrs": {},
+  "triviaHints": [
+   "polaca cuatro veces campeona en París"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pl"
+  }
+ },
+ {
+  "id": "osaka",
+  "name": "Osaka",
+  "kind": "jugador",
+  "group": "jp",
+  "attrs": {},
+  "triviaHints": [
+   "primera asiática número uno del mundo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "jp"
+  }
+ },
+ {
+  "id": "justine-henin",
+  "name": "Justine Henin",
+  "kind": "jugador",
+  "group": "be",
+  "attrs": {},
+  "triviaHints": [
+   "belga del revés a una mano"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "be"
+  }
+ }
+]

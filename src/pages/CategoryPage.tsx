@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Art from '../components/Art';
 import Header from '../components/Header';
 import { chip } from '../components/ui';
-import { BLOCKS, blockOf } from '../engine/economy';
+import { BLOCKS, LEVELS, blockOf } from '../engine/economy';
 import { useSave } from '../store/gameStore';
 import type { Category } from '../types';
 
@@ -20,7 +20,7 @@ export default function CategoryPage({ category }: { category: Category }) {
     <main className="mx-auto max-w-2xl pb-6">
       <Header title={category.name} back="#/" />
       <p className="px-3 text-sm font-bold">
-        {Object.keys(done).length}/200 resueltos, {Object.values(done).filter((d) => d.perfect).length} sin errores
+        {Object.keys(done).length}/{LEVELS} resueltos, {Object.values(done).filter((d) => d.perfect).length} sin errores
         {times.length > 0 && `, mejor tiempo ${Math.floor(best / 60)} min ${best % 60} s`}
       </p>
       <div className="flex gap-2 overflow-x-auto px-3 py-3">

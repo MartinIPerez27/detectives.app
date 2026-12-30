@@ -3,6 +3,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createAvatar } from '@dicebear/core';
 import { openPeeps } from '@dicebear/collection';
+import * as icons from 'simple-icons';
 import { CATEGORIES } from '../src/engine/categories';
 import type { Fact } from '../src/types';
 
@@ -44,10 +45,21 @@ for (const [id, [head, face, hair, skin, clothes, extra]] of Object.entries(PEOP
 }
 
 const set = JSON.parse(readFileSync('node_modules/@iconify-json/fluent-emoji-flat/icons.json', 'utf8'));
+mkdirSync('public/assets/flags', { recursive: true });
+mkdirSync('public/assets/marcas', { recursive: true });
 // Category tiles and fact pictures use the set's own names.
 for (const c of CATEGORIES) {
   ITEMS[c.icon] ??= c.icon;
-  for (const f of JSON.parse(readFileSync(`data/facts/${c.id}.json`, 'utf8')) as Fact[]) if (f.visual.type === 'icon') ITEMS[f.visual.value] ??= f.visual.value;
+  for (const f of JSON.parse(readFileSync(`data/facts/${c.id}.json`, 'utf8')) as Fact[]) {
+    if (f.visual.type === 'icon') ITEMS[f.visual.value] ??= f.visual.value;
+    if (f.visual.type === 'flag') writeFileSync(`public/assets/flags/${f.visual.value}.svg`, readFileSync(`node_modules/flag-icons/flags/4x3/${f.visual.value}.svg`));
+    if (f.visual.type === 'simple-icon') {
+      const slug = f.visual.value;
+      const logo = Object.values(icons).find((i) => i.slug === slug);
+      if (!logo) throw new Error(`simple-icons has no "${slug}"`);
+      writeFileSync(`public/assets/marcas/${slug}.svg`, logo.svg.replace('<svg ', `<svg fill="#${logo.hex}" `));
+    }
+  }
 }
 for (const [key, name] of Object.entries(ITEMS)) {
   const icon = set.icons[name];

@@ -1,4 +1,5 @@
 import { useEffect, useSyncExternalStore } from 'react';
+import UpdateBanner from './components/UpdateBanner';
 import { CATEGORIES } from './engine/categories';
 import { THEMES } from './engine/economy';
 import CategoryPage from './pages/CategoryPage';
@@ -13,6 +14,15 @@ const subscribe = (l: () => void) => {
 };
 
 export default function App() {
+  return (
+    <>
+      <Screen />
+      <UpdateBanner />
+    </>
+  );
+}
+
+function Screen() {
   const hash = useSyncExternalStore(subscribe, () => location.hash);
   const { theme } = useSave();
 

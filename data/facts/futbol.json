@@ -1,0 +1,1522 @@
+[
+ {
+  "id": "real-madrid",
+  "name": "Real Madrid",
+  "kind": "club",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Santiago Bernabéu",
+   "apodado el Merengue"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/real-madrid.png"
+  }
+ },
+ {
+  "id": "barcelona",
+  "name": "Barcelona",
+  "kind": "club",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Camp Nou",
+   "de los colores blaugrana"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/barcelona.png"
+  }
+ },
+ {
+  "id": "atletico-de-madrid",
+  "name": "Atlético de Madrid",
+  "kind": "club",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Colchonero"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/atletico-de-madrid.png"
+  }
+ },
+ {
+  "id": "sevilla",
+  "name": "Sevilla",
+  "kind": "club",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Ramón Sánchez-Pizjuán"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/sevilla.png"
+  }
+ },
+ {
+  "id": "valencia",
+  "name": "Valencia",
+  "kind": "club",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en Mestalla"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/valencia.png"
+  }
+ },
+ {
+  "id": "manchester-united",
+  "name": "Manchester United",
+  "kind": "club",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en Old Trafford",
+   "apodado los Diablos Rojos"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/manchester-united.png"
+  }
+ },
+ {
+  "id": "liverpool",
+  "name": "Liverpool",
+  "kind": "club",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en Anfield",
+   "del himno You'll Never Walk Alone"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/liverpool.png"
+  }
+ },
+ {
+  "id": "manchester-city",
+  "name": "Manchester City",
+  "kind": "club",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Etihad"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/manchester-city.png"
+  }
+ },
+ {
+  "id": "arsenal",
+  "name": "Arsenal",
+  "kind": "club",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "apodado los Gunners"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/arsenal.png"
+  }
+ },
+ {
+  "id": "chelsea",
+  "name": "Chelsea",
+  "kind": "club",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en Stamford Bridge"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/chelsea.png"
+  }
+ },
+ {
+  "id": "tottenham",
+  "name": "Tottenham",
+  "kind": "club",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "apodado los Spurs"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/tottenham.png"
+  }
+ },
+ {
+  "id": "juventus",
+  "name": "Juventus",
+  "kind": "club",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "apodado la Vecchia Signora"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/juventus.png"
+  }
+ },
+ {
+  "id": "milan",
+  "name": "Milan",
+  "kind": "club",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el rossonero"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/milan.png"
+  }
+ },
+ {
+  "id": "inter-de-milan",
+  "name": "Inter de Milán",
+  "kind": "club",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el nerazzurro"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/inter-de-milan.png"
+  }
+ },
+ {
+  "id": "napoli",
+  "name": "Napoli",
+  "kind": "club",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "donde Maradona es ídolo máximo"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/napoli.png"
+  }
+ },
+ {
+  "id": "roma",
+  "name": "Roma",
+  "kind": "club",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "del escudo con la loba"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/roma.png"
+  }
+ },
+ {
+  "id": "bayern-munich",
+  "name": "Bayern Múnich",
+  "kind": "club",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Allianz Arena"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/bayern-munich.png"
+  }
+ },
+ {
+  "id": "borussia-dortmund",
+  "name": "Borussia Dortmund",
+  "kind": "club",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "del Muro Amarillo"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/borussia-dortmund.png"
+  }
+ },
+ {
+  "id": "bayer-leverkusen",
+  "name": "Bayer Leverkusen",
+  "kind": "club",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "campeón invicto de la Bundesliga 2023-24"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/bayer-leverkusen.png"
+  }
+ },
+ {
+  "id": "paris-saint-germain",
+  "name": "París Saint-Germain",
+  "kind": "club",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Parque de los Príncipes"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/paris-saint-germain.png"
+  }
+ },
+ {
+  "id": "olympique-de-marsella",
+  "name": "Olympique de Marsella",
+  "kind": "club",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "primer campeón francés de la Champions"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/olympique-de-marsella.png"
+  }
+ },
+ {
+  "id": "lyon",
+  "name": "Lyon",
+  "kind": "club",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "heptacampeón seguido de Francia en los 2000"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/lyon.png"
+  }
+ },
+ {
+  "id": "boca-juniors",
+  "name": "Boca Juniors",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en la Bombonera",
+   "apodado el Xeneize"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/boca-juniors.png"
+  }
+ },
+ {
+  "id": "river-plate",
+  "name": "River Plate",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en el Monumental",
+   "apodado el Millonario"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/river-plate.png"
+  }
+ },
+ {
+  "id": "independiente",
+  "name": "Independiente",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Rey de Copas"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/independiente.png"
+  }
+ },
+ {
+  "id": "racing-club",
+  "name": "Racing Club",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado la Academia"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/racing-club.png"
+  }
+ },
+ {
+  "id": "san-lorenzo",
+  "name": "San Lorenzo",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Ciclón"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/san-lorenzo.png"
+  }
+ },
+ {
+  "id": "estudiantes",
+  "name": "Estudiantes",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Pincha"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/estudiantes.png"
+  }
+ },
+ {
+  "id": "velez-sarsfield",
+  "name": "Vélez Sarsfield",
+  "kind": "club",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que juega en Liniers"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/velez-sarsfield.png"
+  }
+ },
+ {
+  "id": "penarol",
+  "name": "Peñarol",
+  "kind": "club",
+  "group": "Uruguay",
+  "attrs": {},
+  "triviaHints": [
+   "uruguayo de camiseta amarilla y negra"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/penarol.png"
+  }
+ },
+ {
+  "id": "nacional",
+  "name": "Nacional",
+  "kind": "club",
+  "group": "Uruguay",
+  "attrs": {},
+  "triviaHints": [
+   "uruguayo que juega en el Gran Parque Central"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/nacional.png"
+  }
+ },
+ {
+  "id": "santos",
+  "name": "Santos",
+  "kind": "club",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "brasileño donde brilló Pelé"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/santos.png"
+  }
+ },
+ {
+  "id": "flamengo",
+  "name": "Flamengo",
+  "kind": "club",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "brasileño con la hinchada más numerosa, de Río"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/flamengo.png"
+  }
+ },
+ {
+  "id": "palmeiras",
+  "name": "Palmeiras",
+  "kind": "club",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "brasileño apodado el Verdão"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/palmeiras.png"
+  }
+ },
+ {
+  "id": "colo-colo",
+  "name": "Colo-Colo",
+  "kind": "club",
+  "group": "Chile",
+  "attrs": {},
+  "triviaHints": [
+   "chileno campeón de la Libertadores 1991"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/colo-colo.png"
+  }
+ },
+ {
+  "id": "olimpia",
+  "name": "Olimpia",
+  "kind": "club",
+  "group": "Paraguay",
+  "attrs": {},
+  "triviaHints": [
+   "paraguayo tres veces campeón de la Libertadores"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/olimpia.png"
+  }
+ },
+ {
+  "id": "ajax",
+  "name": "Ajax",
+  "kind": "club",
+  "group": "Países Bajos",
+  "attrs": {},
+  "triviaHints": [
+   "de Ámsterdam donde se formó Cruyff"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/ajax.png"
+  }
+ },
+ {
+  "id": "porto",
+  "name": "Porto",
+  "kind": "club",
+  "group": "Portugal",
+  "attrs": {},
+  "triviaHints": [
+   "portugués campeón de la Champions 2004"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/porto.png"
+  }
+ },
+ {
+  "id": "benfica",
+  "name": "Benfica",
+  "kind": "club",
+  "group": "Portugal",
+  "attrs": {},
+  "triviaHints": [
+   "portugués apodado las Águilas"
+  ],
+  "visual": {
+   "type": "image",
+   "value": "assets/escudos/benfica.png"
+  }
+ },
+ {
+  "id": "messi",
+  "name": "Messi",
+  "kind": "jugador",
+  "group": "Barcelona",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó ocho Balones de Oro",
+   "que levantó la Copa del Mundo en Catar"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "maradona",
+  "name": "Maradona",
+  "kind": "jugador",
+  "group": "Napoli",
+  "attrs": {},
+  "triviaHints": [
+   "del gol del siglo a los ingleses"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "di-stefano",
+  "name": "Di Stéfano",
+  "kind": "jugador",
+  "group": "Real Madrid",
+  "attrs": {},
+  "triviaHints": [
+   "apodado la Saeta Rubia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "riquelme",
+  "name": "Riquelme",
+  "kind": "jugador",
+  "group": "Boca Juniors",
+  "attrs": {},
+  "triviaHints": [
+   "del festejo del Topo Gigio"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "francescoli",
+  "name": "Francescoli",
+  "kind": "jugador",
+  "group": "River Plate",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Príncipe"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "uy"
+  }
+ },
+ {
+  "id": "batistuta",
+  "name": "Batistuta",
+  "kind": "jugador",
+  "group": "Fiorentina",
+  "attrs": {},
+  "triviaHints": [
+   "apodado Batigol"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "kempes",
+  "name": "Kempes",
+  "kind": "jugador",
+  "group": "Valencia",
+  "attrs": {},
+  "triviaHints": [
+   "goleador del Mundial 1978"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "di-maria",
+  "name": "Di María",
+  "kind": "jugador",
+  "group": "Benfica",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo un gol en la final del Mundial 2022"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "tevez",
+  "name": "Tevez",
+  "kind": "jugador",
+  "group": "Juventus",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Apache"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "aimar",
+  "name": "Aimar",
+  "kind": "jugador",
+  "group": "Valencia",
+  "attrs": {},
+  "triviaHints": [
+   "enganche nacido en Río Cuarto"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "bochini",
+  "name": "Bochini",
+  "kind": "jugador",
+  "group": "Independiente",
+  "attrs": {},
+  "triviaHints": [
+   "ídolo eterno de Independiente apodado el Bocha"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "veron",
+  "name": "Verón",
+  "kind": "jugador",
+  "group": "Estudiantes",
+  "attrs": {},
+  "triviaHints": [
+   "apodado la Brujita"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "chilavert",
+  "name": "Chilavert",
+  "kind": "jugador",
+  "group": "Vélez",
+  "attrs": {},
+  "triviaHints": [
+   "arquero que pateaba tiros libres"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "py"
+  }
+ },
+ {
+  "id": "pele",
+  "name": "Pelé",
+  "kind": "jugador",
+  "group": "Santos",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó tres Mundiales"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "ronaldo-nazario",
+  "name": "Ronaldo Nazário",
+  "kind": "jugador",
+  "group": "Inter de Milán",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Fenómeno"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "ronaldinho",
+  "name": "Ronaldinho",
+  "kind": "jugador",
+  "group": "Milan",
+  "attrs": {},
+  "triviaHints": [
+   "de la sonrisa y la magia en el Camp Nou"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "neymar",
+  "name": "Neymar",
+  "kind": "jugador",
+  "group": "PSG",
+  "attrs": {},
+  "triviaHints": [
+   "brasileño que pasó del Barcelona al PSG en 2017"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "zico",
+  "name": "Zico",
+  "kind": "jugador",
+  "group": "Flamengo",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Pelé blanco"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "kind": "jugador",
+  "group": "Real Madrid",
+  "attrs": {},
+  "triviaHints": [
+   "del festejo «siuu»"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pt"
+  }
+ },
+ {
+  "id": "eusebio",
+  "name": "Eusébio",
+  "kind": "jugador",
+  "group": "Benfica",
+  "attrs": {},
+  "triviaHints": [
+   "apodado la Pantera Negra"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pt"
+  }
+ },
+ {
+  "id": "zidane",
+  "name": "Zidane",
+  "kind": "jugador",
+  "group": "Juventus",
+  "attrs": {},
+  "triviaHints": [
+   "del cabezazo en la final de 2006"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "platini",
+  "name": "Platini",
+  "kind": "jugador",
+  "group": "Juventus",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó tres Balones de Oro seguidos"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "mbappe",
+  "name": "Mbappé",
+  "kind": "jugador",
+  "group": "PSG",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo tres goles en la final de 2022"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "henry",
+  "name": "Henry",
+  "kind": "jugador",
+  "group": "Arsenal",
+  "attrs": {},
+  "triviaHints": [
+   "máximo goleador histórico del Arsenal"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "cruyff",
+  "name": "Cruyff",
+  "kind": "jugador",
+  "group": "Ajax",
+  "attrs": {},
+  "triviaHints": [
+   "del giro que lleva su nombre"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nl"
+  }
+ },
+ {
+  "id": "van-basten",
+  "name": "Van Basten",
+  "kind": "jugador",
+  "group": "Milan",
+  "attrs": {},
+  "triviaHints": [
+   "de la volea en la Eurocopa 1988"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nl"
+  }
+ },
+ {
+  "id": "beckenbauer",
+  "name": "Beckenbauer",
+  "kind": "jugador",
+  "group": "Bayern",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Káiser"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "gerd-muller",
+  "name": "Gerd Müller",
+  "kind": "jugador",
+  "group": "Bayern",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Bombardero"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "iniesta",
+  "name": "Iniesta",
+  "kind": "jugador",
+  "group": "Barcelona",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo el gol de la final de 2010"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "casillas",
+  "name": "Casillas",
+  "kind": "jugador",
+  "group": "Real Madrid",
+  "attrs": {},
+  "triviaHints": [
+   "arquero capitán de España campeona en 2010"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "buffon",
+  "name": "Buffon",
+  "kind": "jugador",
+  "group": "Juventus",
+  "attrs": {},
+  "triviaHints": [
+   "arquero italiano campeón en 2006"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "maldini",
+  "name": "Maldini",
+  "kind": "jugador",
+  "group": "Milan",
+  "attrs": {},
+  "triviaHints": [
+   "capitán histórico que jugó siempre en el Milan"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "totti",
+  "name": "Totti",
+  "kind": "jugador",
+  "group": "Roma",
+  "attrs": {},
+  "triviaHints": [
+   "que jugó toda su carrera en la Roma"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "beckham",
+  "name": "Beckham",
+  "kind": "jugador",
+  "group": "Manchester United",
+  "attrs": {},
+  "triviaHints": [
+   "de los tiros libres con rosca"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb-eng"
+  }
+ },
+ {
+  "id": "bobby-charlton",
+  "name": "Bobby Charlton",
+  "kind": "jugador",
+  "group": "Manchester United",
+  "attrs": {},
+  "triviaHints": [
+   "campeón del mundo en 1966"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb-eng"
+  }
+ },
+ {
+  "id": "george-best",
+  "name": "George Best",
+  "kind": "jugador",
+  "group": "Manchester United",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el quinto Beatle"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb-nir"
+  }
+ },
+ {
+  "id": "puskas",
+  "name": "Puskás",
+  "kind": "jugador",
+  "group": "Real Madrid",
+  "attrs": {},
+  "triviaHints": [
+   "que da nombre al premio al mejor gol"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "hu"
+  }
+ },
+ {
+  "id": "modric",
+  "name": "Modrić",
+  "kind": "jugador",
+  "group": "Real Madrid",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó el Balón de Oro 2018"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "hr"
+  }
+ },
+ {
+  "id": "salah",
+  "name": "Salah",
+  "kind": "jugador",
+  "group": "Liverpool",
+  "attrs": {},
+  "triviaHints": [
+   "egipcio goleador de Anfield"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "eg"
+  }
+ },
+ {
+  "id": "haaland",
+  "name": "Haaland",
+  "kind": "jugador",
+  "group": "Manchester City",
+  "attrs": {},
+  "triviaHints": [
+   "noruego goleador récord de la Premier en 2022-23"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "no"
+  }
+ },
+ {
+  "id": "lewandowski",
+  "name": "Lewandowski",
+  "kind": "jugador",
+  "group": "Bayern",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo cinco goles en nueve minutos"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pl"
+  }
+ },
+ {
+  "id": "valderrama",
+  "name": "Valderrama",
+  "kind": "jugador",
+  "group": "Colombia",
+  "attrs": {},
+  "triviaHints": [
+   "de la melena rubia enrulada"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "co"
+  }
+ },
+ {
+  "id": "argentina",
+  "name": "Argentina",
+  "kind": "seleccion",
+  "group": "Argentina",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó el Mundial 2022",
+   "apodada la Albiceleste"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ar"
+  }
+ },
+ {
+  "id": "brasil",
+  "name": "Brasil",
+  "kind": "seleccion",
+  "group": "Brasil",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó cinco Mundiales"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "br"
+  }
+ },
+ {
+  "id": "uruguay",
+  "name": "Uruguay",
+  "kind": "seleccion",
+  "group": "Uruguay",
+  "attrs": {},
+  "triviaHints": [
+   "del Maracanazo"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "uy"
+  }
+ },
+ {
+  "id": "alemania",
+  "name": "Alemania",
+  "kind": "seleccion",
+  "group": "Alemania",
+  "attrs": {},
+  "triviaHints": [
+   "que goleó 7 a 1 a Brasil en 2014"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "de"
+  }
+ },
+ {
+  "id": "italia",
+  "name": "Italia",
+  "kind": "seleccion",
+  "group": "Italia",
+  "attrs": {},
+  "triviaHints": [
+   "apodada la Azzurra"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  }
+ },
+ {
+  "id": "francia",
+  "name": "Francia",
+  "kind": "seleccion",
+  "group": "Francia",
+  "attrs": {},
+  "triviaHints": [
+   "campeona del mundo en 1998 como local"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  }
+ },
+ {
+  "id": "espana",
+  "name": "España",
+  "kind": "seleccion",
+  "group": "España",
+  "attrs": {},
+  "triviaHints": [
+   "apodada la Roja"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "es"
+  }
+ },
+ {
+  "id": "inglaterra",
+  "name": "Inglaterra",
+  "kind": "seleccion",
+  "group": "Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó su único Mundial en 1966"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "gb-eng"
+  }
+ },
+ {
+  "id": "paises-bajos",
+  "name": "Países Bajos",
+  "kind": "seleccion",
+  "group": "Países Bajos",
+  "attrs": {},
+  "triviaHints": [
+   "apodada la Naranja Mecánica"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "nl"
+  }
+ },
+ {
+  "id": "croacia",
+  "name": "Croacia",
+  "kind": "seleccion",
+  "group": "Croacia",
+  "attrs": {},
+  "triviaHints": [
+   "finalista del Mundial 2018"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "hr"
+  }
+ },
+ {
+  "id": "portugal",
+  "name": "Portugal",
+  "kind": "seleccion",
+  "group": "Portugal",
+  "attrs": {},
+  "triviaHints": [
+   "campeona de la Eurocopa 2016"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "pt"
+  }
+ },
+ {
+  "id": "marruecos",
+  "name": "Marruecos",
+  "kind": "seleccion",
+  "group": "Marruecos",
+  "attrs": {},
+  "triviaHints": [
+   "primera africana semifinalista de un Mundial"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ma"
+  }
+ },
+ {
+  "id": "mexico",
+  "name": "México",
+  "kind": "seleccion",
+  "group": "México",
+  "attrs": {},
+  "triviaHints": [
+   "apodada el Tri"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "mx"
+  }
+ },
+ {
+  "id": "colombia",
+  "name": "Colombia",
+  "kind": "seleccion",
+  "group": "Colombia",
+  "attrs": {},
+  "triviaHints": [
+   "de camiseta amarilla apodada la Cafetera"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "co"
+  }
+ },
+ {
+  "id": "chile",
+  "name": "Chile",
+  "kind": "seleccion",
+  "group": "Chile",
+  "attrs": {},
+  "triviaHints": [
+   "bicampeona de la Copa América en 2015 y 2016"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cl"
+  }
+ },
+ {
+  "id": "champions-league",
+  "name": "Champions League",
+  "kind": "torneo",
+  "group": "Champions League",
+  "attrs": {},
+  "triviaHints": [
+   "de la «orejona», el máximo torneo de clubes de Europa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  }
+ },
+ {
+  "id": "europa-league",
+  "name": "Europa League",
+  "kind": "torneo",
+  "group": "Europa League",
+  "attrs": {},
+  "triviaHints": [
+   "el segundo torneo de clubes de Europa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  }
+ },
+ {
+  "id": "copa-libertadores",
+  "name": "Copa Libertadores",
+  "kind": "torneo",
+  "group": "Copa Libertadores",
+  "attrs": {},
+  "triviaHints": [
+   "el máximo torneo de clubes de Sudamérica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  }
+ },
+ {
+  "id": "copa-sudamericana",
+  "name": "Copa Sudamericana",
+  "kind": "torneo",
+  "group": "Copa Sudamericana",
+  "attrs": {},
+  "triviaHints": [
+   "el segundo torneo de clubes de la Conmebol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sports-medal"
+  }
+ },
+ {
+  "id": "mundial",
+  "name": "Mundial",
+  "kind": "torneo",
+  "group": "Mundial",
+  "attrs": {},
+  "triviaHints": [
+   "que se juega cada cuatro años entre selecciones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-showing-americas"
+  }
+ },
+ {
+  "id": "copa-america",
+  "name": "Copa América",
+  "kind": "torneo",
+  "group": "Copa América",
+  "attrs": {},
+  "triviaHints": [
+   "el torneo de selecciones más antiguo del continente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "eurocopa",
+  "name": "Eurocopa",
+  "kind": "torneo",
+  "group": "Eurocopa",
+  "attrs": {},
+  "triviaHints": [
+   "de selecciones europeas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  }
+ },
+ {
+  "id": "premier-league",
+  "name": "Premier League",
+  "kind": "torneo",
+  "group": "Premier League",
+  "attrs": {},
+  "triviaHints": [
+   "la liga inglesa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "la-liga",
+  "name": "La Liga",
+  "kind": "torneo",
+  "group": "La Liga",
+  "attrs": {},
+  "triviaHints": [
+   "la liga española"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  }
+ },
+ {
+  "id": "serie-a",
+  "name": "Serie A",
+  "kind": "torneo",
+  "group": "Serie A",
+  "attrs": {},
+  "triviaHints": [
+   "la liga italiana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  }
+ },
+ {
+  "id": "bundesliga",
+  "name": "Bundesliga",
+  "kind": "torneo",
+  "group": "Bundesliga",
+  "attrs": {},
+  "triviaHints": [
+   "la liga alemana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pretzel"
+  }
+ },
+ {
+  "id": "ligue-1",
+  "name": "Ligue 1",
+  "kind": "torneo",
+  "group": "Ligue 1",
+  "attrs": {},
+  "triviaHints": [
+   "la liga francesa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "croissant"
+  }
+ }
+]

@@ -9,13 +9,10 @@ export const THEMES = [
   { id: 'verde', name: 'Verde Táctico', bg: '#23402f', dot: '#2d503b' },
 ];
 
-export const BLOCKS = [
-  { name: 'Básico', from: 1, to: 20, coins: 15 },
-  { name: 'Intermedio I', from: 21, to: 55, coins: 25 },
-  { name: 'Intermedio II', from: 56, to: 105, coins: 40 },
-  { name: 'Avanzado', from: 106, to: 155, coins: 60 },
-  { name: 'Experto', from: 156, to: 200, coins: 85 },
-];
+export const BLOCKS = ['Básico', 'Intermedio I', 'Intermedio II', 'Avanzado', 'Experto'].map((name, i) => ({
+  name, from: i * 200 + 1, to: (i + 1) * 200, coins: [15, 25, 40, 60, 85][i],
+}));
+export const LEVELS = BLOCKS[BLOCKS.length - 1].to;
 
 export const blockOf = (level: number) => BLOCKS.find((b) => level <= b.to) ?? BLOCKS[BLOCKS.length - 1];
 

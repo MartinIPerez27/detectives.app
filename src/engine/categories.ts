@@ -2,6 +2,10 @@ import type { Category } from '../types';
 
 // To add a category: add data/facts/<id>.json, an entry here and its row phrasing in scripts/generate-levels.ts.
 export const CATEGORIES: Category[] = [
+  { id: 'futbol', name: 'Fútbol', group: 'Deportes', color: '#3B8EA5', icon: 'soccer-ball', columnNoun: 'Hincha' },
+  { id: 'basquet', name: 'Básquet', group: 'Deportes', color: '#3B8EA5', icon: 'basketball', columnNoun: 'Hincha' },
+  { id: 'tenis', name: 'Tenis', group: 'Deportes', color: '#3B8EA5', icon: 'tennis', columnNoun: 'Hincha' },
+  { id: 'formula1', name: 'Fórmula 1', group: 'Deportes', color: '#3B8EA5', icon: 'racing-car', columnNoun: 'Hincha' },
   { id: 'geografia', name: 'Geografía', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'globe', columnNoun: 'Viajero' },
   { id: 'mitologia', name: 'Mitología', group: 'Misterio y Fe', color: '#8A6BBF', icon: 'temple', columnNoun: 'Cronista' },
   { id: 'historia', name: 'Historia', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'crossed-swords', columnNoun: 'Historiador' },
@@ -15,6 +19,6 @@ export const CATEGORIES: Category[] = [
   { id: 'biblia', name: 'La Biblia', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'open-book', columnNoun: 'Lector' },
   { id: 'misterios', name: 'Misterios sin Resolver', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'magnifying-glass-tilted-left', columnNoun: 'Sabueso' },
   { id: 'asesinos_seriales', name: 'Asesinos Seriales', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'card-file-box', columnNoun: 'Perito' },
-  { id: 'deportes', name: 'Deportes', group: 'Deportes y Marcas', color: '#3B8EA5', icon: 'soccer-ball', columnNoun: 'Cronista' },
+  { id: 'deportes', name: 'Otros Deportes', group: 'Deportes', color: '#3B8EA5', icon: 'soccer-ball', columnNoun: 'Cronista' },
   { id: 'marcas', name: 'Marcas y Logos', group: 'Deportes y Marcas', color: '#C2703D', icon: 'bags', columnNoun: 'Cliente' },
 ];

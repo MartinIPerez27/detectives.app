@@ -46,6 +46,10 @@ export function countSolutions(board: Board, clues: Clue[], limit = 2): number {
   const caps = board.slots.map((row) => Array.from({ length: board.cols }, (_, c) => row.filter((m) => m & (1 << c)).length));
   const id = ([r, v]: Ref) => offset[r] + v;
   const cons = clues.map((c) => ({ c, v: c.refs.map(id) }));
+  const rows = board.slots.map((row, r) => row.map((_, v) => offset[r] + v));
+  const copies = board.slots.map((row) => row.reduce((map, m) => map.set(m, (map.get(m) ?? 0) + 1), new Map<number, number>()));
+  // Branch first on what the most clues talk about: contradictions show up sooner.
+  const degree = rowOf.map((_, i) => cons.filter((c) => c.v.includes(i)).length);
 
   // Remove every candidate that has no support; false = contradiction.
   function propagate(dom: number[][]): boolean {
@@ -74,7 +78,16 @@ export function countSolutions(board: Board, clues: Clue[], limit = 2): number {
         }
       }
       for (let r = 0; r < caps.length; r++) {
-        const vars = dom.map((_, i) => i).filter((i) => rowOf[i] === r);
+        const vars = rows[r];
+        // A slot already taken by as many values as it has places is gone for the rest.
+        for (const i of vars) {
+          if (dom[i].length !== 1) continue;
+          const mask = dom[i][0];
+          const taken = vars.filter((j) => dom[j].length === 1 && dom[j][0] === mask).length;
+          if (taken > copies[r].get(mask)!) return false;
+          if (taken === copies[r].get(mask)!)
+            for (const j of vars) if (dom[j].length > 1 && !narrow(j, dom[j].filter((m) => m !== mask))) return false;
+        }
         for (let col = 0; col < board.cols; col++) {
           const b = 1 << col;
           const fixed = vars.filter((i) => dom[i].every((m) => m & b));
@@ -97,7 +110,7 @@ export function countSolutions(board: Board, clues: Clue[], limit = 2): number {
     if (found >= limit || !propagate(dom)) return;
     let best = -1;
     for (let i = 0; i < dom.length; i++)
-      if (dom[i].length > 1 && (best < 0 || dom[i].length < dom[best].length)) best = i;
+      if (dom[i].length > 1 && (best < 0 || dom[i].length * (1 + degree[best]) < dom[best].length * (1 + degree[i]))) best = i;
     if (best < 0) { found++; return; }
     for (const mask of dom[best]) {
       const next = dom.slice();

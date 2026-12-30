@@ -39,8 +39,10 @@ Lista acordada. Todavía no está implementada.
 - [ ] Misterios: más casos argentinos
 - [ ] Marcas: marcas argentinas
 
-## Niveles (a confirmar)
-- [ ] 200 casos por dificultad (1000 por categoría), generados en el celular al abrirlos
+## Niveles
+- [x] 200 casos por dificultad (1000 por categoría), generados en el celular al abrirlos
+- [x] Fútbol, Básquet, Tenis y Fórmula 1, con escudos reales
+- [x] Pistas de ficha reescritas y botón "Actualizar"
 
 ## Deportes (categorías propias, pedidas por separado)
 - [ ] Fútbol: las 5 grandes ligas, Champions, Europa League, Libertadores, Sudamericana y Mundiales

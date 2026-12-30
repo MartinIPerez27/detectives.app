@@ -8,8 +8,8 @@ import PuzzleGrid from '../components/PuzzleGrid';
 import ShopModal, { type ShopItem } from '../components/ShopModal';
 import { play } from '../components/SoundManager';
 import { primary, secondary } from '../components/ui';
-import { PRICES, blockOf } from '../engine/economy';
-import { loadLevels } from '../engine/levelLoader';
+import { LEVELS, PRICES, blockOf } from '../engine/economy';
+import { loadLevel } from '../engine/levelLoader';
 import { colsOf } from '../engine/solver';
 import { finishCase, maxLives, newProgress, saveProgress, spend, useSave, getSave, type Progress } from '../store/gameStore';
 import type { Category, Level } from '../types';
@@ -20,7 +20,8 @@ export default function PlayPage({ category, id }: { category: Category; id: num
   const [level, setLevel] = useState<Level | null>(null);
   const [error, setError] = useState(false);
   useEffect(() => {
-    loadLevels(category.id).then((all) => (all[id - 1] ? setLevel(all[id - 1]) : setError(true))).catch(() => setError(true));
+    if (!Number.isInteger(id) || id < 1 || id > LEVELS) return setError(true);
+    loadLevel(category.id, id).then(setLevel).catch(() => setError(true));
   }, [category.id, id]);
 
   if (error || !level)
@@ -33,9 +34,12 @@ export default function PlayPage({ category, id }: { category: Category; id: num
   return <Board category={category} level={level} />;
 }
 
+const fingerprint = (level: Level) =>
+  [...JSON.stringify([level.solution, level.rows.map((r) => r.values.map((v) => v.id))])].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0, 0);
+
 function Board({ category, level }: { category: Category; level: Level }) {
-  // The suffix is the case generation: bump it when cases change, so old half-played boards are dropped.
-  const key = `${category.id}:${level.id}:2`;
+  // Tied to the board itself: if the data changes a case, its half-played state is not reused.
+  const key = `${category.id}:${level.id}:${fingerprint(level)}`;
   const save = useSave();
   const [progress, setProgress] = useState<Progress>(() => getSave().current[key] ?? newProgress());
   const [picker, setPicker] = useState<{ row: number; col: number; anchor: DOMRect } | null>(null);
@@ -215,7 +219,7 @@ function Board({ category, level }: { category: Category; level: Level }) {
           ))}
           <p className="flex items-center justify-between py-2 text-lg font-extrabold"><span>Monedas ganadas</span><span className="flex items-center gap-1"><Art name="coin" size={20} />+{result.total}</span></p>
           <div className="flex flex-col gap-3">
-            {level.id < 200 && <a href={`#/jugar/${category.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
+            {level.id < LEVELS && <a href={`#/jugar/${category.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
             <a href={`#/c/${category.id}`} className={secondary}>Volver a {category.name}</a>
           </div>
         </Modal>
