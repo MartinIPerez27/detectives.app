@@ -7,10 +7,8 @@ import type { Clue, ClueType, Fact, Level, Ref, Row, Value } from '../src/types'
 
 export const LEVELS = 200;
 
-interface AttrDef { key: string; label: string; icon: string; verb: string }
 interface Spec {
   entity: { label: string; icon: string; verb: string; know: string };
-  attrs: AttrDef[];
   flavor: { label: string; icon: string; verb: string; values: [string, string, string][] };
 }
 
@@ -18,130 +16,69 @@ const TRAVEL: Spec['flavor'] = { label: 'Viajó en', icon: 'plane', verb: 'viaj�
 const PAY: Spec['flavor'] = { label: 'Pagó con', icon: 'wallet', verb: 'pagó con {x}', values: [['cash', 'efectivo', 'banknote'], ['card', 'tarjeta', 'credit-card'], ['phone', 'celular', 'smartphone'], ['gift', 'regalo', 'gift'], ['qr', 'QR', 'qr-code'], ['coins', 'monedas', 'coins']] };
 const NOTES: Spec['flavor'] = { label: 'Anotó en', icon: 'book-open', verb: 'anotó en {x}', values: [['book', 'un libro', 'book'], ['scroll', 'un pergamino', 'scroll'], ['map', 'un mapa', 'map'], ['photo', 'fotos', 'camera'], ['audio', 'un audio', 'mic'], ['note', 'una libreta', 'notebook-pen']] };
 
+const DRINK: Spec['flavor'] = { label: 'Tomó', icon: '', verb: 'tomó {x}', values: [['mate', 'mate', 'mate'], ['coffee', 'café', 'hot-beverage'], ['tea', 'té', 'teacup-without-handle'], ['juice', 'jugo', 'beverage-box'], ['soda', 'gaseosa', 'cup-with-straw'], ['milk', 'leche', 'glass-of-milk']] };
+const CARRY: Spec['flavor'] = { label: 'Llevaba', icon: '', verb: 'llevaba {x}', values: [['umbrella', 'paraguas', 'umbrella'], ['backpack', 'mochila', 'backpack'], ['glasses', 'anteojos', 'glasses'], ['cap', 'gorra', 'billed-cap'], ['scarf', 'bufanda', 'scarf'], ['watch', 'reloj', 'watch']] };
+const PET: Spec['flavor'] = { label: 'Mascota', icon: '', verb: 'tiene {x}', values: [['dog', 'un perro', 'dog-face'], ['cat', 'un gato', 'cat-face'], ['parrot', 'un loro', 'parrot'], ['fish', 'un pez', 'tropical-fish'], ['rabbit', 'un conejo', 'rabbit-face'], ['turtle', 'una tortuga', 'turtle']] };
+
 const SPECS: Record<string, Spec> = {
   historia: {
     entity: { label: 'Personaje', icon: '', verb: 'estudió a {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'conflicto', label: 'Conflicto', icon: '', verb: 'investigó: {x}' },
-      { key: 'pais', label: 'Bando', icon: '', verb: 'revisó el bando: {x}' },
-    ],
     flavor: NOTES,
   },
   imperios_antiguos: {
     entity: { label: 'Figura', icon: '', verb: 'excavó la historia de {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'civilizacion', label: 'Civilización', icon: '', verb: 'visitó: {x}' },
-      { key: 'obra', label: 'Legado', icon: '', verb: 'fotografió: {x}' },
-    ],
     flavor: TRAVEL,
   },
   ciencia_espacio: {
     entity: { label: 'Hallazgo', icon: '', verb: 'presentó a {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'campo', label: 'Campo', icon: '', verb: 'habló de: {x}' },
-      { key: 'pais', label: 'Origen', icon: '', verb: 'consultó el archivo de {x}' },
-    ],
     flavor: NOTES,
   },
   superheroes: {
     entity: { label: 'Héroe', icon: '', verb: 'coleccionó a {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'poder', label: 'Poder', icon: '', verb: 'buscó: {x}' },
-      { key: 'rival', label: 'Rival', icon: '', verb: 'leyó sobre {x}' },
-      { key: 'base', label: 'Base', icon: '', verb: 'mapeó: {x}' },
-    ],
     flavor: PAY,
   },
   cine_series: {
     entity: { label: 'Título', icon: '', verb: 'vio «{x}»', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'director', label: 'Creador', icon: '', verb: 'siguió a {x}' },
-      { key: 'genero', label: 'Género', icon: '', verb: 'eligió: {x}' },
-      { key: 'decada', label: 'Década', icon: '', verb: 'vio algo de {x}' },
-    ],
     flavor: PAY,
   },
   videojuegos: {
     entity: { label: 'Juego', icon: '', verb: 'jugó a {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'estudio', label: 'Estudio', icon: '', verb: 'probó algo de {x}' },
-      { key: 'genero', label: 'Género', icon: '', verb: 'quería: {x}' },
-      { key: 'protagonista', label: 'Protagonista', icon: '', verb: 'controló a {x}' },
-    ],
     flavor: PAY,
   },
   musica: {
     entity: { label: 'Artista', icon: '', verb: 'escuchó a {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'genero', label: 'Género', icon: '', verb: 'bailó: {x}' },
-      { key: 'tema', label: 'Canción', icon: '', verb: 'cantó «{x}»' },
-    ],
     flavor: PAY,
   },
   tecnologia: {
     entity: { label: 'Invento', icon: '', verb: 'investigó: {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'creador', label: 'Creador', icon: '', verb: 'leyó sobre {x}' },
-      { key: 'pais', label: 'Origen', icon: '', verb: 'consultó el archivo de {x}' },
-    ],
     flavor: NOTES,
   },
   asesinos_seriales: {
     entity: { label: 'Archivo', icon: '', verb: 'abrió el expediente «{x}»', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'apodo', label: 'Apodo', icon: '', verb: 'investigó a «{x}»' },
-      { key: 'pais', label: 'Lugar', icon: '', verb: 'viajó a {x}' },
-    ],
     flavor: NOTES,
   },
   misterios: {
     entity: { label: 'Enigma', icon: '', verb: 'investigó: {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'pais', label: 'Lugar', icon: '', verb: 'rastreó {x}' },
-      { key: 'tipo', label: 'Tipo', icon: '', verb: 'clasificó: {x}' },
-    ],
     flavor: TRAVEL,
   },
   biblia: {
     entity: { label: 'Personaje', icon: '', verb: 'leyó sobre {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'libro', label: 'Libro', icon: '', verb: 'abrió {x}' },
-      { key: 'hecho', label: 'Hecho', icon: '', verb: 'contó: {x}' },
-      { key: 'lugar', label: 'Lugar', icon: '', verb: 'marcó en el mapa: {x}' },
-    ],
     flavor: NOTES,
   },
   deportes: {
     entity: { label: 'Deportista', icon: '', verb: 'entrevistó a {x}', know: 'tiene esta ficha: «{x}»' },
-    attrs: [
-      { key: 'disciplina', label: 'Disciplina', icon: '', verb: 'cubrió {x}' },
-      { key: 'apodo', label: 'Apodo', icon: '', verb: 'coreó «{x}»' },
-      { key: 'pais', label: 'Origen', icon: '', verb: 'viajó a {x}' },
-    ],
     flavor: TRAVEL,
   },
   geografia: {
     entity: { label: 'Destino', icon: 'map-pin', verb: 'fue a {x}', know: 'fue al país {x}' },
-    attrs: [
-      { key: 'capital', label: 'Capital', icon: 'landmark', verb: 'conoció {x}' },
-      { key: 'moneda', label: 'Moneda', icon: 'coins', verb: 'pagó en {x}' },
-    ],
     flavor: { label: 'Viajó en', icon: 'plane', verb: 'viajó en {x}', values: [['plane', 'avión', 'plane'], ['ship', 'barco', 'ship'], ['train', 'tren', 'train-front'], ['car', 'auto', 'car'], ['bike', 'bici', 'bike'], ['bus', 'micro', 'bus']] },
   },
   marcas: {
     entity: { label: 'Marca', icon: 'tag', verb: 'eligió {x}', know: 'eligió la marca {x}' },
-    attrs: [
-      { key: 'rubro', label: 'Rubro', icon: 'store', verb: 'buscaba {x}' },
-      { key: 'pais', label: 'Origen', icon: 'map-pin', verb: 'compró algo de {x}' },
-    ],
     flavor: { label: 'Pagó con', icon: 'wallet', verb: 'pagó con {x}', values: [['cash', 'efectivo', 'banknote'], ['card', 'tarjeta', 'credit-card'], ['phone', 'celular', 'smartphone'], ['gift', 'regalo', 'gift'], ['qr', 'QR', 'qr-code'], ['coins', 'monedas', 'coins']] },
   },
   mitologia: {
     entity: { label: 'Figura', icon: 'sparkles', verb: 'estudió a {x}', know: 'estudió la figura {x}' },
-    attrs: [
-      { key: 'simbolo', label: 'Símbolo', icon: 'shield', verb: 'dibujó: {x}' },
-      { key: 'dominio', label: 'Dominio', icon: 'sun', verb: 'escribió sobre {x}' },
-    ],
     flavor: { label: 'Anotó en', icon: 'book-open', verb: 'anotó en {x}', values: [['book', 'un libro', 'book'], ['scroll', 'un pergamino', 'scroll'], ['map', 'un mapa', 'map'], ['photo', 'fotos', 'camera'], ['audio', 'un audio', 'mic'], ['note', 'una libreta', 'notebook-pen']] },
   },
 };
@@ -150,10 +87,10 @@ const PEOPLE: [string, string][] = [['lucia', 'Lucía'], ['nacho', 'Nacho'], ['t
 
 export function tier(level: number) {
   if (level <= 20) return { cols: 2, rows: ['people', 'entity'], links: 0, splits: 0, locks: 0, direct: 3 };
-  if (level <= 55) return { cols: 3, rows: ['people', 'entity', 'attr'], links: 0, splits: 0, locks: 0, direct: 2 };
+  if (level <= 55) return { cols: 3, rows: ['people', 'entity', 'flavor'], links: 0, splits: 0, locks: 0, direct: 2 };
   if (level <= 105) return { cols: 4, rows: ['people', 'entity', 'flavor'], links: 1, splits: 0, locks: 0, direct: 2 };
-  if (level <= 155) return { cols: 5, rows: ['people', 'entity', 'attr', 'flavor'], links: 1, splits: 1, locks: 1, direct: 1 };
-  return { cols: 6, rows: ['people', 'entity', 'attr', 'flavor'], links: 2, splits: 2, locks: 2, direct: 1 };
+  if (level <= 155) return { cols: 5, rows: ['people', 'entity', 'flavor', 'flavor2'], links: 1, splits: 1, locks: 1, direct: 1 };
+  return { cols: 6, rows: ['people', 'entity', 'flavor', 'flavor2'], links: 2, splits: 2, locks: 2, direct: 1 };
 }
 
 function rng(seed: string) {
@@ -184,15 +121,10 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
   const rand = rng(`${categoryId}:${id}:${attempt}`);
   const t = tier(id);
   const n = t.cols;
-  const usable = spec.attrs.filter((a) => new Set(facts.map((f) => f.attrs[a.key])).size >= n);
-  const attr = usable[Math.floor(rand() * usable.length)];
-
-  // Entities with pairwise different attribute values, so every label is unambiguous.
-  const chosen: Fact[] = [];
-  for (const f of shuffle(facts, rand)) {
-    if (chosen.every((o) => o.attrs[attr.key] !== f.attrs[attr.key])) chosen.push(f);
-    if (chosen.length === n) break;
-  }
+  // Every row is independent, so no row can be read off another one.
+  const chosen = shuffle(facts, rand).slice(0, n);
+  const others = [TRAVEL, PAY, NOTES, DRINK, CARRY, PET].filter((f) => f.label !== spec.flavor.label);
+  const second = others[Math.floor(rand() * others.length)];
 
   const rows: Row[] = [];
   const solution: number[][] = [];
@@ -210,19 +142,16 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
       rows.push({ key, label: spec.entity.label, icon: spec.entity.icon, values: chosen.map((f) => ({ id: f.id, label: f.name, visual: f.visual })) });
       solution.push(singles());
       verbs.push(spec.entity.verb);
-    } else if (key === 'attr') {
-      rows.push({ key: attr.key, label: attr.label, icon: attr.icon, values: chosen.map((f) => ({ id: f.id, label: f.attrs[attr.key] })) });
-      // Attribute values belong to their entity, so the board never contradicts reality.
-      solution.push(solution[t.rows.indexOf('entity')].slice());
-      verbs.push(attr.verb);
     } else {
-      const picked = shuffle(spec.flavor.values, rand).slice(0, n - t.links);
+      const flavor = key === 'flavor2' ? second : spec.flavor;
+      const links = key === 'flavor2' ? 0 : t.links;
+      const picked = shuffle(flavor.values, rand).slice(0, n - links);
       const free = singles();
-      const masks = picked.map((_, i) => (i < t.links ? free.pop()! | free.pop()! : 0));
-      for (let i = t.links; i < picked.length; i++) masks[i] = free.pop()!;
-      rows.push({ key: 'flavor', label: spec.flavor.label, icon: spec.flavor.icon, values: picked.map(([v, label, icon]) => ({ id: v, label, visual: { type: 'icon', value: icon } })) });
+      const masks = picked.map((_, i) => (i < links ? free.pop()! | free.pop()! : 0));
+      for (let i = links; i < picked.length; i++) masks[i] = free.pop()!;
+      rows.push({ key, label: flavor.label, icon: flavor.icon, values: picked.map(([v, label, icon]) => ({ id: v, label, visual: { type: 'icon', value: icon } })) });
       solution.push(masks);
-      verbs.push(spec.flavor.verb);
+      verbs.push(flavor.verb);
     }
   }
 
@@ -252,11 +181,8 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
     }
   }
 
-  // "Who went to Peru saw Lima" tells a player nothing: never pair an entity with its own attribute row.
-  const trivial = (x: Ref, y: Ref) => [t.rows[x[0]], t.rows[y[0]]].sort().join() === 'attr,entity';
   const candidates: Clue[] = [];
   const push = (type: ClueType, refs: Ref[], num?: number) => {
-    if ((type === 'same' || type === 'notSame' || type === 'either') && refs.slice(1).some((r) => trivial(refs[0], r))) return;
     if (holds({ type, n: num }, refs.map(mask))) candidates.push({ type, refs, n: num, text: text(type, refs, num) });
   };
   for (const a of all) {
@@ -316,7 +242,8 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
     const v = Math.floor(rand() * n);
     const target: Ref = [entityRow, v];
     const who: Ref = [0, solution[0].findIndex((m) => m === mask(target))];
-    const hint = chosen[v].triviaHints[0];
+    const { apodo } = chosen[v].attrs;
+    const hint = categoryId === 'asesinos_seriales' ? `${apodo}, ${chosen[v].triviaHints[0]}` : chosen[v].triviaHints[0];
     if (who[1] >= 0) {
       clues.push({ type: 'same', refs: [who, target], know: true, text: `**${label(who)}** ${spec.entity.know.replace('{x}', hint)}.` });
     }

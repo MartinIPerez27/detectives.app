@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import type { Value, Visual } from '../types';
 import { asset } from './Art';
 
@@ -24,16 +24,46 @@ export function Picture({ visual, label }: { visual: Visual; label: string }) {
   return <img src={src} alt="" draggable={false} onError={() => setBroken(true)} className={`max-h-full max-w-full object-contain ${chip}`} />;
 }
 
+/** Shrinks name, then picture, until the badge fits its box without cutting any text. */
+function fit(box: HTMLElement) {
+  const host = box.parentElement!;
+  const picture = box.querySelector<HTMLElement>('[data-picture]');
+  const label = box.lastElementChild as HTMLElement;
+  label.style.fontSize = label.style.overflowWrap = '';
+  if (picture) picture.style.height = picture.style.width = picture.dataset.size!;
+  let font = parseFloat(getComputedStyle(label).fontSize);
+  let side = picture?.offsetHeight ?? 0;
+  const shrinkFont = () => (label.style.fontSize = `${(font -= 0.5)}px`);
+  while (font > 7 && label.scrollWidth > label.clientWidth) shrinkFont();
+  while (box.offsetHeight > host.clientHeight) {
+    if (picture && side > 16) picture.style.height = picture.style.width = `${(side -= 2)}px`;
+    else if (font > 7) shrinkFont();
+    else break;
+  }
+  if (label.scrollWidth > label.clientWidth) label.style.overflowWrap = 'anywhere';
+}
+
 /** Picture (if any) plus name. `size` is the picture box, any CSS length. */
 export default function EntityBadge({ value, size, text = 'text-[11px]' }: { value: Value; size: number | string; text?: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const length = typeof size === 'number' ? `${size}px` : size;
+  useLayoutEffect(() => {
+    const box = ref.current!;
+    fit(box);
+    // Again when the box resizes (rotation) and once the web font is in.
+    const observer = new ResizeObserver(() => fit(box));
+    observer.observe(box.parentElement!);
+    document.fonts.ready.then(() => box.isConnected && fit(box));
+    return () => observer.disconnect();
+  }, [value, length, text]);
   return (
-    <span className="flex w-full min-w-0 flex-col items-center">
+    <span ref={ref} className="flex w-full min-w-0 shrink-0 flex-col items-center">
       {value.visual && (
-        <span className="flex items-center justify-center" style={{ height: size, width: size, maxWidth: '100%' }}>
+        <span data-picture data-size={length} className="flex shrink-0 items-center justify-center" style={{ height: length, width: length, maxWidth: '100%' }}>
           <Picture visual={value.visual} label={value.label} />
         </span>
       )}
-      <span className={`w-full text-center leading-none font-bold break-words hyphens-auto ${text}`}>{value.label}</span>
+      <span className={`w-full text-center leading-none font-bold ${text}`}>{value.label}</span>
     </span>
   );
 }

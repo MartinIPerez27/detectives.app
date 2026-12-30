@@ -25,7 +25,7 @@ npm run build           # chequeo de tipos y build
 
 ## Cómo funciona un caso
 
-- Las columnas son posiciones (A a F) y las filas son quién, qué eligió y sus datos.
+- Las columnas son posiciones (A a F) y las filas son quién, qué eligió y datos independientes (cómo viajó, qué tomó, qué llevaba...). Todos los casos se pueden jugar en cualquier orden.
 - Celda con diagonal: lleva dos personas. Marco y esquina de color: dos columnas comparten la opción.
 - Las pistas "Saber del tema" son un atajo: todo caso se resuelve sin ellas.
 
@@ -41,7 +41,7 @@ npm run build           # chequeo de tipos y build
 
 1. `data/facts/<id>.json` con al menos 40 entidades.
 2. Registrarla en `src/engine/categories.ts`.
-3. Definir sus filas y frases en `SPECS` (`scripts/generate-levels.ts`).
+3. Definir sus frases en `SPECS` (`scripts/generate-levels.ts`).
 4. `npm run generate:levels && npm run verify:levels`.
 
 ## Créditos de arte

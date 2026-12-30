@@ -45,10 +45,12 @@ export default function CluePanel({ level, solved, marked, revealed, canPay, onR
   // Pending clues first, resolved ones sink to the bottom.
   const order = clues.map((_, i) => i).filter((i) => revealed || !clues[i].hidden).sort((a, b) => Number(solved[a]) - Number(solved[b]));
   const hidden = !revealed && clues.some((c) => c.hidden);
-  const card = 'relative flex min-h-[76px] items-center justify-center rounded-xl border-2 px-1.5 py-2 text-center text-[13px] leading-[1.15] font-semibold text-ink shadow-[0_3px_0_rgba(0,0,0,.25)]';
+  // Few clues get two wide columns and bigger type, so the tray does not sit half empty.
+  const roomy = order.length + (hidden ? 1 : 0) <= 8;
+  const card = `${roomy ? 'text-[17px]' : 'text-[15px]'} relative flex min-h-[88px] items-center justify-center rounded-xl border-2 px-1.5 py-2 text-center leading-[1.15] font-semibold text-ink shadow-[0_3px_0_rgba(0,0,0,.25)]`;
   return (
     <>
-    <ul aria-label="Pistas" className="grid grid-cols-3 gap-x-2 gap-y-2.5 px-2.5 pt-3 pb-4">
+    <ul aria-label="Pistas" className={`grid min-h-full gap-x-2 gap-y-2.5 px-2.5 pt-3 pb-4 [&>li]:max-h-44 ${roomy ? 'grid-cols-2' : 'grid-cols-3'}`}>
       {order.map((i) => (
         <li key={i}>
           <button type="button" onClick={() => setOpen(i)} className={`${card} h-full w-full ${solved[i] ? 'border-[#8fc46a] bg-[#cdebb0]' : marked === i ? 'border-red bg-[#ffe27a]' : 'border-card-edge bg-card'}`}>

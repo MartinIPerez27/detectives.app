@@ -21,6 +21,9 @@ const PEOPLE = {
 const ITEMS: Record<string, string> = {
   plane: 'airplane', ship: 'ship', 'train-front': 'locomotive', car: 'automobile', bike: 'bicycle', bus: 'bus',
   camera: 'camera', banknote: 'dollar-banknote', 'credit-card': 'credit-card', smartphone: 'mobile-phone', gift: 'wrapped-gift',
+  mate: 'mate', 'hot-beverage': 'hot-beverage', 'teacup-without-handle': 'teacup-without-handle', 'beverage-box': 'beverage-box', 'cup-with-straw': 'cup-with-straw', 'glass-of-milk': 'glass-of-milk',
+  umbrella: 'umbrella', backpack: 'backpack', glasses: 'glasses', 'billed-cap': 'billed-cap', scarf: 'scarf', watch: 'watch',
+  'dog-face': 'dog-face', 'cat-face': 'cat-face', parrot: 'parrot', 'tropical-fish': 'tropical-fish', 'rabbit-face': 'rabbit-face', turtle: 'turtle',
   coins: 'coin', book: 'blue-book', scroll: 'scroll', map: 'world-map', mic: 'studio-microphone', 'notebook-pen': 'notebook-with-decorative-cover',
   globe: 'globe-showing-americas', temple: 'classical-building', bags: 'shopping-bags',
   heart: 'red-heart', 'heart-empty': 'white-heart', coin: 'coin', bulb: 'light-bulb', sponge: 'sponge', pencil: 'pencil',

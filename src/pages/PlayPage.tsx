@@ -34,7 +34,8 @@ export default function PlayPage({ category, id }: { category: Category; id: num
 }
 
 function Board({ category, level }: { category: Category; level: Level }) {
-  const key = `${category.id}:${level.id}`;
+  // The suffix is the case generation: bump it when cases change, so old half-played boards are dropped.
+  const key = `${category.id}:${level.id}:2`;
   const save = useSave();
   const [progress, setProgress] = useState<Progress>(() => getSave().current[key] ?? newProgress());
   const [picker, setPicker] = useState<{ row: number; col: number; anchor: DOMRect } | null>(null);

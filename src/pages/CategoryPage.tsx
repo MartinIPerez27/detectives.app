@@ -31,18 +31,13 @@ export default function CategoryPage({ category }: { category: Category }) {
       <ul className="grid grid-cols-5 gap-2.5 px-3">
         {Array.from({ length: to - from + 1 }, (_, i) => from + i).map((id) => {
           const result = done[id];
-          const open = !!result || id <= next;
-          const cls = `relative flex aspect-square items-center justify-center rounded-2xl text-lg font-extrabold shadow-[0_4px_0_rgba(0,0,0,.35)] ${result ? 'bg-go text-ink' : id === next ? 'bg-folder text-ink ring-4 ring-red' : open ? 'bg-folder text-ink' : 'bg-slot'}`;
+          const cls = `relative flex aspect-square items-center justify-center rounded-2xl text-lg font-extrabold shadow-[0_4px_0_rgba(0,0,0,.35)] ${result ? 'bg-go text-ink' : id === next ? 'bg-folder text-ink ring-4 ring-red' : 'bg-folder text-ink'}`;
           return (
             <li key={id}>
-              {open ? (
-                <a href={`#/jugar/${category.id}/${id}`} className={cls} aria-label={`Caso ${id}${result?.perfect ? ', sin errores' : result ? ', resuelto' : ''}`}>
-                  {id}
-                  {result?.perfect && <Art name="star" size={18} className="absolute -top-1 -right-1" />}
-                </a>
-              ) : (
-                <span className={cls}><Art name="lock" size={22} /><span className="sr-only">Caso {id} bloqueado</span></span>
-              )}
+              <a href={`#/jugar/${category.id}/${id}`} className={cls} aria-label={`Caso ${id}${result?.perfect ? ', sin errores' : result ? ', resuelto' : ''}`}>
+                {id}
+                {result?.perfect && <Art name="star" size={18} className="absolute -top-1 -right-1" />}
+              </a>
             </li>
           );
         })}
