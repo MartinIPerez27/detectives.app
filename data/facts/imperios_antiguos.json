@@ -1,0 +1,632 @@
+[
+ {
+  "id": "ramses-ii",
+  "name": "Ramsés II",
+  "attrs": {
+   "civilizacion": "Egipto del Imperio Nuevo",
+   "obra": "Abu Simbel"
+  },
+  "triviaHints": [
+   "del tratado de paz con los hititas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  }
+ },
+ {
+  "id": "keops",
+  "name": "Keops",
+  "attrs": {
+   "civilizacion": "Egipto del Imperio Antiguo",
+   "obra": "Gran Pirámide"
+  },
+  "triviaHints": [
+   "faraón de la mayor pirámide de Guiza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mountain"
+  }
+ },
+ {
+  "id": "tutankamon",
+  "name": "Tutankamón",
+  "attrs": {
+   "civilizacion": "Dinastía XVIII",
+   "obra": "Tumba intacta"
+  },
+  "triviaHints": [
+   "cuya tumba halló Howard Carter"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "cleopatra",
+  "name": "Cleopatra",
+  "attrs": {
+   "civilizacion": "Egipto ptolemaico",
+   "obra": "Alianza con Roma"
+  },
+  "triviaHints": [
+   "que según la historia murió por un áspid"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snake"
+  }
+ },
+ {
+  "id": "hatshepsut",
+  "name": "Hatshepsut",
+  "attrs": {
+   "civilizacion": "Tebas",
+   "obra": "Templo en Deir el-Bahari"
+  },
+  "triviaHints": [
+   "mujer que gobernó como faraón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman"
+  }
+ },
+ {
+  "id": "akenaton",
+  "name": "Akenatón",
+  "attrs": {
+   "civilizacion": "Amarna",
+   "obra": "Culto a Atón"
+  },
+  "triviaHints": [
+   "que impuso el culto al disco solar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  }
+ },
+ {
+  "id": "hammurabi",
+  "name": "Hammurabi",
+  "attrs": {
+   "civilizacion": "Babilonia antigua",
+   "obra": "Código de leyes"
+  },
+  "triviaHints": [
+   "del ojo por ojo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  }
+ },
+ {
+  "id": "nabucodonosor-ii",
+  "name": "Nabucodonosor II",
+  "attrs": {
+   "civilizacion": "Imperio neobabilónico",
+   "obra": "Puerta de Ishtar"
+  },
+  "triviaHints": [
+   "al que se le atribuyen los jardines colgantes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "palm-tree"
+  }
+ },
+ {
+  "id": "gilgamesh",
+  "name": "Gilgamesh",
+  "attrs": {
+   "civilizacion": "Sumeria",
+   "obra": "Murallas de Uruk"
+  },
+  "triviaHints": [
+   "héroe de la epopeya más antigua"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brick"
+  }
+ },
+ {
+  "id": "sargon",
+  "name": "Sargón",
+  "attrs": {
+   "civilizacion": "Acad",
+   "obra": "Primer imperio"
+  },
+  "triviaHints": [
+   "que según la leyenda fue abandonado en una canasta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "basket"
+  }
+ },
+ {
+  "id": "asurbanipal",
+  "name": "Asurbanipal",
+  "attrs": {
+   "civilizacion": "Asiria",
+   "obra": "Biblioteca de Nínive"
+  },
+  "triviaHints": [
+   "que reunió miles de tablillas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  }
+ },
+ {
+  "id": "ciro-ii",
+  "name": "Ciro II",
+  "attrs": {
+   "civilizacion": "Persia aqueménida",
+   "obra": "Cilindro de Ciro"
+  },
+  "triviaHints": [
+   "que permitió volver a los judíos de Babilonia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  }
+ },
+ {
+  "id": "dario-i",
+  "name": "Darío I",
+  "attrs": {
+   "civilizacion": "Imperio persa",
+   "obra": "Persépolis"
+  },
+  "triviaHints": [
+   "derrotado en Maratón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  }
+ },
+ {
+  "id": "jerjes",
+  "name": "Jerjes",
+  "attrs": {
+   "civilizacion": "Persia",
+   "obra": "Paso de las Termópilas"
+  },
+  "triviaHints": [
+   "que hizo azotar el mar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  }
+ },
+ {
+  "id": "leonidas",
+  "name": "Leónidas",
+  "attrs": {
+   "civilizacion": "Esparta",
+   "obra": "Defensa de los 300"
+  },
+  "triviaHints": [
+   "rey que cayó en las Termópilas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shield"
+  }
+ },
+ {
+  "id": "pericles",
+  "name": "Pericles",
+  "attrs": {
+   "civilizacion": "Atenas clásica",
+   "obra": "Partenón"
+  },
+  "triviaHints": [
+   "que dio nombre a su siglo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "owl"
+  }
+ },
+ {
+  "id": "socrates",
+  "name": "Sócrates",
+  "attrs": {
+   "civilizacion": "Filosofía ateniense",
+   "obra": "Método mayéutico"
+  },
+  "triviaHints": [
+   "que bebió la cicuta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "thinking-face"
+  }
+ },
+ {
+  "id": "platon",
+  "name": "Platón",
+  "attrs": {
+   "civilizacion": "La Academia",
+   "obra": "La República"
+  },
+  "triviaHints": [
+   "de la alegoría de la caverna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "candle"
+  }
+ },
+ {
+  "id": "aristoteles",
+  "name": "Aristóteles",
+  "attrs": {
+   "civilizacion": "El Liceo",
+   "obra": "La Lógica"
+  },
+  "triviaHints": [
+   "maestro de Alejandro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "open-book"
+  }
+ },
+ {
+  "id": "alejandro-magno",
+  "name": "Alejandro Magno",
+  "attrs": {
+   "civilizacion": "Macedonia",
+   "obra": "Imperio hasta la India"
+  },
+  "triviaHints": [
+   "que montaba a Bucéfalo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  }
+ },
+ {
+  "id": "arquimedes",
+  "name": "Arquímedes",
+  "attrs": {
+   "civilizacion": "Siracusa",
+   "obra": "Principio de flotación"
+  },
+  "triviaHints": [
+   "que gritó eureka"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bathtub"
+  }
+ },
+ {
+  "id": "homero",
+  "name": "Homero",
+  "attrs": {
+   "civilizacion": "Grecia arcaica",
+   "obra": "La Ilíada"
+  },
+  "triviaHints": [
+   "poeta ciego de la guerra de Troya"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-note"
+  }
+ },
+ {
+  "id": "augusto",
+  "name": "Augusto",
+  "attrs": {
+   "civilizacion": "Principado romano",
+   "obra": "Paz romana"
+  },
+  "triviaHints": [
+   "primer emperador de Roma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  }
+ },
+ {
+  "id": "neron",
+  "name": "Nerón",
+  "attrs": {
+   "civilizacion": "Dinastía Julio-Claudia",
+   "obra": "Casa Dorada"
+  },
+  "triviaHints": [
+   "emperador durante el gran incendio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  }
+ },
+ {
+  "id": "trajano",
+  "name": "Trajano",
+  "attrs": {
+   "civilizacion": "Roma en su apogeo",
+   "obra": "Columna conmemorativa"
+  },
+  "triviaHints": [
+   "que conquistó Dacia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  }
+ },
+ {
+  "id": "adriano",
+  "name": "Adriano",
+  "attrs": {
+   "civilizacion": "Britania romana",
+   "obra": "Muralla del norte"
+  },
+  "triviaHints": [
+   "que frenó a los pictos con piedra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "construction"
+  }
+ },
+ {
+  "id": "constantino",
+  "name": "Constantino",
+  "attrs": {
+   "civilizacion": "Imperio romano cristiano",
+   "obra": "Edicto de Milán"
+  },
+  "triviaHints": [
+   "que refundó Bizancio con su nombre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "latin-cross"
+  }
+ },
+ {
+  "id": "marco-aurelio",
+  "name": "Marco Aurelio",
+  "attrs": {
+   "civilizacion": "Dinastía Antonina",
+   "obra": "Meditaciones"
+  },
+  "triviaHints": [
+   "emperador filósofo estoico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  }
+ },
+ {
+  "id": "vespasiano",
+  "name": "Vespasiano",
+  "attrs": {
+   "civilizacion": "Dinastía Flavia",
+   "obra": "Coliseo"
+  },
+  "triviaHints": [
+   "que puso impuesto a la orina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "stadium"
+  }
+ },
+ {
+  "id": "espartaco",
+  "name": "Espartaco",
+  "attrs": {
+   "civilizacion": "Rebelión de esclavos",
+   "obra": "Revuelta de Capua"
+  },
+  "triviaHints": [
+   "gladiador que desafió a Roma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  }
+ },
+ {
+  "id": "ciceron",
+  "name": "Cicerón",
+  "attrs": {
+   "civilizacion": "República tardía",
+   "obra": "Catilinarias"
+  },
+  "triviaHints": [
+   "el orador más famoso de Roma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "speaking-head"
+  }
+ },
+ {
+  "id": "atila",
+  "name": "Atila",
+  "attrs": {
+   "civilizacion": "Los hunos",
+   "obra": "Invasión de Italia"
+  },
+  "triviaHints": [
+   "llamado el azote de Dios"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bow-and-arrow"
+  }
+ },
+ {
+  "id": "justiniano",
+  "name": "Justiniano",
+  "attrs": {
+   "civilizacion": "Bizancio",
+   "obra": "Santa Sofía"
+  },
+  "triviaHints": [
+   "que compiló el derecho romano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "church"
+  }
+ },
+ {
+  "id": "qin-shi-huang",
+  "name": "Qin Shi Huang",
+  "attrs": {
+   "civilizacion": "China Qin",
+   "obra": "Guerreros de terracota"
+  },
+  "triviaHints": [
+   "primer emperador chino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon"
+  }
+ },
+ {
+  "id": "confucio",
+  "name": "Confucio",
+  "attrs": {
+   "civilizacion": "China de los Zhou",
+   "obra": "Analectas"
+  },
+  "triviaHints": [
+   "maestro de la armonía y el respeto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yin-yang"
+  }
+ },
+ {
+  "id": "ashoka",
+  "name": "Ashoka",
+  "attrs": {
+   "civilizacion": "India maurya",
+   "obra": "Pilares con edictos"
+  },
+  "triviaHints": [
+   "que abrazó el budismo tras Kalinga"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wheel-of-dharma"
+  }
+ },
+ {
+  "id": "pacal",
+  "name": "Pacal",
+  "attrs": {
+   "civilizacion": "Mayas de Palenque",
+   "obra": "Templo de las Inscripciones"
+  },
+  "triviaHints": [
+   "de la célebre lápida esculpida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "derelict-house"
+  }
+ },
+ {
+  "id": "pachacutec",
+  "name": "Pachacútec",
+  "attrs": {
+   "civilizacion": "Incas",
+   "obra": "Machu Picchu"
+  },
+  "triviaHints": [
+   "que transformó el Cusco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snow-capped-mountain"
+  }
+ },
+ {
+  "id": "moctezuma-ii",
+  "name": "Moctezuma II",
+  "attrs": {
+   "civilizacion": "Mexicas",
+   "obra": "Gran Tenochtitlán"
+  },
+  "triviaHints": [
+   "que recibió a los españoles"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "feather"
+  }
+ },
+ {
+  "id": "minos",
+  "name": "Minos",
+  "attrs": {
+   "civilizacion": "Creta minoica",
+   "obra": "Palacio de Cnosos"
+  },
+  "triviaHints": [
+   "del laberinto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ox"
+  }
+ },
+ {
+  "id": "salomon",
+  "name": "Salomón",
+  "attrs": {
+   "civilizacion": "Reino de Israel",
+   "obra": "Primer Templo"
+  },
+  "triviaHints": [
+   "famoso por su sabiduría"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "owl"
+  }
+ },
+ {
+  "id": "zenobia",
+  "name": "Zenobia",
+  "attrs": {
+   "civilizacion": "Palmira",
+   "obra": "Reino del desierto"
+  },
+  "triviaHints": [
+   "reina que desafió a Aureliano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camel"
+  }
+ }
+]

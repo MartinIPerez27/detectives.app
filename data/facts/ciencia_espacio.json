@@ -1,0 +1,674 @@
+[
+ {
+  "id": "einstein",
+  "name": "Einstein",
+  "attrs": {
+   "campo": "Relatividad",
+   "pais": "Alemania"
+  },
+  "triviaHints": [
+   "de la fórmula E=mc²"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "atom-symbol"
+  },
+  "year": 1915
+ },
+ {
+  "id": "newton",
+  "name": "Newton",
+  "attrs": {
+   "campo": "Gravitación",
+   "pais": "Inglaterra"
+  },
+  "triviaHints": [
+   "de la manzana que cae"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  },
+  "year": 1687
+ },
+ {
+  "id": "galileo",
+  "name": "Galileo",
+  "attrs": {
+   "campo": "Astronomía con telescopio",
+   "pais": "Toscana"
+  },
+  "triviaHints": [
+   "que descubrió las lunas de Júpiter"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "telescope"
+  },
+  "year": 1610
+ },
+ {
+  "id": "copernico",
+  "name": "Copérnico",
+  "attrs": {
+   "campo": "Heliocentrismo",
+   "pais": "Polonia"
+  },
+  "triviaHints": [
+   "que puso al Sol en el centro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  },
+  "year": 1543
+ },
+ {
+  "id": "kepler",
+  "name": "Kepler",
+  "attrs": {
+   "campo": "Órbitas elípticas",
+   "pais": "Sacro Imperio"
+  },
+  "triviaHints": [
+   "de las tres leyes del movimiento planetario"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ringed-planet"
+  },
+  "year": 1609
+ },
+ {
+  "id": "darwin",
+  "name": "Darwin",
+  "attrs": {
+   "campo": "Evolución",
+   "pais": "Reino Unido"
+  },
+  "triviaHints": [
+   "que viajó en el Beagle"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "turtle"
+  },
+  "year": 1859
+ },
+ {
+  "id": "marie-curie",
+  "name": "Marie Curie",
+  "attrs": {
+   "campo": "Radiactividad",
+   "pais": "Francia"
+  },
+  "triviaHints": [
+   "que ganó dos premios Nobel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "test-tube"
+  },
+  "year": 1898
+ },
+ {
+  "id": "pasteur",
+  "name": "Pasteur",
+  "attrs": {
+   "campo": "Microbiología",
+   "pais": "Francia"
+  },
+  "triviaHints": [
+   "que creó la vacuna antirrábica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microbe"
+  },
+  "year": 1885
+ },
+ {
+  "id": "fleming",
+  "name": "Fleming",
+  "attrs": {
+   "campo": "Penicilina",
+   "pais": "Escocia"
+  },
+  "triviaHints": [
+   "que notó un moho que mataba bacterias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "petri-dish"
+  },
+  "year": 1928
+ },
+ {
+  "id": "mendel",
+  "name": "Mendel",
+  "attrs": {
+   "campo": "Genética",
+   "pais": "Imperio austríaco"
+  },
+  "triviaHints": [
+   "que experimentó con arvejas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "seedling"
+  },
+  "year": 1865
+ },
+ {
+  "id": "franklin",
+  "name": "Franklin",
+  "attrs": {
+   "campo": "Estructura del ADN",
+   "pais": "Inglaterra"
+  },
+  "triviaHints": [
+   "de la fotografía 51"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dna"
+  },
+  "year": 1952
+ },
+ {
+  "id": "mendeleyev",
+  "name": "Mendeléyev",
+  "attrs": {
+   "campo": "Tabla periódica",
+   "pais": "Rusia"
+  },
+  "triviaHints": [
+   "que dejó huecos para elementos futuros"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alembic"
+  },
+  "year": 1869
+ },
+ {
+  "id": "tesla",
+  "name": "Tesla",
+  "attrs": {
+   "campo": "Corriente alterna",
+   "pais": "Estados Unidos"
+  },
+  "triviaHints": [
+   "serbio rival de Edison"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  },
+  "year": 1888
+ },
+ {
+  "id": "faraday",
+  "name": "Faraday",
+  "attrs": {
+   "campo": "Inducción",
+   "pais": "Gran Bretaña"
+  },
+  "triviaHints": [
+   "de la jaula que aísla campos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magnet"
+  },
+  "year": 1831
+ },
+ {
+  "id": "hawking",
+  "name": "Hawking",
+  "attrs": {
+   "campo": "Agujeros negros",
+   "pais": "Universidad de Cambridge"
+  },
+  "triviaHints": [
+   "autor de Breve historia del tiempo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hole"
+  },
+  "year": 1974
+ },
+ {
+  "id": "hubble",
+  "name": "Hubble",
+  "attrs": {
+   "campo": "Expansión del universo",
+   "pais": "Observatorio Wilson"
+  },
+  "triviaHints": [
+   "cuyo nombre lleva un telescopio espacial"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "milky-way"
+  },
+  "year": 1929
+ },
+ {
+  "id": "houssay",
+  "name": "Houssay",
+  "attrs": {
+   "campo": "Fisiología",
+   "pais": "Argentina"
+  },
+  "triviaHints": [
+   "primer Nobel argentino de ciencias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "stethoscope"
+  },
+  "year": 1947
+ },
+ {
+  "id": "leloir",
+  "name": "Leloir",
+  "attrs": {
+   "campo": "Bioquímica",
+   "pais": "Argentina"
+  },
+  "triviaHints": [
+   "que ganó el Nobel de Química estudiando azúcares"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "candy"
+  },
+  "year": 1970
+ },
+ {
+  "id": "milstein",
+  "name": "Milstein",
+  "attrs": {
+   "campo": "Anticuerpos monoclonales",
+   "pais": "Argentina"
+  },
+  "triviaHints": [
+   "Nobel de Medicina nacido en Bahía Blanca"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "syringe"
+  },
+  "year": 1984
+ },
+ {
+  "id": "favaloro",
+  "name": "Favaloro",
+  "attrs": {
+   "campo": "Bypass coronario",
+   "pais": "La Plata"
+  },
+  "triviaHints": [
+   "del primer bypass con vena safena"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "anatomical-heart"
+  },
+  "year": 1967
+ },
+ {
+  "id": "turing",
+  "name": "Turing",
+  "attrs": {
+   "campo": "Computación",
+   "pais": "Manchester"
+  },
+  "triviaHints": [
+   "que descifró la máquina Enigma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "laptop"
+  },
+  "year": 1936
+ },
+ {
+  "id": "ada-lovelace",
+  "name": "Ada Lovelace",
+  "attrs": {
+   "campo": "Programación",
+   "pais": "Londres"
+  },
+  "triviaHints": [
+   "que escribió el primer algoritmo para una máquina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "abacus"
+  },
+  "year": 1843
+ },
+ {
+  "id": "gagarin",
+  "name": "Gagarin",
+  "attrs": {
+   "campo": "Primer humano en órbita",
+   "pais": "Unión Soviética"
+  },
+  "triviaHints": [
+   "que voló en la Vostok 1"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rocket"
+  },
+  "year": 1961
+ },
+ {
+  "id": "tereshkova",
+  "name": "Tereshkova",
+  "attrs": {
+   "campo": "Primera cosmonauta",
+   "pais": "Unión Soviética"
+  },
+  "triviaHints": [
+   "primera mujer en el espacio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-astronaut"
+  },
+  "year": 1963
+ },
+ {
+  "id": "armstrong",
+  "name": "Armstrong",
+  "attrs": {
+   "campo": "Primer alunizaje",
+   "pais": "Ohio"
+  },
+  "triviaHints": [
+   "que dio el primer paso en la Luna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "full-moon"
+  },
+  "year": 1969
+ },
+ {
+  "id": "laika",
+  "name": "Laika",
+  "attrs": {
+   "campo": "Primer ser vivo en órbita",
+   "pais": "Moscú"
+  },
+  "triviaHints": [
+   "la perra del Sputnik 2"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog"
+  },
+  "year": 1957
+ },
+ {
+  "id": "sputnik-1",
+  "name": "Sputnik 1",
+  "attrs": {
+   "campo": "Primer satélite",
+   "pais": "Unión Soviética"
+  },
+  "triviaHints": [
+   "la esfera que emitía un bip"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite"
+  },
+  "year": 1957
+ },
+ {
+  "id": "apolo-13",
+  "name": "Apolo 13",
+  "attrs": {
+   "campo": "Rescate en el espacio",
+   "pais": "NASA"
+  },
+  "triviaHints": [
+   "del «Houston, tenemos un problema»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "warning"
+  },
+  "year": 1970
+ },
+ {
+  "id": "voyager-1",
+  "name": "Voyager 1",
+  "attrs": {
+   "campo": "Espacio interestelar",
+   "pais": "Agencia estadounidense"
+  },
+  "triviaHints": [
+   "que lleva un disco de oro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite-antenna"
+  },
+  "year": 1977
+ },
+ {
+  "id": "curiosity",
+  "name": "Curiosity",
+  "attrs": {
+   "campo": "Exploración de Marte",
+   "pais": "Laboratorio JPL"
+  },
+  "triviaHints": [
+   "el robot que recorre el cráter Gale"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  },
+  "year": 2012
+ },
+ {
+  "id": "rosetta",
+  "name": "Rosetta",
+  "attrs": {
+   "campo": "Aterrizaje en un cometa",
+   "pais": "ESA"
+  },
+  "triviaHints": [
+   "que soltó el módulo Philae"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "comet"
+  },
+  "year": 2014
+ },
+ {
+  "id": "james-webb",
+  "name": "James Webb",
+  "attrs": {
+   "campo": "Visión infrarroja",
+   "pais": "NASA, ESA y CSA"
+  },
+  "triviaHints": [
+   "del espejo dorado hexagonal"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glowing-star"
+  },
+  "year": 2021
+ },
+ {
+  "id": "luna",
+  "name": "Luna",
+  "attrs": {
+   "campo": "Satélite natural",
+   "pais": "Sistema Tierra"
+  },
+  "triviaHints": [
+   "que provoca las mareas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crescent-moon"
+  },
+  "year": 1609
+ },
+ {
+  "id": "marte",
+  "name": "Marte",
+  "attrs": {
+   "campo": "Planeta rojo",
+   "pais": "Cuarta órbita"
+  },
+  "triviaHints": [
+   "que tiene el monte Olimpo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-circle"
+  },
+  "year": 1877
+ },
+ {
+  "id": "jupiter",
+  "name": "Júpiter",
+  "attrs": {
+   "campo": "Gigante gaseoso",
+   "pais": "Quinta órbita"
+  },
+  "triviaHints": [
+   "de la Gran Mancha Roja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "orange-circle"
+  },
+  "year": 1665
+ },
+ {
+  "id": "saturno",
+  "name": "Saturno",
+  "attrs": {
+   "campo": "Anillos",
+   "pais": "Sexta órbita"
+  },
+  "triviaHints": [
+   "que flotaría en el agua"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ringed-planet"
+  },
+  "year": 1655
+ },
+ {
+  "id": "venus",
+  "name": "Venus",
+  "attrs": {
+   "campo": "Efecto invernadero",
+   "pais": "Segunda órbita"
+  },
+  "triviaHints": [
+   "el planeta más caliente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "year": 1761
+ },
+ {
+  "id": "pluton",
+  "name": "Plutón",
+  "attrs": {
+   "campo": "Planeta enano",
+   "pais": "Cinturón de Kuiper"
+  },
+  "triviaHints": [
+   "que dejó de ser planeta en 2006"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ice"
+  },
+  "year": 1930
+ },
+ {
+  "id": "halley",
+  "name": "Halley",
+  "attrs": {
+   "campo": "Cometa periódico",
+   "pais": "Órbita de 76 años"
+  },
+  "triviaHints": [
+   "que volvió a verse en 1986"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shooting-star"
+  },
+  "year": 1705
+ },
+ {
+  "id": "sagan",
+  "name": "Sagan",
+  "attrs": {
+   "campo": "Divulgación",
+   "pais": "Nueva York"
+  },
+  "triviaHints": [
+   "que presentó la serie Cosmos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "television"
+  },
+  "year": 1980
+ },
+ {
+  "id": "lemaitre",
+  "name": "Lemaître",
+  "attrs": {
+   "campo": "Big Bang",
+   "pais": "Bélgica"
+  },
+  "triviaHints": [
+   "sacerdote que propuso el átomo primigenio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "collision"
+  },
+  "year": 1927
+ },
+ {
+  "id": "hipocrates",
+  "name": "Hipócrates",
+  "attrs": {
+   "campo": "Medicina",
+   "pais": "Grecia antigua"
+  },
+  "triviaHints": [
+   "del juramento de los médicos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "medical-symbol"
+  },
+  "year": -400
+ }
+]

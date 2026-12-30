@@ -26,14 +26,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        runtimeCaching: [
-          {
-            urlPattern: ({ url }) => url.pathname.includes('/levels/'),
-            handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'levels' },
-          },
-        ],
+        // Every case is precached, so all categories work offline from the first visit.
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
       },
     }),
   ],

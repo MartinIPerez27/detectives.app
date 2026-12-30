@@ -4,5 +4,17 @@ import type { Category } from '../types';
 export const CATEGORIES: Category[] = [
   { id: 'geografia', name: 'Geografía', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'globe', columnNoun: 'Viajero' },
   { id: 'mitologia', name: 'Mitología', group: 'Misterio y Fe', color: '#8A6BBF', icon: 'temple', columnNoun: 'Cronista' },
+  { id: 'historia', name: 'Historia', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'crossed-swords', columnNoun: 'Historiador' },
+  { id: 'imperios_antiguos', name: 'Imperios Antiguos', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'amphora', columnNoun: 'Arqueólogo' },
+  { id: 'ciencia_espacio', name: 'Ciencia y Espacio', group: 'Ciencia y Tecnología', color: '#3B8EA5', icon: 'rocket', columnNoun: 'Investigador' },
+  { id: 'tecnologia', name: 'Tecnología e Inventos', group: 'Ciencia y Tecnología', color: '#3B8EA5', icon: 'light-bulb', columnNoun: 'Inventor' },
+  { id: 'cine_series', name: 'Cine y Series', group: 'Cultura Pop', color: '#3B8EA5', icon: 'clapper-board', columnNoun: 'Espectador' },
+  { id: 'musica', name: 'Música', group: 'Cultura Pop', color: '#3B8EA5', icon: 'guitar', columnNoun: 'Oyente' },
+  { id: 'videojuegos', name: 'Videojuegos', group: 'Cultura Pop', color: '#3B8EA5', icon: 'video-game', columnNoun: 'Jugador' },
+  { id: 'superheroes', name: 'Superhéroes', group: 'Cultura Pop', color: '#3B8EA5', icon: 'woman-superhero', columnNoun: 'Coleccionista' },
+  { id: 'biblia', name: 'La Biblia', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'open-book', columnNoun: 'Lector' },
+  { id: 'misterios', name: 'Misterios sin Resolver', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'magnifying-glass-tilted-left', columnNoun: 'Sabueso' },
+  { id: 'asesinos_seriales', name: 'Asesinos Seriales', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'card-file-box', columnNoun: 'Perito' },
+  { id: 'deportes', name: 'Deportes', group: 'Deportes y Marcas', color: '#3B8EA5', icon: 'soccer-ball', columnNoun: 'Cronista' },
   { id: 'marcas', name: 'Marcas y Logos', group: 'Deportes y Marcas', color: '#C2703D', icon: 'bags', columnNoun: 'Cliente' },
 ];

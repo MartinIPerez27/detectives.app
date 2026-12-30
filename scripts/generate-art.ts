@@ -3,6 +3,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createAvatar } from '@dicebear/core';
 import { openPeeps } from '@dicebear/collection';
+import { CATEGORIES } from '../src/engine/categories';
+import type { Fact } from '../src/types';
 
 // head, face, hair colour, skin, clothing, extra
 const PEOPLE = {
@@ -39,6 +41,11 @@ for (const [id, [head, face, hair, skin, clothes, extra]] of Object.entries(PEOP
 }
 
 const set = JSON.parse(readFileSync('node_modules/@iconify-json/fluent-emoji-flat/icons.json', 'utf8'));
+// Category tiles and fact pictures use the set's own names.
+for (const c of CATEGORIES) {
+  ITEMS[c.icon] ??= c.icon;
+  for (const f of JSON.parse(readFileSync(`data/facts/${c.id}.json`, 'utf8')) as Fact[]) if (f.visual.type === 'icon') ITEMS[f.visual.value] ??= f.visual.value;
+}
 for (const [key, name] of Object.entries(ITEMS)) {
   const icon = set.icons[name];
   if (!icon) throw new Error(`fluent-emoji-flat has no "${name}"`);

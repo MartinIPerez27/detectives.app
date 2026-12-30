@@ -14,7 +14,112 @@ interface Spec {
   flavor: { label: string; icon: string; verb: string; values: [string, string, string][] };
 }
 
+const TRAVEL: Spec['flavor'] = { label: 'Viajó en', icon: 'plane', verb: 'viajó en {x}', values: [['plane', 'avión', 'plane'], ['ship', 'barco', 'ship'], ['train', 'tren', 'train-front'], ['car', 'auto', 'car'], ['bike', 'bici', 'bike'], ['bus', 'micro', 'bus']] };
+const PAY: Spec['flavor'] = { label: 'Pagó con', icon: 'wallet', verb: 'pagó con {x}', values: [['cash', 'efectivo', 'banknote'], ['card', 'tarjeta', 'credit-card'], ['phone', 'celular', 'smartphone'], ['gift', 'regalo', 'gift'], ['qr', 'QR', 'qr-code'], ['coins', 'monedas', 'coins']] };
+const NOTES: Spec['flavor'] = { label: 'Anotó en', icon: 'book-open', verb: 'anotó en {x}', values: [['book', 'un libro', 'book'], ['scroll', 'un pergamino', 'scroll'], ['map', 'un mapa', 'map'], ['photo', 'fotos', 'camera'], ['audio', 'un audio', 'mic'], ['note', 'una libreta', 'notebook-pen']] };
+
 const SPECS: Record<string, Spec> = {
+  historia: {
+    entity: { label: 'Personaje', icon: '', verb: 'estudió a {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'conflicto', label: 'Conflicto', icon: '', verb: 'investigó: {x}' },
+      { key: 'pais', label: 'Bando', icon: '', verb: 'revisó el bando: {x}' },
+    ],
+    flavor: NOTES,
+  },
+  imperios_antiguos: {
+    entity: { label: 'Figura', icon: '', verb: 'excavó la historia de {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'civilizacion', label: 'Civilización', icon: '', verb: 'visitó: {x}' },
+      { key: 'obra', label: 'Legado', icon: '', verb: 'fotografió: {x}' },
+    ],
+    flavor: TRAVEL,
+  },
+  ciencia_espacio: {
+    entity: { label: 'Hallazgo', icon: '', verb: 'presentó a {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'campo', label: 'Campo', icon: '', verb: 'habló de: {x}' },
+      { key: 'pais', label: 'Origen', icon: '', verb: 'consultó el archivo de {x}' },
+    ],
+    flavor: NOTES,
+  },
+  superheroes: {
+    entity: { label: 'Héroe', icon: '', verb: 'coleccionó a {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'poder', label: 'Poder', icon: '', verb: 'buscó: {x}' },
+      { key: 'rival', label: 'Rival', icon: '', verb: 'leyó sobre {x}' },
+      { key: 'base', label: 'Base', icon: '', verb: 'mapeó: {x}' },
+    ],
+    flavor: PAY,
+  },
+  cine_series: {
+    entity: { label: 'Título', icon: '', verb: 'vio «{x}»', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'director', label: 'Creador', icon: '', verb: 'siguió a {x}' },
+      { key: 'genero', label: 'Género', icon: '', verb: 'eligió: {x}' },
+      { key: 'decada', label: 'Década', icon: '', verb: 'vio algo de {x}' },
+    ],
+    flavor: PAY,
+  },
+  videojuegos: {
+    entity: { label: 'Juego', icon: '', verb: 'jugó a {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'estudio', label: 'Estudio', icon: '', verb: 'probó algo de {x}' },
+      { key: 'genero', label: 'Género', icon: '', verb: 'quería: {x}' },
+      { key: 'protagonista', label: 'Protagonista', icon: '', verb: 'controló a {x}' },
+    ],
+    flavor: PAY,
+  },
+  musica: {
+    entity: { label: 'Artista', icon: '', verb: 'escuchó a {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'genero', label: 'Género', icon: '', verb: 'bailó: {x}' },
+      { key: 'tema', label: 'Canción', icon: '', verb: 'cantó «{x}»' },
+    ],
+    flavor: PAY,
+  },
+  tecnologia: {
+    entity: { label: 'Invento', icon: '', verb: 'investigó: {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'creador', label: 'Creador', icon: '', verb: 'leyó sobre {x}' },
+      { key: 'pais', label: 'Origen', icon: '', verb: 'consultó el archivo de {x}' },
+    ],
+    flavor: NOTES,
+  },
+  asesinos_seriales: {
+    entity: { label: 'Archivo', icon: '', verb: 'abrió el expediente «{x}»', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'nombre', label: 'Identidad', icon: '', verb: 'anotó el nombre: {x}' },
+      { key: 'pais', label: 'Lugar', icon: '', verb: 'viajó a {x}' },
+    ],
+    flavor: NOTES,
+  },
+  misterios: {
+    entity: { label: 'Enigma', icon: '', verb: 'investigó: {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'pais', label: 'Lugar', icon: '', verb: 'rastreó {x}' },
+      { key: 'tipo', label: 'Tipo', icon: '', verb: 'clasificó: {x}' },
+    ],
+    flavor: TRAVEL,
+  },
+  biblia: {
+    entity: { label: 'Personaje', icon: '', verb: 'leyó sobre {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'libro', label: 'Libro', icon: '', verb: 'abrió {x}' },
+      { key: 'hecho', label: 'Hecho', icon: '', verb: 'contó: {x}' },
+      { key: 'lugar', label: 'Lugar', icon: '', verb: 'marcó en el mapa: {x}' },
+    ],
+    flavor: NOTES,
+  },
+  deportes: {
+    entity: { label: 'Deportista', icon: '', verb: 'entrevistó a {x}', know: 'tiene esta ficha: «{x}»' },
+    attrs: [
+      { key: 'disciplina', label: 'Disciplina', icon: '', verb: 'cubrió {x}' },
+      { key: 'apodo', label: 'Apodo', icon: '', verb: 'coreó «{x}»' },
+      { key: 'pais', label: 'Origen', icon: '', verb: 'viajó a {x}' },
+    ],
+    flavor: TRAVEL,
+  },
   geografia: {
     entity: { label: 'Destino', icon: 'map-pin', verb: 'fue a {x}', know: 'fue al país {x}' },
     attrs: [
@@ -79,7 +184,8 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
   const rand = rng(`${categoryId}:${id}:${attempt}`);
   const t = tier(id);
   const n = t.cols;
-  const attr = spec.attrs[Math.floor(rand() * spec.attrs.length)];
+  const usable = spec.attrs.filter((a) => new Set(facts.map((f) => f.attrs[a.key])).size >= n);
+  const attr = usable[Math.floor(rand() * usable.length)];
 
   // Entities with pairwise different attribute values, so every label is unambiguous.
   const chosen: Fact[] = [];

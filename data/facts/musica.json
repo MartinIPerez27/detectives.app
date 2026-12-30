@@ -1,0 +1,722 @@
+[
+ {
+  "id": "soda-stereo",
+  "name": "Soda Stereo",
+  "attrs": {
+   "genero": "rock en español",
+   "pais": "Argentina",
+   "tema": "De música ligera",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "cuyo líder era Gustavo Cerati"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microphone"
+  },
+  "year": 1982
+ },
+ {
+  "id": "los-redondos",
+  "name": "Los Redondos",
+  "attrs": {
+   "genero": "rock barrial",
+   "pais": "La Plata",
+   "tema": "Ji ji ji",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "del Indio Solari"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sparkler"
+  },
+  "year": 1976
+ },
+ {
+  "id": "charly-garcia",
+  "name": "Charly García",
+  "attrs": {
+   "genero": "rock argentino",
+   "pais": "Buenos Aires",
+   "tema": "Demoliendo hoteles",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que integró Sui Generis y Serú Girán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-keyboard"
+  },
+  "year": 1972
+ },
+ {
+  "id": "spinetta",
+  "name": "Spinetta",
+  "attrs": {
+   "genero": "rock poético",
+   "pais": "Belgrano",
+   "tema": "Muchacha ojos de papel",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "apodado el Flaco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "feather"
+  },
+  "year": 1968
+ },
+ {
+  "id": "fito-paez",
+  "name": "Fito Páez",
+  "attrs": {
+   "genero": "pop rock",
+   "pais": "Rosario",
+   "tema": "Mariposa tecknicolor",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de El amor después del amor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-keyboard"
+  },
+  "year": 1984
+ },
+ {
+  "id": "mercedes-sosa",
+  "name": "Mercedes Sosa",
+  "attrs": {
+   "genero": "folclore",
+   "pais": "Tucumán",
+   "tema": "Gracias a la vida",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "apodada la Negra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "drum"
+  },
+  "year": 1965
+ },
+ {
+  "id": "carlos-gardel",
+  "name": "Carlos Gardel",
+  "attrs": {
+   "genero": "tango",
+   "pais": "Argentina-Uruguay",
+   "tema": "El día que me quieras",
+   "decada": "1910"
+  },
+  "triviaHints": [
+   "el Zorzal Criollo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "year": 1917
+ },
+ {
+  "id": "astor-piazzolla",
+  "name": "Astor Piazzolla",
+  "attrs": {
+   "genero": "tango nuevo",
+   "pais": "Mar del Plata",
+   "tema": "Libertango",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "que revolucionó con el bandoneón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "accordion"
+  },
+  "year": 1946
+ },
+ {
+  "id": "rodrigo",
+  "name": "Rodrigo",
+  "attrs": {
+   "genero": "cuarteto",
+   "pais": "Córdoba",
+   "tema": "La mano de Dios",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "apodado el Potro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "year": 1990
+ },
+ {
+  "id": "gilda",
+  "name": "Gilda",
+  "attrs": {
+   "genero": "cumbia",
+   "pais": "Villa Devoto",
+   "tema": "No me arrepiento",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "la santa popular de la bailanta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bouquet"
+  },
+  "year": 1993
+ },
+ {
+  "id": "babasonicos",
+  "name": "Babasónicos",
+  "attrs": {
+   "genero": "rock alternativo",
+   "pais": "Lanús",
+   "tema": "Irresponsables",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de Adrián Dárgelos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunglasses"
+  },
+  "year": 1991
+ },
+ {
+  "id": "callejeros",
+  "name": "Callejeros",
+  "attrs": {
+   "genero": "rock chabón",
+   "pais": "Villa Celina",
+   "tema": "Una nueva noche fría",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de Pato Fontanet"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "night-with-stars"
+  },
+  "year": 1995
+ },
+ {
+  "id": "divididos",
+  "name": "Divididos",
+  "attrs": {
+   "genero": "power trío",
+   "pais": "Hurlingham",
+   "tema": "Spaghetti del rock",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "llamados la aplanadora"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "drum"
+  },
+  "year": 1988
+ },
+ {
+  "id": "the-beatles",
+  "name": "The Beatles",
+  "attrs": {
+   "genero": "beat",
+   "pais": "Liverpool",
+   "tema": "Hey Jude",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "los del cruce de Abbey Road"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beetle"
+  },
+  "year": 1960
+ },
+ {
+  "id": "rolling-stones",
+  "name": "Rolling Stones",
+  "attrs": {
+   "genero": "rock and roll",
+   "pais": "Inglaterra",
+   "tema": "Satisfaction",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "del logo de la lengua"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tongue"
+  },
+  "year": 1962
+ },
+ {
+  "id": "queen",
+  "name": "Queen",
+  "attrs": {
+   "genero": "rock operístico",
+   "pais": "Reino Unido",
+   "tema": "Bohemian Rhapsody",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "de Freddie Mercury"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "year": 1970
+ },
+ {
+  "id": "pink-floyd",
+  "name": "Pink Floyd",
+  "attrs": {
+   "genero": "rock progresivo",
+   "pais": "Londres",
+   "tema": "Wish You Were Here",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "del prisma en la tapa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rainbow"
+  },
+  "year": 1965
+ },
+ {
+  "id": "led-zeppelin",
+  "name": "Led Zeppelin",
+  "attrs": {
+   "genero": "hard rock",
+   "pais": "Gran Bretaña",
+   "tema": "Stairway to Heaven",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "de Jimmy Page"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balloon"
+  },
+  "year": 1968
+ },
+ {
+  "id": "black-sabbath",
+  "name": "Black Sabbath",
+  "attrs": {
+   "genero": "heavy metal",
+   "pais": "Birmingham",
+   "tema": "Paranoid",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "de Ozzy Osbourne"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bat"
+  },
+  "year": 1969
+ },
+ {
+  "id": "ac-dc",
+  "name": "AC/DC",
+  "attrs": {
+   "genero": "rock australiano",
+   "pais": "Australia",
+   "tema": "Back in Black",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "del guitarrista vestido de colegial"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  },
+  "year": 1973
+ },
+ {
+  "id": "nirvana",
+  "name": "Nirvana",
+  "attrs": {
+   "genero": "grunge",
+   "pais": "Aberdeen",
+   "tema": "Smells Like Teen Spirit",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de Kurt Cobain"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baby"
+  },
+  "year": 1987
+ },
+ {
+  "id": "guns-n-roses",
+  "name": "Guns N' Roses",
+  "attrs": {
+   "genero": "glam metal",
+   "pais": "Los Ángeles",
+   "tema": "Sweet Child o' Mine",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de Slash y su galera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rose"
+  },
+  "year": 1985
+ },
+ {
+  "id": "metallica",
+  "name": "Metallica",
+  "attrs": {
+   "genero": "thrash metal",
+   "pais": "California",
+   "tema": "Enter Sandman",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de James Hetfield"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer"
+  },
+  "year": 1981
+ },
+ {
+  "id": "u2",
+  "name": "U2",
+  "attrs": {
+   "genero": "rock épico",
+   "pais": "Irlanda",
+   "tema": "With or Without You",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "de Bono"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glasses"
+  },
+  "year": 1976
+ },
+ {
+  "id": "bob-marley",
+  "name": "Bob Marley",
+  "attrs": {
+   "genero": "reggae",
+   "pais": "Jamaica",
+   "tema": "One Love",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "el rey del reggae"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "palm-tree"
+  },
+  "year": 1963
+ },
+ {
+  "id": "michael-jackson",
+  "name": "Michael Jackson",
+  "attrs": {
+   "genero": "pop",
+   "pais": "Estados Unidos",
+   "tema": "Thriller",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "del paso lunar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "full-moon"
+  },
+  "year": 1971
+ },
+ {
+  "id": "madonna",
+  "name": "Madonna",
+  "attrs": {
+   "genero": "pop bailable",
+   "pais": "Míchigan",
+   "tema": "Like a Prayer",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "la reina del pop"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "year": 1982
+ },
+ {
+  "id": "elvis-presley",
+  "name": "Elvis Presley",
+  "attrs": {
+   "genero": "rockabilly",
+   "pais": "Memphis",
+   "tema": "Jailhouse Rock",
+   "decada": "1950"
+  },
+  "triviaHints": [
+   "el rey del rock and roll"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-dancing"
+  },
+  "year": 1954
+ },
+ {
+  "id": "david-bowie",
+  "name": "David Bowie",
+  "attrs": {
+   "genero": "glam rock",
+   "pais": "Brixton",
+   "tema": "Heroes",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "que creó a Ziggy Stardust"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "comet"
+  },
+  "year": 1969
+ },
+ {
+  "id": "abba",
+  "name": "ABBA",
+  "attrs": {
+   "genero": "disco pop",
+   "pais": "Suecia",
+   "tema": "Dancing Queen",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que ganó Eurovisión con Waterloo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mirror-ball"
+  },
+  "year": 1972
+ },
+ {
+  "id": "daft-punk",
+  "name": "Daft Punk",
+  "attrs": {
+   "genero": "electrónica",
+   "pais": "Francia",
+   "tema": "One More Time",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de los cascos de robot"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  },
+  "year": 1993
+ },
+ {
+  "id": "shakira",
+  "name": "Shakira",
+  "attrs": {
+   "genero": "pop latino",
+   "pais": "Colombia",
+   "tema": "Hips Don't Lie",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "nacida en Barranquilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-dancing"
+  },
+  "year": 1991
+ },
+ {
+  "id": "juanes",
+  "name": "Juanes",
+  "attrs": {
+   "genero": "rock latino",
+   "pais": "Medellín",
+   "tema": "La camisa negra",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de A Dios le pido"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "t-shirt"
+  },
+  "year": 2000
+ },
+ {
+  "id": "luis-miguel",
+  "name": "Luis Miguel",
+  "attrs": {
+   "genero": "balada",
+   "pais": "México",
+   "tema": "La incondicional",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "llamado el Sol de México"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  },
+  "year": 1981
+ },
+ {
+  "id": "heroes-del-silencio",
+  "name": "Héroes del Silencio",
+  "attrs": {
+   "genero": "rock español",
+   "pais": "Zaragoza",
+   "tema": "Entre dos tierras",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de Enrique Bunbury"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "muted-speaker"
+  },
+  "year": 1984
+ },
+ {
+  "id": "calle-13",
+  "name": "Calle 13",
+  "attrs": {
+   "genero": "rap urbano",
+   "pais": "Puerto Rico",
+   "tema": "Latinoamérica",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de Residente y Visitante"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-showing-americas"
+  },
+  "year": 2005
+ },
+ {
+  "id": "duki",
+  "name": "Duki",
+  "attrs": {
+   "genero": "trap",
+   "pais": "Almagro",
+   "tema": "She Don't Give a FO",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "que surgió en las batallas de El Quinto Escalón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  },
+  "year": 2016
+ },
+ {
+  "id": "la-renga",
+  "name": "La Renga",
+  "attrs": {
+   "genero": "hard rock criollo",
+   "pais": "Mataderos",
+   "tema": "El final es en donde partí",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de Chizzo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "motorcycle"
+  },
+  "year": 1989
+ },
+ {
+  "id": "sumo",
+  "name": "Sumo",
+  "attrs": {
+   "genero": "post punk",
+   "pais": "Hurlingham oeste",
+   "tema": "La rubia tarada",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del italoescocés Luca Prodan"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beer-mug"
+  },
+  "year": 1981
+ },
+ {
+  "id": "los-fabulosos-cadillacs",
+  "name": "Los Fabulosos Cadillacs",
+  "attrs": {
+   "genero": "ska",
+   "pais": "Argentina",
+   "tema": "Matador",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de Vicentico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "automobile"
+  },
+  "year": 1985
+ }
+]

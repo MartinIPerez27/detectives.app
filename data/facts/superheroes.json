@@ -1,0 +1,642 @@
+[
+ {
+  "id": "superman",
+  "name": "Superman",
+  "attrs": {
+   "poder": "fuerza kryptoniana",
+   "rival": "Lex Luthor",
+   "base": "Metrópolis"
+  },
+  "triviaHints": [
+   "que trabaja como Clark Kent"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  }
+ },
+ {
+  "id": "batman",
+  "name": "Batman",
+  "attrs": {
+   "poder": "ingenio y tecnología",
+   "rival": "el Joker",
+   "base": "Ciudad Gótica"
+  },
+  "triviaHints": [
+   "que vive en la mansión Wayne"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bat"
+  }
+ },
+ {
+  "id": "mujer-maravilla",
+  "name": "Mujer Maravilla",
+  "attrs": {
+   "poder": "fuerza amazónica",
+   "rival": "Cheetah",
+   "base": "Temiscira"
+  },
+  "triviaHints": [
+   "del lazo de la verdad"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "flash",
+  "name": "Flash",
+  "attrs": {
+   "poder": "supervelocidad",
+   "rival": "Flash Reverso",
+   "base": "Central City"
+  },
+  "triviaHints": [
+   "que es Barry Allen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  }
+ },
+ {
+  "id": "aquaman",
+  "name": "Aquaman",
+  "attrs": {
+   "poder": "control marino",
+   "rival": "Black Manta",
+   "base": "Atlantis"
+  },
+  "triviaHints": [
+   "que habla con los peces"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trident-emblem"
+  }
+ },
+ {
+  "id": "linterna-verde",
+  "name": "Linterna Verde",
+  "attrs": {
+   "poder": "anillo de energía",
+   "rival": "Sinestro",
+   "base": "Coast City"
+  },
+  "triviaHints": [
+   "que recita un juramento ante su batería"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  }
+ },
+ {
+  "id": "flecha-verde",
+  "name": "Flecha Verde",
+  "attrs": {
+   "poder": "puntería",
+   "rival": "Merlyn",
+   "base": "Star City"
+  },
+  "triviaHints": [
+   "arquero llamado Oliver Queen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bow-and-arrow"
+  }
+ },
+ {
+  "id": "cyborg",
+  "name": "Cyborg",
+  "attrs": {
+   "poder": "cuerpo cibernético",
+   "rival": "Deathstroke",
+   "base": "Detroit"
+  },
+  "triviaHints": [
+   "que es Victor Stone"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  }
+ },
+ {
+  "id": "shazam",
+  "name": "Shazam",
+  "attrs": {
+   "poder": "magia de los dioses",
+   "rival": "Dr. Sivana",
+   "base": "Fawcett City"
+  },
+  "triviaHints": [
+   "que se transforma al decir una palabra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cloud-with-lightning"
+  }
+ },
+ {
+  "id": "supergirl",
+  "name": "Supergirl",
+  "attrs": {
+   "poder": "visión de calor",
+   "rival": "Reign",
+   "base": "National City"
+  },
+  "triviaHints": [
+   "prima del Hombre de Acero"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-superhero"
+  }
+ },
+ {
+  "id": "batichica",
+  "name": "Batichica",
+  "attrs": {
+   "poder": "memoria prodigiosa",
+   "rival": "Killer Moth",
+   "base": "Torre del Reloj"
+  },
+  "triviaHints": [
+   "que es Barbara Gordon"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  }
+ },
+ {
+  "id": "nightwing",
+  "name": "Nightwing",
+  "attrs": {
+   "poder": "acrobacia",
+   "rival": "Blockbuster",
+   "base": "Blüdhaven"
+  },
+  "triviaHints": [
+   "que fue el primer Robin"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  }
+ },
+ {
+  "id": "zatanna",
+  "name": "Zatanna",
+  "attrs": {
+   "poder": "hechizos al revés",
+   "rival": "Brother Night",
+   "base": "San Francisco"
+  },
+  "triviaHints": [
+   "maga que habla al revés"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magic-wand"
+  }
+ },
+ {
+  "id": "constantine",
+  "name": "Constantine",
+  "attrs": {
+   "poder": "ocultismo",
+   "rival": "el Primero de los Caídos",
+   "base": "Liverpool"
+  },
+  "triviaHints": [
+   "del impermeable y el cigarrillo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crystal-ball"
+  }
+ },
+ {
+  "id": "spider-man",
+  "name": "Spider-Man",
+  "attrs": {
+   "poder": "sentido arácnido",
+   "rival": "Duende Verde",
+   "base": "Queens"
+  },
+  "triviaHints": [
+   "que aprendió que un gran poder trae responsabilidad"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spider"
+  }
+ },
+ {
+  "id": "iron-man",
+  "name": "Iron Man",
+  "attrs": {
+   "poder": "armadura",
+   "rival": "el Mandarín",
+   "base": "Malibú"
+  },
+  "triviaHints": [
+   "que es Tony Stark"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mechanical-arm"
+  }
+ },
+ {
+  "id": "capitan-america",
+  "name": "Capitán América",
+  "attrs": {
+   "poder": "suero de supersoldado",
+   "rival": "Cráneo Rojo",
+   "base": "Brooklyn"
+  },
+  "triviaHints": [
+   "del escudo de vibranio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shield"
+  }
+ },
+ {
+  "id": "thor",
+  "name": "Thor",
+  "attrs": {
+   "poder": "dominio del trueno",
+   "rival": "Loki",
+   "base": "Asgard"
+  },
+  "triviaHints": [
+   "que empuña el Mjölnir"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer"
+  }
+ },
+ {
+  "id": "hulk",
+  "name": "Hulk",
+  "attrs": {
+   "poder": "furia gamma",
+   "rival": "la Abominación",
+   "base": "Dayton"
+  },
+  "triviaHints": [
+   "que se pone verde al enojarse"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flexed-biceps"
+  }
+ },
+ {
+  "id": "viuda-negra",
+  "name": "Viuda Negra",
+  "attrs": {
+   "poder": "espionaje",
+   "rival": "Taskmaster",
+   "base": "Sala Roja"
+  },
+  "triviaHints": [
+   "que es Natasha Romanoff"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spider-web"
+  }
+ },
+ {
+  "id": "ojo-de-halcon",
+  "name": "Ojo de Halcón",
+  "attrs": {
+   "poder": "arquería",
+   "rival": "Trick Shot",
+   "base": "Iowa"
+  },
+  "triviaHints": [
+   "que es Clint Barton"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  }
+ },
+ {
+  "id": "pantera-negra",
+  "name": "Pantera Negra",
+  "attrs": {
+   "poder": "hierba corazón",
+   "rival": "Killmonger",
+   "base": "Wakanda"
+  },
+  "triviaHints": [
+   "rey T'Challa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "leopard"
+  }
+ },
+ {
+  "id": "doctor-strange",
+  "name": "Doctor Strange",
+  "attrs": {
+   "poder": "artes místicas",
+   "rival": "Dormammu",
+   "base": "Sanctum de Nueva York"
+  },
+  "triviaHints": [
+   "del Ojo de Agamotto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eye"
+  }
+ },
+ {
+  "id": "wolverine",
+  "name": "Wolverine",
+  "attrs": {
+   "poder": "factor curativo",
+   "rival": "Dientes de Sable",
+   "base": "Canadá"
+  },
+  "triviaHints": [
+   "de las garras de adamantium"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kitchen-knife"
+  }
+ },
+ {
+  "id": "profesor-x",
+  "name": "Profesor X",
+  "attrs": {
+   "poder": "telepatía",
+   "rival": "Magneto",
+   "base": "Mansión X"
+  },
+  "triviaHints": [
+   "que dirige una escuela de mutantes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brain"
+  }
+ },
+ {
+  "id": "tormenta",
+  "name": "Tormenta",
+  "attrs": {
+   "poder": "control del clima",
+   "rival": "el Rey Sombra",
+   "base": "El Cairo"
+  },
+  "triviaHints": [
+   "que es Ororo Munroe"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tornado"
+  }
+ },
+ {
+  "id": "ciclope",
+  "name": "Cíclope",
+  "attrs": {
+   "poder": "rayos ópticos",
+   "rival": "Mr. Siniestro",
+   "base": "Anchorage"
+  },
+  "triviaHints": [
+   "que usa visor de cuarzo rubí"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunglasses"
+  }
+ },
+ {
+  "id": "jean-grey",
+  "name": "Jean Grey",
+  "attrs": {
+   "poder": "telequinesis",
+   "rival": "la Reina Blanca",
+   "base": "Annandale"
+  },
+  "triviaHints": [
+   "que fue la Fénix"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  }
+ },
+ {
+  "id": "deadpool",
+  "name": "Deadpool",
+  "attrs": {
+   "poder": "regeneración",
+   "rival": "Ajax",
+   "base": "Vancouver"
+  },
+  "triviaHints": [
+   "que rompe la cuarta pared"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "speaking-head"
+  }
+ },
+ {
+  "id": "daredevil",
+  "name": "Daredevil",
+  "attrs": {
+   "poder": "sentido de radar",
+   "rival": "Kingpin",
+   "base": "Hell's Kitchen"
+  },
+  "triviaHints": [
+   "abogado ciego"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bow-and-arrow"
+  }
+ },
+ {
+  "id": "ant-man",
+  "name": "Ant-Man",
+  "attrs": {
+   "poder": "cambio de tamaño",
+   "rival": "Chaqueta Amarilla",
+   "base": "Laboratorio Pym"
+  },
+  "triviaHints": [
+   "que controla hormigas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ant"
+  }
+ },
+ {
+  "id": "capitana-marvel",
+  "name": "Capitana Marvel",
+  "attrs": {
+   "poder": "energía cósmica",
+   "rival": "Yon-Rogg",
+   "base": "Boston"
+  },
+  "triviaHints": [
+   "que es Carol Danvers"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glowing-star"
+  }
+ },
+ {
+  "id": "bruja-escarlata",
+  "name": "Bruja Escarlata",
+  "attrs": {
+   "poder": "magia del caos",
+   "rival": "Agatha Harkness",
+   "base": "Westview"
+  },
+  "triviaHints": [
+   "que es Wanda Maximoff"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crystal-ball"
+  }
+ },
+ {
+  "id": "vision",
+  "name": "Visión",
+  "attrs": {
+   "poder": "cambio de densidad",
+   "rival": "Ultrón",
+   "base": "Torre Vengadores"
+  },
+  "triviaHints": [
+   "androide con una gema en la frente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gem-stone"
+  }
+ },
+ {
+  "id": "silver-surfer",
+  "name": "Silver Surfer",
+  "attrs": {
+   "poder": "poder cósmico",
+   "rival": "Galactus",
+   "base": "Zenn-La"
+  },
+  "triviaHints": [
+   "que viaja en una tabla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  }
+ },
+ {
+  "id": "mister-fantastico",
+  "name": "Mister Fantástico",
+  "attrs": {
+   "poder": "elasticidad",
+   "rival": "Doctor Doom",
+   "base": "Edificio Baxter"
+  },
+  "triviaHints": [
+   "que es Reed Richards"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "test-tube"
+  }
+ },
+ {
+  "id": "la-mole",
+  "name": "La Mole",
+  "attrs": {
+   "poder": "cuerpo de piedra",
+   "rival": "Hombre Topo",
+   "base": "Yancy Street"
+  },
+  "triviaHints": [
+   "que grita «es hora de las tortas»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rock"
+  }
+ },
+ {
+  "id": "antorcha-humana",
+  "name": "Antorcha Humana",
+  "attrs": {
+   "poder": "fuego",
+   "rival": "el Mago",
+   "base": "Glenville"
+  },
+  "triviaHints": [
+   "que grita «llamas a mí»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  }
+ },
+ {
+  "id": "groot",
+  "name": "Groot",
+  "attrs": {
+   "poder": "regeneración vegetal",
+   "rival": "Ronan",
+   "base": "Planeta X"
+  },
+  "triviaHints": [
+   "que solo dice tres palabras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "deciduous-tree"
+  }
+ },
+ {
+  "id": "gamora",
+  "name": "Gamora",
+  "attrs": {
+   "poder": "combate letal",
+   "rival": "Thanos",
+   "base": "Nave Milano"
+  },
+  "triviaHints": [
+   "la mujer más peligrosa de la galaxia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  }
+ }
+]

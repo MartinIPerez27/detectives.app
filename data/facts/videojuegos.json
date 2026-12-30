@@ -1,0 +1,722 @@
+[
+ {
+  "id": "super-mario-bros",
+  "name": "Super Mario Bros.",
+  "attrs": {
+   "estudio": "Nintendo",
+   "genero": "plataformas",
+   "protagonista": "Mario",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del plomero que salta sobre hongos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mushroom"
+  },
+  "year": 1985
+ },
+ {
+  "id": "the-legend-of-zelda",
+  "name": "The Legend of Zelda",
+  "attrs": {
+   "estudio": "Nintendo",
+   "genero": "aventura",
+   "protagonista": "Link",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de la Trifuerza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  },
+  "year": 1986
+ },
+ {
+  "id": "metroid",
+  "name": "Metroid",
+  "attrs": {
+   "estudio": "Nintendo",
+   "genero": "exploración espacial",
+   "protagonista": "Samus Aran",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de la cazarrecompensas con armadura"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alien"
+  },
+  "year": 1986
+ },
+ {
+  "id": "pokemon-rojo",
+  "name": "Pokémon Rojo",
+  "attrs": {
+   "estudio": "Game Freak",
+   "genero": "colección de criaturas",
+   "protagonista": "Red",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de atraparlos a todos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-circle"
+  },
+  "year": 1996
+ },
+ {
+  "id": "sonic",
+  "name": "Sonic",
+  "attrs": {
+   "estudio": "Sonic Team",
+   "genero": "velocidad",
+   "protagonista": "el erizo azul",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de los anillos dorados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  },
+  "year": 1991
+ },
+ {
+  "id": "pac-man",
+  "name": "Pac-Man",
+  "attrs": {
+   "estudio": "Namco",
+   "genero": "laberinto",
+   "protagonista": "Pac",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "que come puntos y huye de fantasmas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ghost"
+  },
+  "year": 1980
+ },
+ {
+  "id": "tetris",
+  "name": "Tetris",
+  "attrs": {
+   "estudio": "Pajitnov",
+   "genero": "bloques",
+   "protagonista": "los tetrominós",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "creado en la Unión Soviética"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "puzzle-piece"
+  },
+  "year": 1984
+ },
+ {
+  "id": "doom",
+  "name": "Doom",
+  "attrs": {
+   "estudio": "id Software",
+   "genero": "disparos",
+   "protagonista": "Doomguy",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de los demonios en Marte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  },
+  "year": 1993
+ },
+ {
+  "id": "street-fighter-ii",
+  "name": "Street Fighter II",
+  "attrs": {
+   "estudio": "Capcom",
+   "genero": "lucha",
+   "protagonista": "Ryu",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del hadoken"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "boxing-glove"
+  },
+  "year": 1991
+ },
+ {
+  "id": "mortal-kombat",
+  "name": "Mortal Kombat",
+  "attrs": {
+   "estudio": "Midway",
+   "genero": "pelea sangrienta",
+   "protagonista": "Liu Kang",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de las fatalities"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon"
+  },
+  "year": 1992
+ },
+ {
+  "id": "resident-evil",
+  "name": "Resident Evil",
+  "attrs": {
+   "estudio": "Capcom",
+   "genero": "horror y supervivencia",
+   "protagonista": "Jill Valentine",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de la corporación Umbrella"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brain"
+  },
+  "year": 1996
+ },
+ {
+  "id": "silent-hill",
+  "name": "Silent Hill",
+  "attrs": {
+   "estudio": "Konami",
+   "genero": "terror psicológico",
+   "protagonista": "Harry Mason",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del pueblo cubierto de niebla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fog"
+  },
+  "year": 1999
+ },
+ {
+  "id": "metal-gear-solid",
+  "name": "Metal Gear Solid",
+  "attrs": {
+   "estudio": "Kojima Productions",
+   "genero": "sigilo",
+   "protagonista": "Solid Snake",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del soldado que se esconde en una caja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "package"
+  },
+  "year": 1998
+ },
+ {
+  "id": "final-fantasy-vii",
+  "name": "Final Fantasy VII",
+  "attrs": {
+   "estudio": "Square",
+   "genero": "rol japonés",
+   "protagonista": "Cloud",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de la espada gigante"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dagger"
+  },
+  "year": 1997
+ },
+ {
+  "id": "tomb-raider",
+  "name": "Tomb Raider",
+  "attrs": {
+   "estudio": "Core Design",
+   "genero": "arqueología de acción",
+   "protagonista": "Lara Croft",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de la arqueóloga británica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "amphora"
+  },
+  "year": 1996
+ },
+ {
+  "id": "half-life",
+  "name": "Half-Life",
+  "attrs": {
+   "estudio": "Valve",
+   "genero": "ciencia ficción",
+   "protagonista": "Gordon Freeman",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del científico con palanca"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wrench"
+  },
+  "year": 1998
+ },
+ {
+  "id": "gta-v",
+  "name": "GTA V",
+  "attrs": {
+   "estudio": "Rockstar North",
+   "genero": "mundo abierto criminal",
+   "protagonista": "Michael",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "de la ciudad de Los Santos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "automobile"
+  },
+  "year": 2013
+ },
+ {
+  "id": "red-dead-redemption-2",
+  "name": "Red Dead Redemption 2",
+  "attrs": {
+   "estudio": "Rockstar Games",
+   "genero": "western",
+   "protagonista": "Arthur Morgan",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del forajido de la banda de Dutch"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cowboy-hat-face"
+  },
+  "year": 2018
+ },
+ {
+  "id": "the-last-of-us",
+  "name": "The Last of Us",
+  "attrs": {
+   "estudio": "Naughty Dog",
+   "genero": "supervivencia",
+   "protagonista": "Joel",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del hongo cordyceps"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mushroom"
+  },
+  "year": 2013
+ },
+ {
+  "id": "uncharted",
+  "name": "Uncharted",
+  "attrs": {
+   "estudio": "Naughty Dog",
+   "genero": "cazatesoros",
+   "protagonista": "Nathan Drake",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del cazatesoros descendiente de un corsario"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gem-stone"
+  },
+  "year": 2007
+ },
+ {
+  "id": "god-of-war",
+  "name": "God of War",
+  "attrs": {
+   "estudio": "Santa Monica Studio",
+   "genero": "acción mitológica",
+   "protagonista": "Kratos",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del espartano con cadenas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "axe"
+  },
+  "year": 2005
+ },
+ {
+  "id": "halo",
+  "name": "Halo",
+  "attrs": {
+   "estudio": "Bungie",
+   "genero": "disparos espaciales",
+   "protagonista": "Jefe Maestro",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del anillo gigante en el espacio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ringed-planet"
+  },
+  "year": 2001
+ },
+ {
+  "id": "gears-of-war",
+  "name": "Gears of War",
+  "attrs": {
+   "estudio": "Epic Games",
+   "genero": "cobertura",
+   "protagonista": "Marcus Fenix",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del fusil con motosierra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "carpentry-saw"
+  },
+  "year": 2006
+ },
+ {
+  "id": "minecraft",
+  "name": "Minecraft",
+  "attrs": {
+   "estudio": "Mojang",
+   "genero": "construcción",
+   "protagonista": "Steve",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "de los bloques y los creepers"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brick"
+  },
+  "year": 2011
+ },
+ {
+  "id": "fortnite",
+  "name": "Fortnite",
+  "attrs": {
+   "estudio": "Epic Games",
+   "genero": "battle royale",
+   "protagonista": "Jonesy",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "de construir mientras se combate"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "parachute"
+  },
+  "year": 2017
+ },
+ {
+  "id": "the-witcher-3",
+  "name": "The Witcher 3",
+  "attrs": {
+   "estudio": "CD Projekt Red",
+   "genero": "rol de fantasía",
+   "protagonista": "Geralt",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del cazador de monstruos de Rivia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wolf"
+  },
+  "year": 2015
+ },
+ {
+  "id": "skyrim",
+  "name": "Skyrim",
+  "attrs": {
+   "estudio": "Bethesda",
+   "genero": "rol en mundo abierto",
+   "protagonista": "Sangre de Dragón",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "de los gritos contra dragones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snow-capped-mountain"
+  },
+  "year": 2011
+ },
+ {
+  "id": "portal",
+  "name": "Portal",
+  "attrs": {
+   "estudio": "Valve",
+   "genero": "puzles",
+   "protagonista": "Chell",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de la torta que es mentira"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shortcake"
+  },
+  "year": 2007
+ },
+ {
+  "id": "assassin-s-creed",
+  "name": "Assassin's Creed",
+  "attrs": {
+   "estudio": "Ubisoft Montreal",
+   "genero": "parkour histórico",
+   "protagonista": "Altaïr",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del salto de fe"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  },
+  "year": 2007
+ },
+ {
+  "id": "far-cry-3",
+  "name": "Far Cry 3",
+  "attrs": {
+   "estudio": "Ubisoft",
+   "genero": "isla salvaje",
+   "protagonista": "Jason Brody",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del villano Vaas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert-island"
+  },
+  "year": 2012
+ },
+ {
+  "id": "elden-ring",
+  "name": "Elden Ring",
+  "attrs": {
+   "estudio": "FromSoftware",
+   "genero": "mundo desafiante",
+   "protagonista": "el Sinluz",
+   "decada": "2020"
+  },
+  "triviaHints": [
+   "de las Tierras Intermedias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "deciduous-tree"
+  },
+  "year": 2022
+ },
+ {
+  "id": "cuphead",
+  "name": "Cuphead",
+  "attrs": {
+   "estudio": "Studio MDHR",
+   "genero": "dibujos retro",
+   "protagonista": "la tacita",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "que imita los dibujos de los años treinta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-beverage"
+  },
+  "year": 2017
+ },
+ {
+  "id": "hollow-knight",
+  "name": "Hollow Knight",
+  "attrs": {
+   "estudio": "Team Cherry",
+   "genero": "metroidvania",
+   "protagonista": "el Caballero",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del reino de los insectos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beetle"
+  },
+  "year": 2017
+ },
+ {
+  "id": "celeste",
+  "name": "Celeste",
+  "attrs": {
+   "estudio": "Maddy Thorson",
+   "genero": "plataformas de montaña",
+   "protagonista": "Madeline",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "de la escalada contra la ansiedad"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mountain"
+  },
+  "year": 2018
+ },
+ {
+  "id": "animal-crossing",
+  "name": "Animal Crossing",
+  "attrs": {
+   "estudio": "Nintendo",
+   "genero": "vida tranquila",
+   "protagonista": "el aldeano",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de pagar la casa a un mapache"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "leaf-fluttering-in-wind"
+  },
+  "year": 2001
+ },
+ {
+  "id": "donkey-kong",
+  "name": "Donkey Kong",
+  "attrs": {
+   "estudio": "Shigeru Miyamoto",
+   "genero": "arcade clásico",
+   "protagonista": "Jumpman",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del gorila que tira barriles"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gorilla"
+  },
+  "year": 1981
+ },
+ {
+  "id": "kirby",
+  "name": "Kirby",
+  "attrs": {
+   "estudio": "HAL Laboratory",
+   "genero": "aventura rosa",
+   "protagonista": "Kirby",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "que absorbe a sus enemigos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cherry-blossom"
+  },
+  "year": 1992
+ },
+ {
+  "id": "crash-bandicoot",
+  "name": "Crash Bandicoot",
+  "attrs": {
+   "estudio": "Naughty Dog",
+   "genero": "plataformas 3D",
+   "protagonista": "Crash",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del marsupial naranja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coconut"
+  },
+  "year": 1996
+ },
+ {
+  "id": "spyro",
+  "name": "Spyro",
+  "attrs": {
+   "estudio": "Insomniac",
+   "genero": "colectar gemas",
+   "protagonista": "el dragón violeta",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del dragoncito que planea"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon-face"
+  },
+  "year": 1998
+ },
+ {
+  "id": "age-of-empires-ii",
+  "name": "Age of Empires II",
+  "attrs": {
+   "estudio": "Ensemble",
+   "genero": "estrategia",
+   "protagonista": "William Wallace",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del sacerdote que hace wololo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  },
+  "year": 1999
+ }
+]

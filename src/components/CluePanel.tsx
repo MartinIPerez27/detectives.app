@@ -1,24 +1,29 @@
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { PRICES } from '../engine/economy';
 import type { Clue, Level, Value } from '../types';
 import Art from './Art';
 import { Picture } from './EntityBadge';
+import Modal from './Modal';
+import { secondary } from './ui';
 
 const COLORS = ['#2450b0', '#0f6b4c', '#5b2f9e', '#9c2670'];
 
 /** **named** values get their picture and their row's colour. */
 function rich(clue: Clue, level: Level): ReactNode[] {
   return clue.text.split('**').map((part, i) => {
-    if (!(i % 2)) return part;
+    // An opening quote travels with the name, after its picture.
+    if (!(i % 2)) return part.replace(/«$/, '');
+    const quoted = clue.text.split('**')[i - 1].endsWith('«');
     let found: Value | undefined;
     const row = level.rows.findIndex((r) => (found = r.values.find((v) => v.label === part)));
     return (
       <b key={i} style={{ color: row < 0 ? undefined : COLORS[row] }}>
         {found?.visual && (
-          <span className="mr-0.5 inline-flex h-[18px] w-[18px] items-center justify-center align-[-4px]">
+          <span className="mr-0.5 inline-flex h-[1.4em] w-[1.4em] items-center justify-center align-[-0.3em]">
             <Picture visual={found.visual} label={found.label} />
           </span>
         )}
+        {quoted && '«'}
         {part}
       </b>
     );
@@ -36,21 +41,25 @@ interface Props {
 
 export default function CluePanel({ level, solved, marked, revealed, canPay, onReveal }: Props) {
   const clues = level.clues;
+  const [open, setOpen] = useState<number | null>(null);
   // Pending clues first, resolved ones sink to the bottom.
   const order = clues.map((_, i) => i).filter((i) => revealed || !clues[i].hidden).sort((a, b) => Number(solved[a]) - Number(solved[b]));
   const hidden = !revealed && clues.some((c) => c.hidden);
   const card = 'relative flex min-h-[76px] items-center justify-center rounded-xl border-2 px-1.5 py-2 text-center text-[13px] leading-[1.15] font-semibold text-ink shadow-[0_3px_0_rgba(0,0,0,.25)]';
   return (
+    <>
     <ul aria-label="Pistas" className="grid grid-cols-3 gap-x-2 gap-y-2.5 px-2.5 pt-3 pb-4">
       {order.map((i) => (
-        <li key={i} className={`${card} ${solved[i] ? 'border-[#8fc46a] bg-[#cdebb0]' : marked === i ? 'border-red bg-[#ffe27a]' : 'border-card-edge bg-card'}`}>
-          <span className={`absolute -top-1.5 -left-1 grid h-[18px] w-[18px] place-items-center rounded-[5px] border-2 border-cream text-xs font-extrabold ${solved[i] ? 'bg-[#1f9d57] text-white' : 'bg-drawer'}`}>
-            {solved[i] && <span aria-label="Resuelta">✓</span>}
-          </span>
-          <span className={solved[i] ? 'opacity-70' : ''}>
-            {rich(clues[i], level)}
-            {clues[i].know && <span className="mt-0.5 block text-[11px] font-extrabold text-[#a3312f]">Saber del tema</span>}
-          </span>
+        <li key={i}>
+          <button type="button" onClick={() => setOpen(i)} className={`${card} h-full w-full ${solved[i] ? 'border-[#8fc46a] bg-[#cdebb0]' : marked === i ? 'border-red bg-[#ffe27a]' : 'border-card-edge bg-card'}`}>
+            <span className={`absolute -top-1.5 -left-1 grid h-[18px] w-[18px] place-items-center rounded-[5px] border-2 border-cream text-xs font-extrabold ${solved[i] ? 'bg-[#1f9d57] text-white' : 'bg-drawer'}`}>
+              {solved[i] && <span aria-label="Resuelta">✓</span>}
+            </span>
+            <span className={solved[i] ? 'opacity-70' : ''}>
+              {rich(clues[i], level)}
+              {clues[i].know && <span className="mt-0.5 block text-[11px] font-extrabold text-[#a3312f]">Saber del tema</span>}
+            </span>
+          </button>
         </li>
       ))}
       {hidden && (
@@ -62,5 +71,12 @@ export default function CluePanel({ level, solved, marked, revealed, canPay, onR
         </li>
       )}
     </ul>
+    {open !== null && clues[open] && (
+      <Modal title={clues[open].know ? 'Saber del tema' : solved[open] ? 'Pista resuelta' : 'Pista'} onClose={() => setOpen(null)}>
+        <p className="mb-4 text-center text-2xl leading-snug font-semibold">{rich(clues[open], level)}</p>
+        <button type="button" onClick={() => setOpen(null)} className={secondary}>Cerrar</button>
+      </Modal>
+    )}
+    </>
   );
 }

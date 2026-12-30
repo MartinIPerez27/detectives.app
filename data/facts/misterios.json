@@ -1,0 +1,682 @@
+[
+ {
+  "id": "triangulo-de-las-bermudas",
+  "name": "Triángulo de las Bermudas",
+  "attrs": {
+   "pais": "Atlántico Norte",
+   "decada": "1940",
+   "tipo": "zona de desapariciones"
+  },
+  "triviaHints": [
+   "del vuelo 19 perdido"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "year": 1945
+ },
+ {
+  "id": "mary-celeste",
+  "name": "Mary Celeste",
+  "attrs": {
+   "pais": "Azores",
+   "decada": "1870",
+   "tipo": "barco abandonado"
+  },
+  "triviaHints": [
+   "del bergantín hallado sin tripulación"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "year": 1872
+ },
+ {
+  "id": "paso-diatlov",
+  "name": "Paso Diátlov",
+  "attrs": {
+   "pais": "Montes Urales",
+   "decada": "1950",
+   "tipo": "expedición trágica"
+  },
+  "triviaHints": [
+   "de la carpa cortada desde adentro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snow-capped-mountain"
+  },
+  "year": 1959
+ },
+ {
+  "id": "amelia-earhart",
+  "name": "Amelia Earhart",
+  "attrs": {
+   "pais": "océano Pacífico",
+   "decada": "1930",
+   "tipo": "vuelo perdido"
+  },
+  "triviaHints": [
+   "de la aviadora que intentaba dar la vuelta al mundo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "airplane"
+  },
+  "year": 1937
+ },
+ {
+  "id": "d-b-cooper",
+  "name": "D. B. Cooper",
+  "attrs": {
+   "pais": "Estados Unidos",
+   "decada": "1970",
+   "tipo": "secuestro aéreo"
+  },
+  "triviaHints": [
+   "del hombre que saltó en paracaídas con el rescate"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "parachute"
+  },
+  "year": 1971
+ },
+ {
+  "id": "manuscrito-voynich",
+  "name": "Manuscrito Voynich",
+  "attrs": {
+   "pais": "Italia",
+   "decada": "1910",
+   "tipo": "libro indescifrable"
+  },
+  "triviaHints": [
+   "ilustrado con plantas que no existen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "open-book"
+  },
+  "year": 1912
+ },
+ {
+  "id": "lineas-de-nazca",
+  "name": "Líneas de Nazca",
+  "attrs": {
+   "pais": "Perú",
+   "decada": "1920",
+   "tipo": "geoglifos"
+  },
+  "triviaHints": [
+   "visibles desde el aire"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "year": 1927
+ },
+ {
+  "id": "moais",
+  "name": "Moáis",
+  "attrs": {
+   "pais": "Isla de Pascua",
+   "decada": "1720",
+   "tipo": "estatuas gigantes"
+  },
+  "triviaHints": [
+   "que miran tierra adentro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "moai"
+  },
+  "year": 1722
+ },
+ {
+  "id": "stonehenge",
+  "name": "Stonehenge",
+  "attrs": {
+   "pais": "Inglaterra",
+   "decada": "1620",
+   "tipo": "monumento megalítico"
+  },
+  "triviaHints": [
+   "del círculo de piedras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rock"
+  },
+  "year": 1620
+ },
+ {
+  "id": "anticitera",
+  "name": "Anticitera",
+  "attrs": {
+   "pais": "Grecia",
+   "decada": "1900",
+   "tipo": "artefacto antiguo"
+  },
+  "triviaHints": [
+   "de la computadora analógica hallada en un naufragio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gear"
+  },
+  "year": 1901
+ },
+ {
+  "id": "atlantida",
+  "name": "Atlántida",
+  "attrs": {
+   "pais": "mito mediterráneo",
+   "decada": "1880",
+   "tipo": "ciudad perdida"
+  },
+  "triviaHints": [
+   "que describió Platón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trident-emblem"
+  },
+  "year": 1882
+ },
+ {
+  "id": "el-dorado",
+  "name": "El Dorado",
+  "attrs": {
+   "pais": "selva colombiana",
+   "decada": "1540",
+   "tipo": "tesoro buscado"
+  },
+  "triviaHints": [
+   "de la ciudad de oro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coin"
+  },
+  "year": 1540
+ },
+ {
+  "id": "roanoke",
+  "name": "Roanoke",
+  "attrs": {
+   "pais": "Carolina del Norte",
+   "decada": "1590",
+   "tipo": "colonia desvanecida"
+  },
+  "triviaHints": [
+   "de la palabra Croatoan"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "deciduous-tree"
+  },
+  "year": 1590
+ },
+ {
+  "id": "senal-wow",
+  "name": "Señal Wow!",
+  "attrs": {
+   "pais": "radiotelescopio de Ohio",
+   "decada": "1970",
+   "tipo": "señal de radio"
+  },
+  "triviaHints": [
+   "anotada al margen de una hoja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite-antenna"
+  },
+  "year": 1977
+ },
+ {
+  "id": "tunguska",
+  "name": "Tunguska",
+  "attrs": {
+   "pais": "Siberia",
+   "decada": "1900",
+   "tipo": "explosión aérea"
+  },
+  "triviaHints": [
+   "que arrasó miles de kilómetros de bosque"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "collision"
+  },
+  "year": 1908
+ },
+ {
+  "id": "sabana-de-turin",
+  "name": "Sábana de Turín",
+  "attrs": {
+   "pais": "Piamonte",
+   "decada": "1980",
+   "tipo": "reliquia debatida"
+  },
+  "triviaHints": [
+   "fechada con carbono 14"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  },
+  "year": 1988
+ },
+ {
+  "id": "kaspar-hauser",
+  "name": "Kaspar Hauser",
+  "attrs": {
+   "pais": "Baviera",
+   "decada": "1820",
+   "tipo": "identidad incierta"
+  },
+  "triviaHints": [
+   "del joven que apareció sin saber hablar bien"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baby"
+  },
+  "year": 1828
+ },
+ {
+  "id": "hombre-de-la-mascara",
+  "name": "Hombre de la máscara",
+  "attrs": {
+   "pais": "Francia",
+   "decada": "1700",
+   "tipo": "preso anónimo"
+  },
+  "triviaHints": [
+   "encerrado en la Bastilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "performing-arts"
+  },
+  "year": 1703
+ },
+ {
+  "id": "princesas-de-la-torre",
+  "name": "Princesas de la Torre",
+  "attrs": {
+   "pais": "Londres",
+   "decada": "1480",
+   "tipo": "príncipes perdidos"
+  },
+  "triviaHints": [
+   "de los dos hermanos encerrados por su tío"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  },
+  "year": 1483
+ },
+ {
+  "id": "faro-de-flannan",
+  "name": "Faro de Flannan",
+  "attrs": {
+   "pais": "Escocia",
+   "decada": "1900",
+   "tipo": "fareros esfumados"
+  },
+  "triviaHints": [
+   "de tres guardias que nunca aparecieron"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  },
+  "year": 1900
+ },
+ {
+  "id": "vuelo-mh370",
+  "name": "Vuelo MH370",
+  "attrs": {
+   "pais": "océano Índico",
+   "decada": "2010",
+   "tipo": "avión perdido"
+  },
+  "triviaHints": [
+   "que salió de Kuala Lumpur"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-showing-asia-australia"
+  },
+  "year": 2014
+ },
+ {
+  "id": "isabella-gardner",
+  "name": "Isabella Gardner",
+  "attrs": {
+   "pais": "Boston",
+   "decada": "1990",
+   "tipo": "robo de arte"
+  },
+  "triviaHints": [
+   "del museo que dejó los marcos vacíos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "framed-picture"
+  },
+  "year": 1990
+ },
+ {
+  "id": "mona-lisa-robada",
+  "name": "Mona Lisa robada",
+  "attrs": {
+   "pais": "París",
+   "decada": "1910",
+   "tipo": "hurto célebre"
+  },
+  "triviaHints": [
+   "de Vincenzo Peruggia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman"
+  },
+  "year": 1911
+ },
+ {
+  "id": "alcatraz-1962",
+  "name": "Alcatraz 1962",
+  "attrs": {
+   "pais": "bahía de San Francisco",
+   "decada": "1960",
+   "tipo": "fuga sin rastro"
+  },
+  "triviaHints": [
+   "de las cabezas de papel maché"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "locked"
+  },
+  "year": 1962
+ },
+ {
+  "id": "lord-lucan",
+  "name": "Lord Lucan",
+  "attrs": {
+   "pais": "Belgravia",
+   "decada": "1970",
+   "tipo": "aristócrata prófugo"
+  },
+  "triviaHints": [
+   "del noble que se esfumó"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "year": 1974
+ },
+ {
+  "id": "agatha-christie",
+  "name": "Agatha Christie",
+  "attrs": {
+   "pais": "Harrogate",
+   "decada": "1920",
+   "tipo": "ausencia de once días"
+  },
+  "triviaHints": [
+   "de la escritora que reapareció en un hotel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "keyboard"
+  },
+  "year": 1926
+ },
+ {
+  "id": "somerton",
+  "name": "Somerton",
+  "attrs": {
+   "pais": "Adelaida",
+   "decada": "1940",
+   "tipo": "cuerpo sin nombre"
+  },
+  "triviaHints": [
+   "del papel que decía Tamam Shud"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beach-with-umbrella"
+  },
+  "year": 1948
+ },
+ {
+  "id": "cartas-de-circleville",
+  "name": "Cartas de Circleville",
+  "attrs": {
+   "pais": "Ohio",
+   "decada": "1970",
+   "tipo": "anónimos"
+  },
+  "triviaHints": [
+   "de un pueblo acosado por correo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "envelope"
+  },
+  "year": 1976
+ },
+ {
+  "id": "cicada-3301",
+  "name": "Cicada 3301",
+  "attrs": {
+   "pais": "internet",
+   "decada": "2010",
+   "tipo": "acertijo cifrado"
+  },
+  "triviaHints": [
+   "del logo de la chicharra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cricket"
+  },
+  "year": 2012
+ },
+ {
+  "id": "max-headroom",
+  "name": "Max Headroom",
+  "attrs": {
+   "pais": "Chicago",
+   "decada": "1980",
+   "tipo": "intrusión televisiva"
+  },
+  "triviaHints": [
+   "del enmascarado que interrumpió la señal"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "television"
+  },
+  "year": 1987
+ },
+ {
+  "id": "isla-oak",
+  "name": "Isla Oak",
+  "attrs": {
+   "pais": "Canadá",
+   "decada": "1790",
+   "tipo": "tesoro enterrado"
+  },
+  "triviaHints": [
+   "del pozo que se inunda al excavar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hole"
+  },
+  "year": 1795
+ },
+ {
+  "id": "chupacabras",
+  "name": "Chupacabras",
+  "attrs": {
+   "pais": "Puerto Rico",
+   "decada": "1990",
+   "tipo": "criatura temida"
+  },
+  "triviaHints": [
+   "del supuesto atacante de ganado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "goat"
+  },
+  "year": 1995
+ },
+ {
+  "id": "manos-de-peron",
+  "name": "Manos de Perón",
+  "attrs": {
+   "pais": "Chacarita",
+   "decada": "1980",
+   "tipo": "profanación"
+  },
+  "triviaHints": [
+   "del robo en una bóveda"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-hand"
+  },
+  "year": 1987
+ },
+ {
+  "id": "ovni-de-trancas",
+  "name": "Ovni de Trancas",
+  "attrs": {
+   "pais": "Tucumán",
+   "decada": "1960",
+   "tipo": "avistamiento"
+  },
+  "triviaHints": [
+   "de las luces vistas desde una estancia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  },
+  "year": 1963
+ },
+ {
+  "id": "caso-roswell",
+  "name": "Caso Roswell",
+  "attrs": {
+   "pais": "Nuevo México",
+   "decada": "1940",
+   "tipo": "supuesto ovni"
+  },
+  "triviaHints": [
+   "del globo que dijeron meteorológico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alien"
+  },
+  "year": 1947
+ },
+ {
+  "id": "monstruo-del-lago-ness",
+  "name": "Monstruo del lago Ness",
+  "attrs": {
+   "pais": "Highlands",
+   "decada": "1930",
+   "tipo": "criatura esquiva"
+  },
+  "triviaHints": [
+   "de la foto del cirujano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sauropod"
+  },
+  "year": 1933
+ },
+ {
+  "id": "yeti",
+  "name": "Yeti",
+  "attrs": {
+   "pais": "Himalaya",
+   "decada": "1950",
+   "tipo": "huellas gigantes"
+  },
+  "triviaHints": [
+   "el abominable hombre de las nieves"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "footprints"
+  },
+  "year": 1951
+ },
+ {
+  "id": "nahuelito",
+  "name": "Nahuelito",
+  "attrs": {
+   "pais": "Bariloche",
+   "decada": "1920",
+   "tipo": "leyenda lacustre"
+  },
+  "triviaHints": [
+   "la criatura del Nahuel Huapi"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon"
+  },
+  "year": 1922
+ },
+ {
+  "id": "codice-rohonc",
+  "name": "Códice Rohonc",
+  "attrs": {
+   "pais": "Hungría",
+   "decada": "1830",
+   "tipo": "escritura desconocida"
+  },
+  "triviaHints": [
+   "de un libro donado a una academia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  },
+  "year": 1838
+ },
+ {
+  "id": "disco-de-festos",
+  "name": "Disco de Festos",
+  "attrs": {
+   "pais": "Creta",
+   "decada": "1910",
+   "tipo": "sellos sin descifrar"
+  },
+  "triviaHints": [
+   "de arcilla con signos en espiral"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cyclone"
+  },
+  "year": 1910
+ }
+]

@@ -1,0 +1,699 @@
+[
+ {
+  "id": "el-padrino",
+  "name": "El Padrino",
+  "attrs": {
+   "director": "Coppola",
+   "genero": "mafia",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "de la oferta que no se puede rechazar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rose"
+  },
+  "year": 1972
+ },
+ {
+  "id": "tiburon",
+  "name": "Tiburón",
+  "attrs": {
+   "director": "Spielberg",
+   "genero": "suspenso marino",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "del barco que no era lo bastante grande"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shark"
+  },
+  "year": 1975
+ },
+ {
+  "id": "star-wars",
+  "name": "Star Wars",
+  "attrs": {
+   "director": "George Lucas",
+   "genero": "ópera espacial",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "de la Fuerza y los sables de luz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  },
+  "year": 1977
+ },
+ {
+  "id": "alien",
+  "name": "Alien",
+  "attrs": {
+   "director": "Ridley Scott",
+   "genero": "terror espacial",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "de que en el espacio nadie oye gritos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alien"
+  },
+  "year": 1979
+ },
+ {
+  "id": "el-resplandor",
+  "name": "El resplandor",
+  "attrs": {
+   "director": "Kubrick",
+   "genero": "terror psicológico",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del hotel Overlook"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "axe"
+  },
+  "year": 1980
+ },
+ {
+  "id": "volver-al-futuro",
+  "name": "Volver al futuro",
+  "attrs": {
+   "director": "Zemeckis",
+   "genero": "viajes en el tiempo",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del DeLorean"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "automobile"
+  },
+  "year": 1985
+ },
+ {
+  "id": "terminator",
+  "name": "Terminator",
+  "attrs": {
+   "director": "James Cameron",
+   "genero": "acción futurista",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del cyborg que promete volver"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  },
+  "year": 1984
+ },
+ {
+  "id": "pulp-fiction",
+  "name": "Pulp Fiction",
+  "attrs": {
+   "director": "Tarantino",
+   "genero": "crimen coral",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del maletín que brilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "briefcase"
+  },
+  "year": 1994
+ },
+ {
+  "id": "forrest-gump",
+  "name": "Forrest Gump",
+  "attrs": {
+   "director": "R. Zemeckis",
+   "genero": "drama biográfico",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de la caja de bombones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chocolate-bar"
+  },
+  "year": 1994
+ },
+ {
+  "id": "toy-story",
+  "name": "Toy Story",
+  "attrs": {
+   "director": "John Lasseter",
+   "genero": "animación",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de un vaquero y un guardián espacial"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "teddy-bear"
+  },
+  "year": 1995
+ },
+ {
+  "id": "titanic",
+  "name": "Titanic",
+  "attrs": {
+   "director": "J. Cameron",
+   "genero": "romance trágico",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del iceberg"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ship"
+  },
+  "year": 1997
+ },
+ {
+  "id": "matrix",
+  "name": "Matrix",
+  "attrs": {
+   "director": "las Wachowski",
+   "genero": "ciberpunk",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "de la pastilla roja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pill"
+  },
+  "year": 1999
+ },
+ {
+  "id": "gladiador",
+  "name": "Gladiador",
+  "attrs": {
+   "director": "R. Scott",
+   "genero": "épica romana",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de Máximo Décimo Meridio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  },
+  "year": 2000
+ },
+ {
+  "id": "el-senor-de-los-anillos",
+  "name": "El señor de los anillos",
+  "attrs": {
+   "director": "Peter Jackson",
+   "genero": "fantasía épica",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del Anillo Único"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  },
+  "year": 2001
+ },
+ {
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "attrs": {
+   "director": "Chris Columbus",
+   "genero": "magia juvenil",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del niño con la cicatriz en forma de rayo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magic-wand"
+  },
+  "year": 2001
+ },
+ {
+  "id": "el-viaje-de-chihiro",
+  "name": "El viaje de Chihiro",
+  "attrs": {
+   "director": "Miyazaki",
+   "genero": "anime",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de la casa de baños de los espíritus"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon"
+  },
+  "year": 2001
+ },
+ {
+  "id": "el-secreto-de-sus-ojos",
+  "name": "El secreto de sus ojos",
+  "attrs": {
+   "director": "Campanella",
+   "genero": "policial romántico",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de la escena en la cancha de Huracán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eye"
+  },
+  "year": 2009
+ },
+ {
+  "id": "nueve-reinas",
+  "name": "Nueve reinas",
+  "attrs": {
+   "director": "Bielinsky",
+   "genero": "estafa",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de la plancha de estampillas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "envelope"
+  },
+  "year": 2000
+ },
+ {
+  "id": "la-historia-oficial",
+  "name": "La historia oficial",
+  "attrs": {
+   "director": "Luis Puenzo",
+   "genero": "drama de memoria",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "primer Óscar argentino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "memo"
+  },
+  "year": 1985
+ },
+ {
+  "id": "relatos-salvajes",
+  "name": "Relatos salvajes",
+  "attrs": {
+   "director": "Szifron",
+   "genero": "comedia negra",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "de la fiesta de casamiento que estalla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bomb"
+  },
+  "year": 2014
+ },
+ {
+  "id": "argentina-1985",
+  "name": "Argentina, 1985",
+  "attrs": {
+   "director": "Santiago Mitre",
+   "genero": "drama judicial",
+   "decada": "2020"
+  },
+  "triviaHints": [
+   "del juicio a las juntas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  },
+  "year": 2022
+ },
+ {
+  "id": "esperando-la-carroza",
+  "name": "Esperando la carroza",
+  "attrs": {
+   "director": "Doria",
+   "genero": "grotesco",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de las tres empanadas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "old-woman"
+  },
+  "year": 1985
+ },
+ {
+  "id": "el-origen",
+  "name": "El origen",
+  "attrs": {
+   "director": "Nolan",
+   "genero": "sueños",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del trompo que no para"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cyclone"
+  },
+  "year": 2010
+ },
+ {
+  "id": "interestelar",
+  "name": "Interestelar",
+  "attrs": {
+   "director": "C. Nolan",
+   "genero": "ciencia ficción",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del planeta donde una hora son siete años"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "milky-way"
+  },
+  "year": 2014
+ },
+ {
+  "id": "parasitos",
+  "name": "Parásitos",
+  "attrs": {
+   "director": "Bong Joon-ho",
+   "genero": "sátira social",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "primera no inglesa en ganar el Óscar a mejor película"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "year": 2019
+ },
+ {
+  "id": "coco",
+  "name": "Coco",
+  "attrs": {
+   "director": "Lee Unkrich",
+   "genero": "musical animado",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del Día de Muertos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "guitar"
+  },
+  "year": 2017
+ },
+ {
+  "id": "amelie",
+  "name": "Amélie",
+  "attrs": {
+   "director": "Jeunet",
+   "genero": "comedia romántica",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del gnomo viajero"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camera"
+  },
+  "year": 2001
+ },
+ {
+  "id": "rocky",
+  "name": "Rocky",
+  "attrs": {
+   "director": "Avildsen",
+   "genero": "deporte",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "de las escaleras de Filadelfia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "boxing-glove"
+  },
+  "year": 1976
+ },
+ {
+  "id": "e-t",
+  "name": "E.T.",
+  "attrs": {
+   "director": "S. Spielberg",
+   "genero": "aventura familiar",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "del dedo que se ilumina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bicycle"
+  },
+  "year": 1982
+ },
+ {
+  "id": "psicosis",
+  "name": "Psicosis",
+  "attrs": {
+   "director": "Hitchcock",
+   "genero": "thriller",
+   "decada": "1960"
+  },
+  "triviaHints": [
+   "de la escena de la ducha"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shower"
+  },
+  "year": 1960
+ },
+ {
+  "id": "casablanca",
+  "name": "Casablanca",
+  "attrs": {
+   "director": "Michael Curtiz",
+   "genero": "melodrama bélico",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "del «siempre nos quedará París»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "airplane"
+  },
+  "year": 1942
+ },
+ {
+  "id": "el-mago-de-oz",
+  "name": "El mago de Oz",
+  "attrs": {
+   "director": "Victor Fleming",
+   "genero": "fantasía musical",
+   "decada": "1930"
+  },
+  "triviaHints": [
+   "de los zapatos rojos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rainbow"
+  },
+  "year": 1939
+ },
+ {
+  "id": "breaking-bad",
+  "name": "Breaking Bad",
+  "attrs": {
+   "director": "Vince Gilligan",
+   "genero": "narcotráfico",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del profesor de química"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "test-tube"
+  },
+  "year": 2008
+ },
+ {
+  "id": "los-simpson",
+  "name": "Los Simpson",
+  "attrs": {
+   "director": "Matt Groening",
+   "genero": "comedia animada",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de la familia amarilla de Springfield"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "doughnut"
+  },
+  "year": 1989
+ },
+ {
+  "id": "game-of-thrones",
+  "name": "Game of Thrones",
+  "attrs": {
+   "director": "Benioff y Weiss",
+   "genero": "intriga medieval",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del Trono de Hierro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "year": 2011
+ },
+ {
+  "id": "stranger-things",
+  "name": "Stranger Things",
+  "attrs": {
+   "director": "los Duffer",
+   "genero": "misterio ochentoso",
+   "decada": "2010"
+  },
+  "triviaHints": [
+   "del Mundo del Revés"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  },
+  "year": 2016
+ },
+ {
+  "id": "friends",
+  "name": "Friends",
+  "attrs": {
+   "director": "Crane y Kauffman",
+   "genero": "sitcom",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del café Central Perk"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-beverage"
+  },
+  "year": 1994
+ },
+ {
+  "id": "lost",
+  "name": "Lost",
+  "attrs": {
+   "director": "J. J. Abrams",
+   "genero": "supervivencia",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "de la isla y los números"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert-island"
+  },
+  "year": 2004
+ },
+ {
+  "id": "el-juego-del-calamar",
+  "name": "El juego del calamar",
+  "attrs": {
+   "director": "Hwang Dong-hyuk",
+   "genero": "suspenso de juegos",
+   "decada": "2020"
+  },
+  "triviaHints": [
+   "de la muñeca de luz roja, luz verde"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "squid"
+  },
+  "year": 2021
+ },
+ {
+  "id": "los-simuladores",
+  "name": "Los simuladores",
+  "attrs": {
+   "director": "Damián Szifron",
+   "genero": "operativos ficticios",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "que resuelven problemas con montajes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "performing-arts"
+  },
+  "year": 2002
+ },
+ {
+  "id": "el-chavo-del-8",
+  "name": "El Chavo del 8",
+  "attrs": {
+   "director": "Chespirito",
+   "genero": "comedia de vecindad",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "del barril"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "oil-drum"
+  },
+  "year": 1973
+ }
+]

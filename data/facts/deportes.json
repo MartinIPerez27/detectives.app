@@ -1,0 +1,642 @@
+[
+ {
+  "id": "maradona",
+  "name": "Maradona",
+  "attrs": {
+   "disciplina": "fútbol",
+   "pais": "Argentina",
+   "apodo": "el Diez"
+  },
+  "triviaHints": [
+   "del gol con la mano a Inglaterra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "messi",
+  "name": "Messi",
+  "attrs": {
+   "disciplina": "fútbol",
+   "pais": "Argentina",
+   "apodo": "la Pulga"
+  },
+  "triviaHints": [
+   "de los ocho Balones de Oro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "pele",
+  "name": "Pelé",
+  "attrs": {
+   "disciplina": "fútbol",
+   "pais": "Brasil",
+   "apodo": "O Rei"
+  },
+  "triviaHints": [
+   "ganador de tres Mundiales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "cruyff",
+  "name": "Cruyff",
+  "attrs": {
+   "disciplina": "fútbol",
+   "pais": "Países Bajos",
+   "apodo": "el Flaco"
+  },
+  "triviaHints": [
+   "del giro que lleva su nombre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "attrs": {
+   "disciplina": "delantera",
+   "pais": "Portugal",
+   "apodo": "CR7"
+  },
+  "triviaHints": [
+   "del festejo «siuu»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "zidane",
+  "name": "Zidane",
+  "attrs": {
+   "disciplina": "mediocampo",
+   "pais": "Francia",
+   "apodo": "Zizou"
+  },
+  "triviaHints": [
+   "del cabezazo en la final de 2006"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "di-stefano",
+  "name": "Di Stéfano",
+  "attrs": {
+   "disciplina": "fútbol",
+   "pais": "Argentina-España",
+   "apodo": "la Saeta Rubia"
+  },
+  "triviaHints": [
+   "leyenda de cinco Copas de Europa seguidas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "francescoli",
+  "name": "Francescoli",
+  "attrs": {
+   "disciplina": "fútbol",
+   "pais": "Uruguay",
+   "apodo": "el Príncipe"
+  },
+  "triviaHints": [
+   "ídolo de River nacido en Montevideo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "riquelme",
+  "name": "Riquelme",
+  "attrs": {
+   "disciplina": "enganche",
+   "pais": "Don Torcuato",
+   "apodo": "Román"
+  },
+  "triviaHints": [
+   "ídolo de Boca del Topo Gigio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  }
+ },
+ {
+  "id": "ginobili",
+  "name": "Ginóbili",
+  "attrs": {
+   "disciplina": "básquet",
+   "pais": "Bahía Blanca",
+   "apodo": "Manu"
+  },
+  "triviaHints": [
+   "de cuatro anillos en los Spurs"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "basketball"
+  }
+ },
+ {
+  "id": "michael-jordan",
+  "name": "Michael Jordan",
+  "attrs": {
+   "disciplina": "NBA",
+   "pais": "Estados Unidos",
+   "apodo": "Air"
+  },
+  "triviaHints": [
+   "de los seis anillos con Chicago"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "basketball"
+  }
+ },
+ {
+  "id": "lebron-james",
+  "name": "LeBron James",
+  "attrs": {
+   "disciplina": "alero",
+   "pais": "Ohio",
+   "apodo": "King James"
+  },
+  "triviaHints": [
+   "máximo anotador histórico de la NBA"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "basketball"
+  }
+ },
+ {
+  "id": "kobe-bryant",
+  "name": "Kobe Bryant",
+  "attrs": {
+   "disciplina": "escolta",
+   "pais": "Filadelfia",
+   "apodo": "Mamba Negra"
+  },
+  "triviaHints": [
+   "que hizo 81 puntos en un partido"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "basketball"
+  }
+ },
+ {
+  "id": "federer",
+  "name": "Federer",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "Suiza",
+   "apodo": "Su Majestad"
+  },
+  "triviaHints": [
+   "de ocho títulos en Wimbledon"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "nadal",
+  "name": "Nadal",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "España",
+   "apodo": "Rafa"
+  },
+  "triviaHints": [
+   "de catorce Roland Garros"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "djokovic",
+  "name": "Djokovic",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "Serbia",
+   "apodo": "Nole"
+  },
+  "triviaHints": [
+   "de diez títulos en Australia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "vilas",
+  "name": "Vilas",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "Mar del Plata",
+   "apodo": "Willy"
+  },
+  "triviaHints": [
+   "que ganó cuatro Grand Slam en los 70"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "del-potro",
+  "name": "Del Potro",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "Tandil",
+   "apodo": "la Torre"
+  },
+  "triviaHints": [
+   "campeón del US Open 2009"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "sabatini",
+  "name": "Sabatini",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "Buenos Aires",
+   "apodo": "Gaby"
+  },
+  "triviaHints": [
+   "campeona del US Open 1990"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "serena-williams",
+  "name": "Serena Williams",
+  "attrs": {
+   "disciplina": "tenis",
+   "pais": "Míchigan",
+   "apodo": "la Menor de las Williams"
+  },
+  "triviaHints": [
+   "de 23 Grand Slam individuales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tennis"
+  }
+ },
+ {
+  "id": "fangio",
+  "name": "Fangio",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "Balcarce",
+   "apodo": "el Chueco"
+  },
+  "triviaHints": [
+   "pentacampeón de los años 50"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "senna",
+  "name": "Senna",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "São Paulo",
+   "apodo": "Magic"
+  },
+  "triviaHints": [
+   "del casco amarillo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "schumacher",
+  "name": "Schumacher",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "Alemania",
+   "apodo": "el Káiser"
+  },
+  "triviaHints": [
+   "heptacampeón con cinco títulos en Ferrari"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "hamilton",
+  "name": "Hamilton",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "Inglaterra",
+   "apodo": "Sir Lewis"
+  },
+  "triviaHints": [
+   "heptacampeón nacido en Stevenage"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "verstappen",
+  "name": "Verstappen",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "Bélgica-Holanda",
+   "apodo": "Mad Max"
+  },
+  "triviaHints": [
+   "que es el más joven en haber ganado un Gran Premio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "reutemann",
+  "name": "Reutemann",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "Santa Fe",
+   "apodo": "Lole"
+  },
+  "triviaHints": [
+   "que después fue gobernador"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "colapinto",
+  "name": "Colapinto",
+  "attrs": {
+   "disciplina": "Fórmula 1",
+   "pais": "Pilar",
+   "apodo": "Franquito"
+  },
+  "triviaHints": [
+   "piloto argentino que debutó en 2024"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  }
+ },
+ {
+  "id": "muhammad-ali",
+  "name": "Muhammad Ali",
+  "attrs": {
+   "disciplina": "boxeo",
+   "pais": "Kentucky",
+   "apodo": "el Más Grande"
+  },
+  "triviaHints": [
+   "que flotaba como mariposa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "boxing-glove"
+  }
+ },
+ {
+  "id": "monzon",
+  "name": "Monzón",
+  "attrs": {
+   "disciplina": "boxeo",
+   "pais": "San Javier",
+   "apodo": "Escopeta"
+  },
+  "triviaHints": [
+   "campeón mediano de los 70"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "boxing-glove"
+  }
+ },
+ {
+  "id": "bonavena",
+  "name": "Bonavena",
+  "attrs": {
+   "disciplina": "boxeo",
+   "pais": "Parque Patricios",
+   "apodo": "Ringo"
+  },
+  "triviaHints": [
+   "que peleó con Ali"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "boxing-glove"
+  }
+ },
+ {
+  "id": "usain-bolt",
+  "name": "Usain Bolt",
+  "attrs": {
+   "disciplina": "atletismo",
+   "pais": "Jamaica",
+   "apodo": "el Relámpago"
+  },
+  "triviaHints": [
+   "récord de los 100 metros"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "person-running"
+  }
+ },
+ {
+  "id": "phelps",
+  "name": "Phelps",
+  "attrs": {
+   "disciplina": "natación",
+   "pais": "Baltimore",
+   "apodo": "el Tiburón"
+  },
+  "triviaHints": [
+   "de 23 oros olímpicos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "person-swimming"
+  }
+ },
+ {
+  "id": "luciana-aymar",
+  "name": "Luciana Aymar",
+  "attrs": {
+   "disciplina": "hockey",
+   "pais": "Rosario",
+   "apodo": "la Maga"
+  },
+  "triviaHints": [
+   "ocho veces mejor del mundo con las Leonas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "field-hockey"
+  }
+ },
+ {
+  "id": "hugo-porta",
+  "name": "Hugo Porta",
+  "attrs": {
+   "disciplina": "rugby",
+   "pais": "Argentina",
+   "apodo": "el Maestro"
+  },
+  "triviaHints": [
+   "apertura histórico de los Pumas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rugby-football"
+  }
+ },
+ {
+  "id": "jonah-lomu",
+  "name": "Jonah Lomu",
+  "attrs": {
+   "disciplina": "rugby",
+   "pais": "Nueva Zelanda",
+   "apodo": "el Gigante"
+  },
+  "triviaHints": [
+   "wing de los All Blacks en 1995"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rugby-football"
+  }
+ },
+ {
+  "id": "hugo-conte",
+  "name": "Hugo Conte",
+  "attrs": {
+   "disciplina": "vóley",
+   "pais": "Vicente López",
+   "apodo": "Huguito"
+  },
+  "triviaHints": [
+   "figura del bronce de Seúl 88"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "volleyball"
+  }
+ },
+ {
+  "id": "roberto-de-vicenzo",
+  "name": "Roberto De Vicenzo",
+  "attrs": {
+   "disciplina": "golf",
+   "pais": "Ranelagh",
+   "apodo": "el Maestro del golf"
+  },
+  "triviaHints": [
+   "ganador del Abierto Británico 1967"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flag-in-hole"
+  }
+ },
+ {
+  "id": "paula-pareto",
+  "name": "Paula Pareto",
+  "attrs": {
+   "disciplina": "judo",
+   "pais": "San Fernando",
+   "apodo": "la Peque"
+  },
+  "triviaHints": [
+   "médica y oro en Río 2016"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "martial-arts-uniform"
+  }
+ },
+ {
+  "id": "santiago-lange",
+  "name": "Santiago Lange",
+  "attrs": {
+   "disciplina": "vela",
+   "pais": "San Isidro",
+   "apodo": "el Capitán"
+  },
+  "triviaHints": [
+   "oro en Río 2016 a los 54 años"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  }
+ },
+ {
+  "id": "simone-biles",
+  "name": "Simone Biles",
+  "attrs": {
+   "disciplina": "gimnasia",
+   "pais": "Columbus",
+   "apodo": "la Reina del aire"
+  },
+  "triviaHints": [
+   "que tiene saltos con su nombre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "person-cartwheeling"
+  }
+ }
+]

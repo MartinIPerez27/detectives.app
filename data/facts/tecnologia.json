@@ -1,0 +1,682 @@
+[
+ {
+  "id": "imprenta",
+  "name": "Imprenta",
+  "attrs": {
+   "creador": "Gutenberg",
+   "pais": "Sacro Imperio",
+   "decada": "1450"
+  },
+  "triviaHints": [
+   "que permitió imprimir la Biblia en serie"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  },
+  "year": 1450
+ },
+ {
+  "id": "telefono",
+  "name": "Teléfono",
+  "attrs": {
+   "creador": "Graham Bell",
+   "pais": "Estados Unidos",
+   "decada": "1870"
+  },
+  "triviaHints": [
+   "por el que se dijo «señor Watson, venga»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "telephone-receiver"
+  },
+  "year": 1876
+ },
+ {
+  "id": "lampara-incandescente",
+  "name": "Lámpara incandescente",
+  "attrs": {
+   "creador": "Edison",
+   "pais": "Nueva Jersey",
+   "decada": "1870"
+  },
+  "triviaHints": [
+   "que se volvió símbolo de las ideas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  },
+  "year": 1879
+ },
+ {
+  "id": "fonografo",
+  "name": "Fonógrafo",
+  "attrs": {
+   "creador": "T. A. Edison",
+   "pais": "EE. UU.",
+   "decada": "1870"
+  },
+  "triviaHints": [
+   "que grababa en cilindros"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "loudspeaker"
+  },
+  "year": 1877
+ },
+ {
+  "id": "radio",
+  "name": "Radio",
+  "attrs": {
+   "creador": "Marconi",
+   "pais": "Italia",
+   "decada": "1890"
+  },
+  "triviaHints": [
+   "de la telegrafía sin hilos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "radio"
+  },
+  "year": 1895
+ },
+ {
+  "id": "television",
+  "name": "Televisión",
+  "attrs": {
+   "creador": "John Logie Baird",
+   "pais": "Escocia",
+   "decada": "1920"
+  },
+  "triviaHints": [
+   "que primero mostró un muñeco de ventrílocuo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "television"
+  },
+  "year": 1926
+ },
+ {
+  "id": "avion",
+  "name": "Avión",
+  "attrs": {
+   "creador": "hermanos Wright",
+   "pais": "Carolina del Norte",
+   "decada": "1900"
+  },
+  "triviaHints": [
+   "que voló en Kitty Hawk"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "airplane"
+  },
+  "year": 1903
+ },
+ {
+  "id": "automovil",
+  "name": "Automóvil",
+  "attrs": {
+   "creador": "Karl Benz",
+   "pais": "Alemania",
+   "decada": "1880"
+  },
+  "triviaHints": [
+   "de tres ruedas y motor a explosión"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "automobile"
+  },
+  "year": 1886
+ },
+ {
+  "id": "locomotora",
+  "name": "Locomotora",
+  "attrs": {
+   "creador": "Stephenson",
+   "pais": "Inglaterra",
+   "decada": "1810"
+  },
+  "triviaHints": [
+   "cuyo modelo famoso se llamó Rocket"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "locomotive"
+  },
+  "year": 1814
+ },
+ {
+  "id": "maquina-de-vapor",
+  "name": "Máquina de vapor",
+  "attrs": {
+   "creador": "James Watt",
+   "pais": "Gran Bretaña",
+   "decada": "1760"
+  },
+  "triviaHints": [
+   "que impulsó la Revolución Industrial"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "factory"
+  },
+  "year": 1769
+ },
+ {
+  "id": "dinamita",
+  "name": "Dinamita",
+  "attrs": {
+   "creador": "Alfred Nobel",
+   "pais": "Suecia",
+   "decada": "1860"
+  },
+  "triviaHints": [
+   "cuyo creador fundó unos premios"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "firecracker"
+  },
+  "year": 1867
+ },
+ {
+  "id": "telefono-movil",
+  "name": "Teléfono móvil",
+  "attrs": {
+   "creador": "Martin Cooper",
+   "pais": "Nueva York",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que pesaba un kilo en su primera llamada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mobile-phone"
+  },
+  "year": 1973
+ },
+ {
+  "id": "world-wide-web",
+  "name": "World Wide Web",
+  "attrs": {
+   "creador": "Berners-Lee",
+   "pais": "Suiza",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "nacida en el CERN"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-with-meridians"
+  },
+  "year": 1989
+ },
+ {
+  "id": "correo-electronico",
+  "name": "Correo electrónico",
+  "attrs": {
+   "creador": "Ray Tomlinson",
+   "pais": "Massachusetts",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que popularizó la arroba"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "e-mail"
+  },
+  "year": 1971
+ },
+ {
+  "id": "computadora-apple-ii",
+  "name": "Computadora Apple II",
+  "attrs": {
+   "creador": "Steve Wozniak",
+   "pais": "California",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "con el logo de colores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desktop-computer"
+  },
+  "year": 1977
+ },
+ {
+  "id": "windows",
+  "name": "Windows",
+  "attrs": {
+   "creador": "Bill Gates",
+   "pais": "Washington",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "de las ventanas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "window"
+  },
+  "year": 1985
+ },
+ {
+  "id": "linux",
+  "name": "Linux",
+  "attrs": {
+   "creador": "Linus Torvalds",
+   "pais": "Finlandia",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "del pingüino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "penguin"
+  },
+  "year": 1991
+ },
+ {
+  "id": "iphone",
+  "name": "iPhone",
+  "attrs": {
+   "creador": "Steve Jobs",
+   "pais": "Silicon Valley",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "presentado como iPod, teléfono e internet en uno"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  },
+  "year": 2007
+ },
+ {
+  "id": "microscopio",
+  "name": "Microscopio",
+  "attrs": {
+   "creador": "Janssen",
+   "pais": "Países Bajos",
+   "decada": "1590"
+  },
+  "triviaHints": [
+   "que abrió el mundo de lo diminuto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microscope"
+  },
+  "year": 1590
+ },
+ {
+  "id": "termometro-de-mercurio",
+  "name": "Termómetro de mercurio",
+  "attrs": {
+   "creador": "Fahrenheit",
+   "pais": "Ámsterdam",
+   "decada": "1710"
+  },
+  "triviaHints": [
+   "cuyo creador tiene su propia escala"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "thermometer"
+  },
+  "year": 1714
+ },
+ {
+  "id": "pararrayos",
+  "name": "Pararrayos",
+  "attrs": {
+   "creador": "Benjamin Franklin",
+   "pais": "Filadelfia",
+   "decada": "1750"
+  },
+  "triviaHints": [
+   "que se ensayó con un barrilete"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cloud-with-lightning"
+  },
+  "year": 1752
+ },
+ {
+  "id": "pila-electrica",
+  "name": "Pila eléctrica",
+  "attrs": {
+   "creador": "Alessandro Volta",
+   "pais": "Lombardía",
+   "decada": "1800"
+  },
+  "triviaHints": [
+   "de discos apilados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "battery"
+  },
+  "year": 1800
+ },
+ {
+  "id": "fotografia",
+  "name": "Fotografía",
+  "attrs": {
+   "creador": "Niépce",
+   "pais": "Francia",
+   "decada": "1820"
+  },
+  "triviaHints": [
+   "que tomó la vista desde una ventana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camera"
+  },
+  "year": 1826
+ },
+ {
+  "id": "cinematografo",
+  "name": "Cinematógrafo",
+  "attrs": {
+   "creador": "hermanos Lumière",
+   "pais": "Lyon",
+   "decada": "1890"
+  },
+  "triviaHints": [
+   "que mostró un tren llegando a la estación"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "film-projector"
+  },
+  "year": 1895
+ },
+ {
+  "id": "boligrafo",
+  "name": "Bolígrafo",
+  "attrs": {
+   "creador": "László Bíró",
+   "pais": "Argentina",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "que acá se llama birome"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pen"
+  },
+  "year": 1943
+ },
+ {
+  "id": "colectivo",
+  "name": "Colectivo",
+  "attrs": {
+   "creador": "taxistas porteños",
+   "pais": "Buenos Aires",
+   "decada": "1920"
+  },
+  "triviaHints": [
+   "nacido como taxi compartido"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bus"
+  },
+  "year": 1928
+ },
+ {
+  "id": "huella-dactilar",
+  "name": "Huella dactilar",
+  "attrs": {
+   "creador": "Juan Vucetich",
+   "pais": "La Plata",
+   "decada": "1890"
+  },
+  "triviaHints": [
+   "que resolvió un crimen en Necochea"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magnifying-glass-tilted-left"
+  },
+  "year": 1891
+ },
+ {
+  "id": "transfusion-citratada",
+  "name": "Transfusión citratada",
+  "attrs": {
+   "creador": "Luis Agote",
+   "pais": "Hospital Rawson",
+   "decada": "1910"
+  },
+  "triviaHints": [
+   "que evitó que la sangre se coagulara"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "drop-of-blood"
+  },
+  "year": 1914
+ },
+ {
+  "id": "dibujo-animado-largo",
+  "name": "Dibujo animado largo",
+  "attrs": {
+   "creador": "Quirino Cristiani",
+   "pais": "Argentina muda",
+   "decada": "1910"
+  },
+  "triviaHints": [
+   "que se llamó El apóstol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "artist-palette"
+  },
+  "year": 1917
+ },
+ {
+  "id": "horno-de-microondas",
+  "name": "Horno de microondas",
+  "attrs": {
+   "creador": "Percy Spencer",
+   "pais": "Raytheon",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "descubierto al derretirse un chocolate"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chocolate-bar"
+  },
+  "year": 1945
+ },
+ {
+  "id": "penicilina-industrial",
+  "name": "Penicilina industrial",
+  "attrs": {
+   "creador": "Florey y Chain",
+   "pais": "Oxford",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "que salvó miles en la guerra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pill"
+  },
+  "year": 1941
+ },
+ {
+  "id": "braille",
+  "name": "Braille",
+  "attrs": {
+   "creador": "Louis Braille",
+   "pais": "París",
+   "decada": "1820"
+  },
+  "triviaHints": [
+   "de seis puntos en relieve"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "open-book"
+  },
+  "year": 1824
+ },
+ {
+  "id": "cierre-relampago",
+  "name": "Cierre relámpago",
+  "attrs": {
+   "creador": "Gideon Sundback",
+   "pais": "Suecia-EE. UU.",
+   "decada": "1910"
+  },
+  "triviaHints": [
+   "que reemplazó botones en la ropa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "zipper-mouth-face"
+  },
+  "year": 1913
+ },
+ {
+  "id": "velcro",
+  "name": "Velcro",
+  "attrs": {
+   "creador": "George de Mestral",
+   "pais": "Ginebra",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "inspirado en los abrojos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  },
+  "year": 1948
+ },
+ {
+  "id": "post-it",
+  "name": "Post-it",
+  "attrs": {
+   "creador": "Art Fry",
+   "pais": "Minnesota",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que usa un pegamento fallido"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "memo"
+  },
+  "year": 1974
+ },
+ {
+  "id": "gps",
+  "name": "GPS",
+  "attrs": {
+   "creador": "Departamento de Defensa",
+   "pais": "Pentágono",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que usa satélites para ubicarte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite"
+  },
+  "year": 1973
+ },
+ {
+  "id": "transistor",
+  "name": "Transistor",
+  "attrs": {
+   "creador": "Bardeen y Brattain",
+   "pais": "Laboratorios Bell",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "que reemplazó a las válvulas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "electric-plug"
+  },
+  "year": 1947
+ },
+ {
+  "id": "heladera",
+  "name": "Heladera",
+  "attrs": {
+   "creador": "Carl von Linde",
+   "pais": "Múnich",
+   "decada": "1870"
+  },
+  "triviaHints": [
+   "que conserva con frío"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ice"
+  },
+  "year": 1876
+ },
+ {
+  "id": "ascensor-seguro",
+  "name": "Ascensor seguro",
+  "attrs": {
+   "creador": "Elisha Otis",
+   "pais": "Yonkers",
+   "decada": "1850"
+  },
+  "triviaHints": [
+   "con freno automático"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "elevator"
+  },
+  "year": 1853
+ },
+ {
+  "id": "reloj-de-pendulo",
+  "name": "Reloj de péndulo",
+  "attrs": {
+   "creador": "Huygens",
+   "pais": "La Haya",
+   "decada": "1650"
+  },
+  "triviaHints": [
+   "que marcaba con un vaivén"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mantelpiece-clock"
+  },
+  "year": 1656
+ }
+]

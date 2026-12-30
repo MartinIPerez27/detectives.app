@@ -1,0 +1,658 @@
+[
+ {
+  "id": "adan",
+  "name": "Adán",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "Edén",
+   "hecho": "primer hombre"
+  },
+  "triviaHints": [
+   "que puso nombre a los animales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "deciduous-tree"
+  }
+ },
+ {
+  "id": "eva",
+  "name": "Eva",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "el jardín",
+   "hecho": "probar el fruto"
+  },
+  "triviaHints": [
+   "formada de una costilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  }
+ },
+ {
+  "id": "cain",
+  "name": "Caín",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "al este del Edén",
+   "hecho": "matar a su hermano"
+  },
+  "triviaHints": [
+   "que preguntó si era guardián de su hermano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear-of-corn"
+  }
+ },
+ {
+  "id": "noe",
+  "name": "Noé",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "monte Ararat",
+   "hecho": "construir el arca"
+  },
+  "triviaHints": [
+   "que soltó una paloma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dove"
+  }
+ },
+ {
+  "id": "abraham",
+  "name": "Abraham",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "Ur de los caldeos",
+   "hecho": "sellar el pacto"
+  },
+  "triviaHints": [
+   "a quien prometieron descendencia como las estrellas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glowing-star"
+  }
+ },
+ {
+  "id": "sara",
+  "name": "Sara",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "Mamré",
+   "hecho": "reír ante la promesa"
+  },
+  "triviaHints": [
+   "que fue madre a los noventa años"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "old-woman"
+  }
+ },
+ {
+  "id": "isaac",
+  "name": "Isaac",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "monte Moriá",
+   "hecho": "casi ser sacrificado"
+  },
+  "triviaHints": [
+   "hijo de la promesa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ewe"
+  }
+ },
+ {
+  "id": "jacob",
+  "name": "Jacob",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "Betel",
+   "hecho": "soñar la escalera"
+  },
+  "triviaHints": [
+   "que luchó con un ángel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ladder"
+  }
+ },
+ {
+  "id": "jose",
+  "name": "José",
+  "attrs": {
+   "libro": "Génesis",
+   "lugar": "Egipto",
+   "hecho": "interpretar sueños"
+  },
+  "triviaHints": [
+   "de la túnica de colores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coat"
+  }
+ },
+ {
+  "id": "moises",
+  "name": "Moisés",
+  "attrs": {
+   "libro": "Éxodo",
+   "lugar": "monte Sinaí",
+   "hecho": "recibir la Ley"
+  },
+  "triviaHints": [
+   "que abrió el mar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  }
+ },
+ {
+  "id": "aaron",
+  "name": "Aarón",
+  "attrs": {
+   "libro": "Levítico",
+   "lugar": "el desierto",
+   "hecho": "ser sumo sacerdote"
+  },
+  "triviaHints": [
+   "cuya vara floreció"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  }
+ },
+ {
+  "id": "josue",
+  "name": "Josué",
+  "attrs": {
+   "libro": "Josué",
+   "lugar": "Jericó",
+   "hecho": "derribar murallas"
+  },
+  "triviaHints": [
+   "que pidió que el sol se detuviera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brick"
+  }
+ },
+ {
+  "id": "debora",
+  "name": "Débora",
+  "attrs": {
+   "libro": "Jueces",
+   "lugar": "bajo una palmera",
+   "hecho": "juzgar a Israel"
+  },
+  "triviaHints": [
+   "profetisa que acompañó a Barac"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "palm-tree"
+  }
+ },
+ {
+  "id": "gedeon",
+  "name": "Gedeón",
+  "attrs": {
+   "libro": "Jueces",
+   "lugar": "manantial de Harod",
+   "hecho": "vencer con 300"
+  },
+  "triviaHints": [
+   "del vellón con rocío"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trumpet"
+  }
+ },
+ {
+  "id": "sanson",
+  "name": "Sansón",
+  "attrs": {
+   "libro": "Jueces",
+   "lugar": "Gaza",
+   "hecho": "derribar el templo"
+  },
+  "triviaHints": [
+   "cuya fuerza estaba en el pelo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flexed-biceps"
+  }
+ },
+ {
+  "id": "rut",
+  "name": "Rut",
+  "attrs": {
+   "libro": "Rut",
+   "lugar": "Belén",
+   "hecho": "seguir a Noemí"
+  },
+  "triviaHints": [
+   "que espigaba en el campo de Booz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sheaf-of-rice"
+  }
+ },
+ {
+  "id": "samuel",
+  "name": "Samuel",
+  "attrs": {
+   "libro": "1 Samuel",
+   "lugar": "Silo",
+   "hecho": "ungir reyes"
+  },
+  "triviaHints": [
+   "que de niño oyó su nombre de noche"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear"
+  }
+ },
+ {
+  "id": "saul",
+  "name": "Saúl",
+  "attrs": {
+   "libro": "1 Samuel",
+   "lugar": "Guibeá",
+   "hecho": "ser el primer rey"
+  },
+  "triviaHints": [
+   "que buscaba unas asnas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "david",
+  "name": "David",
+  "attrs": {
+   "libro": "2 Samuel",
+   "lugar": "Jerusalén",
+   "hecho": "vencer a Goliat"
+  },
+  "triviaHints": [
+   "pastor que tocaba el arpa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-note"
+  }
+ },
+ {
+  "id": "salomon",
+  "name": "Salomón",
+  "attrs": {
+   "libro": "1 Reyes",
+   "lugar": "el Templo",
+   "hecho": "pedir sabiduría"
+  },
+  "triviaHints": [
+   "del juicio de las dos madres"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  }
+ },
+ {
+  "id": "elias",
+  "name": "Elías",
+  "attrs": {
+   "libro": "1 Reyes",
+   "lugar": "monte Carmelo",
+   "hecho": "invocar fuego"
+  },
+  "triviaHints": [
+   "que subió en un carro de fuego"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  }
+ },
+ {
+  "id": "eliseo",
+  "name": "Eliseo",
+  "attrs": {
+   "libro": "2 Reyes",
+   "lugar": "río Jordán",
+   "hecho": "sanar a Naamán"
+  },
+  "triviaHints": [
+   "heredero del manto del profeta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "droplet"
+  }
+ },
+ {
+  "id": "jonas",
+  "name": "Jonás",
+  "attrs": {
+   "libro": "Jonás",
+   "lugar": "Nínive",
+   "hecho": "sobrevivir al gran pez"
+  },
+  "triviaHints": [
+   "que no quería predicar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "whale"
+  }
+ },
+ {
+  "id": "daniel",
+  "name": "Daniel",
+  "attrs": {
+   "libro": "Daniel",
+   "lugar": "Babilonia",
+   "hecho": "salir de los leones"
+  },
+  "triviaHints": [
+   "que leyó la escritura en la pared"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lion"
+  }
+ },
+ {
+  "id": "ester",
+  "name": "Ester",
+  "attrs": {
+   "libro": "Ester",
+   "lugar": "Susa",
+   "hecho": "salvar a su pueblo"
+  },
+  "triviaHints": [
+   "reina cuya fiesta es Purim"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "princess"
+  }
+ },
+ {
+  "id": "job",
+  "name": "Job",
+  "attrs": {
+   "libro": "Job",
+   "lugar": "tierra de Uz",
+   "hecho": "resistir con paciencia"
+  },
+  "triviaHints": [
+   "que perdió todo sin maldecir"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "broken-heart"
+  }
+ },
+ {
+  "id": "isaias",
+  "name": "Isaías",
+  "attrs": {
+   "libro": "Isaías",
+   "lugar": "Judá",
+   "hecho": "anunciar al Mesías"
+  },
+  "triviaHints": [
+   "del carbón encendido en los labios"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "speaking-head"
+  }
+ },
+ {
+  "id": "jeremias",
+  "name": "Jeremías",
+  "attrs": {
+   "libro": "Jeremías",
+   "lugar": "Anatot",
+   "hecho": "llorar por la ciudad"
+  },
+  "triviaHints": [
+   "del yugo al cuello"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crying-face"
+  }
+ },
+ {
+  "id": "ezequiel",
+  "name": "Ezequiel",
+  "attrs": {
+   "libro": "Ezequiel",
+   "lugar": "río Quebar",
+   "hecho": "ver huesos vivir"
+  },
+  "triviaHints": [
+   "de la visión de las ruedas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bone"
+  }
+ },
+ {
+  "id": "maria",
+  "name": "María",
+  "attrs": {
+   "libro": "Lucas",
+   "lugar": "Nazaret",
+   "hecho": "decir sí al ángel"
+  },
+  "triviaHints": [
+   "que cantó el Magníficat"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "blue-heart"
+  }
+ },
+ {
+  "id": "juan-el-bautista",
+  "name": "Juan el Bautista",
+  "attrs": {
+   "libro": "Marcos",
+   "lugar": "desierto de Judea",
+   "hecho": "bautizar a Jesús"
+  },
+  "triviaHints": [
+   "que comía langostas y miel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "honey-pot"
+  }
+ },
+ {
+  "id": "jesus",
+  "name": "Jesús",
+  "attrs": {
+   "libro": "Los Evangelios",
+   "lugar": "Galilea",
+   "hecho": "dar el Sermón del Monte"
+  },
+  "triviaHints": [
+   "nacido en un pesebre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "latin-cross"
+  }
+ },
+ {
+  "id": "pedro",
+  "name": "Pedro",
+  "attrs": {
+   "libro": "Mateo",
+   "lugar": "Cafarnaúm",
+   "hecho": "negar tres veces"
+  },
+  "triviaHints": [
+   "pescador al que le cantó el gallo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rooster"
+  }
+ },
+ {
+  "id": "juan",
+  "name": "Juan",
+  "attrs": {
+   "libro": "Juan",
+   "lugar": "Éfeso",
+   "hecho": "estar al pie de la cruz"
+  },
+  "triviaHints": [
+   "llamado el discípulo amado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  }
+ },
+ {
+  "id": "judas",
+  "name": "Judas",
+  "attrs": {
+   "libro": "Mateo",
+   "lugar": "Getsemaní",
+   "hecho": "entregar con un beso"
+  },
+  "triviaHints": [
+   "de las treinta monedas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "money-bag"
+  }
+ },
+ {
+  "id": "tomas",
+  "name": "Tomás",
+  "attrs": {
+   "libro": "Juan",
+   "lugar": "el Cenáculo",
+   "hecho": "dudar y tocar"
+  },
+  "triviaHints": [
+   "que quiso ver las heridas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-hand"
+  }
+ },
+ {
+  "id": "lazaro",
+  "name": "Lázaro",
+  "attrs": {
+   "libro": "Juan",
+   "lugar": "Betania",
+   "hecho": "volver a la vida"
+  },
+  "triviaHints": [
+   "hermano de Marta y María"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hourglass-done"
+  }
+ },
+ {
+  "id": "magdalena",
+  "name": "Magdalena",
+  "attrs": {
+   "libro": "Juan",
+   "lugar": "sepulcro vacío",
+   "hecho": "anunciar la resurrección"
+  },
+  "triviaHints": [
+   "que confundió al Maestro con un jardinero"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bouquet"
+  }
+ },
+ {
+  "id": "zaqueo",
+  "name": "Zaqueo",
+  "attrs": {
+   "libro": "Lucas",
+   "lugar": "la ciudad de Jericó",
+   "hecho": "subir a un árbol"
+  },
+  "triviaHints": [
+   "cobrador de impuestos de baja estatura"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coin"
+  }
+ },
+ {
+  "id": "pablo",
+  "name": "Pablo",
+  "attrs": {
+   "libro": "Hechos",
+   "lugar": "camino a Damasco",
+   "hecho": "escribir cartas"
+  },
+  "triviaHints": [
+   "que cayó encandilado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "envelope"
+  }
+ },
+ {
+  "id": "esteban",
+  "name": "Esteban",
+  "attrs": {
+   "libro": "Hechos",
+   "lugar": "Sanedrín",
+   "hecho": "ser el primer mártir"
+  },
+  "triviaHints": [
+   "diácono que vio los cielos abiertos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rock"
+  }
+ }
+]

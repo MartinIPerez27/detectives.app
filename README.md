@@ -2,7 +2,7 @@
 
 Puzles de deducción por grillas, en español argentino. PWA sin backend que funciona sin conexión.
 
-Primera versión jugable: Geografía, Mitología y Marcas, 200 casos cada una.
+15 categorías con 200 casos cada una (3000 en total).
 
 ## Publicar en GitHub Pages
 

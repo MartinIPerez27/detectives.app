@@ -1,0 +1,674 @@
+[
+ {
+  "id": "san-martin",
+  "name": "San Martín",
+  "attrs": {
+   "conflicto": "Independencia",
+   "pais": "Argentina"
+  },
+  "triviaHints": [
+   "que cruzó los Andes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  },
+  "year": 1817
+ },
+ {
+  "id": "belgrano",
+  "name": "Belgrano",
+  "attrs": {
+   "conflicto": "Revolución de Mayo",
+   "pais": "Río de la Plata"
+  },
+  "triviaHints": [
+   "que creó la bandera argentina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "triangular-flag"
+  },
+  "year": 1812
+ },
+ {
+  "id": "bolivar",
+  "name": "Bolívar",
+  "attrs": {
+   "conflicto": "Guerra de Venezuela",
+   "pais": "Venezuela"
+  },
+  "triviaHints": [
+   "al que llaman el Libertador del norte sudamericano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "year": 1819
+ },
+ {
+  "id": "guemes",
+  "name": "Güemes",
+  "attrs": {
+   "conflicto": "Guerra Gaucha",
+   "pais": "Salta"
+  },
+  "triviaHints": [
+   "de los gauchos del norte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cowboy-hat-face"
+  },
+  "year": 1815
+ },
+ {
+  "id": "napoleon",
+  "name": "Napoleón",
+  "attrs": {
+   "conflicto": "Guerras napoleónicas",
+   "pais": "Francia"
+  },
+  "triviaHints": [
+   "que fue derrotado en Waterloo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "year": 1805
+ },
+ {
+  "id": "wellington",
+  "name": "Wellington",
+  "attrs": {
+   "conflicto": "Waterloo",
+   "pais": "Reino Unido"
+  },
+  "triviaHints": [
+   "apodado el Duque de Hierro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "military-medal"
+  },
+  "year": 1815
+ },
+ {
+  "id": "nelson",
+  "name": "Nelson",
+  "attrs": {
+   "conflicto": "Trafalgar",
+   "pais": "Inglaterra"
+  },
+  "triviaHints": [
+   "que murió a bordo del Victory"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "anchor"
+  },
+  "year": 1805
+ },
+ {
+  "id": "washington",
+  "name": "Washington",
+  "attrs": {
+   "conflicto": "Independencia de EE. UU.",
+   "pais": "Estados Unidos"
+  },
+  "triviaHints": [
+   "que aparece en el billete de un dólar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dollar-banknote"
+  },
+  "year": 1776
+ },
+ {
+  "id": "lincoln",
+  "name": "Lincoln",
+  "attrs": {
+   "conflicto": "Guerra de Secesión",
+   "pais": "La Unión"
+  },
+  "triviaHints": [
+   "que abolió la esclavitud en su país"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  },
+  "year": 1861
+ },
+ {
+  "id": "robert-lee",
+  "name": "Robert Lee",
+  "attrs": {
+   "conflicto": "Guerra civil de EE. UU.",
+   "pais": "Confederación"
+  },
+  "triviaHints": [
+   "que se rindió en Appomattox"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  },
+  "year": 1863
+ },
+ {
+  "id": "juana-de-arco",
+  "name": "Juana de Arco",
+  "attrs": {
+   "conflicto": "Cien Años",
+   "pais": "Francia medieval"
+  },
+  "triviaHints": [
+   "que liberó Orleans"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shield"
+  },
+  "year": 1429
+ },
+ {
+  "id": "guillermo-i",
+  "name": "Guillermo I",
+  "attrs": {
+   "conflicto": "Hastings",
+   "pais": "Normandía"
+  },
+  "triviaHints": [
+   "llamado el Conquistador"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  },
+  "year": 1066
+ },
+ {
+  "id": "saladino",
+  "name": "Saladino",
+  "attrs": {
+   "conflicto": "Cruzadas",
+   "pais": "Sultanato ayubí"
+  },
+  "triviaHints": [
+   "que recuperó Jerusalén"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star-and-crescent"
+  },
+  "year": 1187
+ },
+ {
+  "id": "ricardo-i",
+  "name": "Ricardo I",
+  "attrs": {
+   "conflicto": "Tercera Cruzada",
+   "pais": "Inglaterra medieval"
+  },
+  "triviaHints": [
+   "apodado Corazón de León"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lion"
+  },
+  "year": 1190
+ },
+ {
+  "id": "gengis-kan",
+  "name": "Gengis Kan",
+  "attrs": {
+   "conflicto": "Conquistas mongolas",
+   "pais": "Mongolia"
+  },
+  "triviaHints": [
+   "que unificó las tribus de las estepas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bow-and-arrow"
+  },
+  "year": 1206
+ },
+ {
+  "id": "colon",
+  "name": "Colón",
+  "attrs": {
+   "conflicto": "Conquista de América",
+   "pais": "Corona de Castilla"
+  },
+  "triviaHints": [
+   "que llegó a Guanahaní"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "year": 1492
+ },
+ {
+  "id": "cortes",
+  "name": "Cortés",
+  "attrs": {
+   "conflicto": "Caída de Tenochtitlán",
+   "pais": "España"
+  },
+  "triviaHints": [
+   "que venció a Moctezuma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dagger"
+  },
+  "year": 1521
+ },
+ {
+  "id": "atahualpa",
+  "name": "Atahualpa",
+  "attrs": {
+   "conflicto": "Conquista del Perú",
+   "pais": "Imperio inca"
+  },
+  "triviaHints": [
+   "que ofreció un cuarto lleno de oro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coin"
+  },
+  "year": 1532
+ },
+ {
+  "id": "robespierre",
+  "name": "Robespierre",
+  "attrs": {
+   "conflicto": "Revolución Francesa",
+   "pais": "Jacobinos"
+  },
+  "triviaHints": [
+   "del período del Terror"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  },
+  "year": 1793
+ },
+ {
+  "id": "lenin",
+  "name": "Lenin",
+  "attrs": {
+   "conflicto": "Revolución Rusa",
+   "pais": "Bolcheviques"
+  },
+  "triviaHints": [
+   "que volvió a Rusia en un tren sellado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "locomotive"
+  },
+  "year": 1917
+ },
+ {
+  "id": "trotsky",
+  "name": "Trotsky",
+  "attrs": {
+   "conflicto": "Guerra civil rusa",
+   "pais": "Ejército Rojo"
+  },
+  "triviaHints": [
+   "asesinado en México con un piolet"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer-and-pick"
+  },
+  "year": 1920
+ },
+ {
+  "id": "francisco-fernando",
+  "name": "Francisco Fernando",
+  "attrs": {
+   "conflicto": "Atentado de Sarajevo",
+   "pais": "Austria-Hungría"
+  },
+  "triviaHints": [
+   "cuya muerte encendió la Gran Guerra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "newspaper"
+  },
+  "year": 1914
+ },
+ {
+  "id": "foch",
+  "name": "Foch",
+  "attrs": {
+   "conflicto": "Primera Guerra",
+   "pais": "Entente"
+  },
+  "triviaHints": [
+   "que firmó el armisticio en un vagón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "memo"
+  },
+  "year": 1918
+ },
+ {
+  "id": "churchill",
+  "name": "Churchill",
+  "attrs": {
+   "conflicto": "Batalla de Inglaterra",
+   "pais": "Gran Bretaña"
+  },
+  "triviaHints": [
+   "que prometió sangre, sudor y lágrimas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "victory-hand"
+  },
+  "year": 1940
+ },
+ {
+  "id": "de-gaulle",
+  "name": "De Gaulle",
+  "attrs": {
+   "conflicto": "Francia Libre",
+   "pais": "Resistencia francesa"
+  },
+  "triviaHints": [
+   "que llamó a resistir por la BBC"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "radio"
+  },
+  "year": 1944
+ },
+ {
+  "id": "roosevelt",
+  "name": "Roosevelt",
+  "attrs": {
+   "conflicto": "Pearl Harbor",
+   "pais": "Potencia aliada"
+  },
+  "triviaHints": [
+   "del New Deal"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ship"
+  },
+  "year": 1941
+ },
+ {
+  "id": "stalin",
+  "name": "Stalin",
+  "attrs": {
+   "conflicto": "Stalingrado",
+   "pais": "Unión Soviética"
+  },
+  "triviaHints": [
+   "que gobernó la URSS durante la Segunda Guerra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer-and-wrench"
+  },
+  "year": 1943
+ },
+ {
+  "id": "eisenhower",
+  "name": "Eisenhower",
+  "attrs": {
+   "conflicto": "Desembarco de Normandía",
+   "pais": "Mando aliado"
+  },
+  "triviaHints": [
+   "que comandó el Día D y luego fue presidente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "parachute"
+  },
+  "year": 1944
+ },
+ {
+  "id": "rommel",
+  "name": "Rommel",
+  "attrs": {
+   "conflicto": "Campaña de África",
+   "pais": "Alemania"
+  },
+  "triviaHints": [
+   "apodado el Zorro del Desierto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fox"
+  },
+  "year": 1942
+ },
+ {
+  "id": "yamamoto",
+  "name": "Yamamoto",
+  "attrs": {
+   "conflicto": "Guerra del Pacífico",
+   "pais": "Japón"
+  },
+  "triviaHints": [
+   "que planeó el ataque a Pearl Harbor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "airplane"
+  },
+  "year": 1942
+ },
+ {
+  "id": "ana-frank",
+  "name": "Ana Frank",
+  "attrs": {
+   "conflicto": "Holocausto",
+   "pais": "Países Bajos"
+  },
+  "triviaHints": [
+   "que escribió un diario escondida en Ámsterdam"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "notebook"
+  },
+  "year": 1942
+ },
+ {
+  "id": "gandhi",
+  "name": "Gandhi",
+  "attrs": {
+   "conflicto": "Independencia india",
+   "pais": "India"
+  },
+  "triviaHints": [
+   "de la marcha de la sal"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dove"
+  },
+  "year": 1947
+ },
+ {
+  "id": "mao",
+  "name": "Mao",
+  "attrs": {
+   "conflicto": "Guerra civil china",
+   "pais": "Partido Comunista"
+  },
+  "triviaHints": [
+   "de la Larga Marcha"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-paper-lantern"
+  },
+  "year": 1949
+ },
+ {
+  "id": "kennedy",
+  "name": "Kennedy",
+  "attrs": {
+   "conflicto": "Crisis de los misiles",
+   "pais": "Casa Blanca"
+  },
+  "triviaHints": [
+   "asesinado en Dallas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "telephone"
+  },
+  "year": 1962
+ },
+ {
+  "id": "che-guevara",
+  "name": "Che Guevara",
+  "attrs": {
+   "conflicto": "Revolución Cubana",
+   "pais": "Guerrilla cubana"
+  },
+  "triviaHints": [
+   "argentino que peleó en Sierra Maestra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "year": 1958
+ },
+ {
+  "id": "ho-chi-minh",
+  "name": "Ho Chi Minh",
+  "attrs": {
+   "conflicto": "Guerra de Vietnam",
+   "pais": "Vietnam del Norte"
+  },
+  "triviaHints": [
+   "cuyo nombre lleva la antigua Saigón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sheaf-of-rice"
+  },
+  "year": 1965
+ },
+ {
+  "id": "galtieri",
+  "name": "Galtieri",
+  "attrs": {
+   "conflicto": "Malvinas",
+   "pais": "Junta militar"
+  },
+  "triviaHints": [
+   "que gobernaba en 1982"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "year": 1982
+ },
+ {
+  "id": "thatcher",
+  "name": "Thatcher",
+  "attrs": {
+   "conflicto": "Guerra del Atlántico Sur",
+   "pais": "Gobierno británico"
+  },
+  "triviaHints": [
+   "apodada la Dama de Hierro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "handbag"
+  },
+  "year": 1983
+ },
+ {
+  "id": "gorbachov",
+  "name": "Gorbachov",
+  "attrs": {
+   "conflicto": "Guerra Fría",
+   "pais": "URSS en reforma"
+  },
+  "triviaHints": [
+   "de la perestroika"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snowflake"
+  },
+  "year": 1986
+ },
+ {
+  "id": "mandela",
+  "name": "Mandela",
+  "attrs": {
+   "conflicto": "Lucha contra el apartheid",
+   "pais": "Sudáfrica"
+  },
+  "triviaHints": [
+   "que pasó 27 años preso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-fist"
+  },
+  "year": 1990
+ },
+ {
+  "id": "julio-cesar",
+  "name": "Julio César",
+  "attrs": {
+   "conflicto": "Guerra de las Galias",
+   "pais": "República romana"
+  },
+  "triviaHints": [
+   "que cruzó el Rubicón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  },
+  "year": -52
+ },
+ {
+  "id": "anibal",
+  "name": "Aníbal",
+  "attrs": {
+   "conflicto": "Segunda Guerra Púnica",
+   "pais": "Cartago"
+  },
+  "triviaHints": [
+   "que cruzó los Alpes con elefantes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "elephant"
+  },
+  "year": -218
+ }
+]
