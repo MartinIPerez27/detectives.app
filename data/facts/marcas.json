@@ -620,8 +620,8 @@
    "petrolera que impulsó Enrique Mosconi"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "Y"
+   "type": "image",
+   "value": "assets/marcas/ypf.png"
   }
  },
  {
@@ -636,8 +636,8 @@
    "de golosinas nacida en Arroyito"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "A"
+   "type": "image",
+   "value": "assets/marcas/arcor.png"
   }
  },
  {
