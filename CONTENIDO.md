@@ -1,0 +1,664 @@
+# Contenido actual de cada categoría
+
+Cada línea es un elemento y su pista de ficha. En el juego se ve el nombre y, a veces, esa pista.
+
+## Geografía (40)
+
+- **Argentina**: de las cataratas del Iguazú compartidas con Brasil y del tango rioplatense
+- **Brasil**: del Cristo Redentor de Río
+- **Perú**: de Machu Picchu
+- **Chile**: de la Isla de Pascua
+- **Uruguay**: de Colonia del Sacramento
+- **Colombia**: de Cartagena de Indias
+- **México**: de Chichén Itzá
+- **Cuba**: del Malecón habanero
+- **Canadá**: de la hoja de arce en la bandera
+- **Estados Unidos**: del Gran Cañón
+- **Bolivia**: del Salar de Uyuni
+- **Paraguay**: del guaraní como lengua cooficial
+- **España**: de la Sagrada Familia
+- **Francia**: de la Torre Eiffel
+- **Italia**: del Coliseo
+- **Alemania**: de la Puerta de Brandeburgo
+- **Reino Unido**: del Big Ben
+- **Portugal**: del fado
+- **Grecia**: del Partenón
+- **Noruega**: de los fiordos de Bergen
+- **Suecia**: de los premios Nobel científicos
+- **Suiza**: del monte Cervino y los relojes
+- **Polonia**: de Chopin y Copérnico
+- **Rusia**: de la Plaza Roja
+- **Irlanda**: del Día de San Patricio
+- **Países Bajos**: de los tulipanes y los canales
+- **Japón**: del monte Fuji
+- **China**: de la Gran Muralla
+- **India**: del Taj Mahal
+- **Tailandia**: que antes se llamaba Siam
+- **Corea del Sur**: del K-pop
+- **Vietnam**: de la bahía de Ha Long
+- **Turquía**: de Capadocia
+- **Israel**: de Tel Aviv
+- **Egipto**: de las pirámides de Guiza
+- **Kenia**: de la reserva Masái Mara
+- **Sudáfrica**: de Nelson Mandela
+- **Marruecos**: de la ciudad de Marrakech
+- **Australia**: de la Ópera de Sídney
+- **Nueva Zelanda**: de los maoríes
+
+## Mitología (42)
+
+- **Zeus**: que destronó a su padre Cronos
+- **Poseidón**: que persiguió a Odiseo por cegar a Polifemo
+- **Hades**: que raptó a Perséfone
+- **Atenea**: que nació de la cabeza de su padre
+- **Apolo**: del oráculo de Delfos
+- **Artemisa**: hermana melliza de Apolo
+- **Ares**: amante de Afrodita e hijo de Hera
+- **Afrodita**: nacida de la espuma del mar
+- **Hermes**: que de bebé robó el ganado de Apolo
+- **Hefesto**: que fabricó las armas de Aquiles
+- **Deméter**: madre de Perséfone
+- **Dioniso**: de las bacantes
+- **Odín**: que entregó un ojo para beber del pozo de Mimir
+- **Thor**: que pelea con la serpiente Jörmungandr
+- **Loki**: padre del lobo Fenrir
+- **Freyja**: del carro tirado por gatos
+- **Heimdall**: que cuida el puente Bifröst
+- **Tyr**: al que Fenrir le arrancó una mano
+- **Hela**: hija de Loki que gobierna Helheim
+- **Balder**: que murió por una rama de muérdago
+- **Ra**: que cada noche combate a la serpiente Apofis
+- **Osiris**: al que su hermano Seth descuartizó
+- **Isis**: que reunió los restos de su esposo Osiris
+- **Anubis**: que pesa el corazón de los difuntos
+- **Horus**: con cabeza de halcón hijo de Isis
+- **Seth**: que asesinó a Osiris
+- **Thot**: al que se atribuye la invención de los jeroglíficos
+- **Bastet**: venerada en la ciudad de Bubastis
+- **Quetzalcóatl**: que según el mito se fue al mar y prometió volver
+- **Huitzilopochtli**: que guio a los mexicas hasta Tenochtitlán
+- **Tláloc**: que compartía el Templo Mayor con el dios de la guerra
+- **Tezcatlipoca**: rival de la serpiente emplumada
+- **Inti**: honrado en el Inti Raymi
+- **Viracocha**: creador que emergió del lago Titicaca
+- **Pachamama**: a la que se le convida cada primero de agosto
+- **Shiva**: que baila la danza cósmica
+- **Vishnu**: que encarnó como Krishna
+- **Ganesha**: que remueve los obstáculos
+- **Amaterasu**: que se escondió en una cueva y dejó al mundo a oscuras
+- **Susanoo**: que venció a la serpiente de ocho cabezas
+- **Morrigan**: que acosó al héroe Cú Chulainn
+- **Dagda**: padre de Brigid
+
+## Historia (42)
+
+- **San Martín**: que cruzó los Andes
+- **Belgrano**: que creó la bandera argentina
+- **Bolívar**: al que llaman el Libertador del norte sudamericano
+- **Güemes**: de los gauchos del norte
+- **Napoleón**: que fue derrotado en Waterloo
+- **Wellington**: apodado el Duque de Hierro
+- **Nelson**: que murió a bordo del Victory
+- **Washington**: que aparece en el billete de un dólar
+- **Lincoln**: que abolió la esclavitud en su país
+- **Robert Lee**: que se rindió en Appomattox
+- **Juana de Arco**: que liberó Orleans
+- **Guillermo I**: llamado el Conquistador
+- **Saladino**: que recuperó Jerusalén
+- **Ricardo I**: apodado Corazón de León
+- **Gengis Kan**: que unificó las tribus de las estepas
+- **Colón**: que llegó a Guanahaní
+- **Cortés**: que venció a Moctezuma
+- **Atahualpa**: que ofreció un cuarto lleno de oro
+- **Robespierre**: del período del Terror
+- **Lenin**: que volvió a Rusia en un tren sellado
+- **Trotsky**: asesinado en México con un piolet
+- **Francisco Fernando**: cuya muerte encendió la Gran Guerra
+- **Foch**: que firmó el armisticio en un vagón
+- **Churchill**: que prometió sangre, sudor y lágrimas
+- **De Gaulle**: que llamó a resistir por la BBC
+- **Roosevelt**: del New Deal
+- **Stalin**: que gobernó la URSS durante la Segunda Guerra
+- **Eisenhower**: que comandó el Día D y luego fue presidente
+- **Rommel**: apodado el Zorro del Desierto
+- **Yamamoto**: que planeó el ataque a Pearl Harbor
+- **Ana Frank**: que escribió un diario escondida en Ámsterdam
+- **Gandhi**: de la marcha de la sal
+- **Mao**: de la Larga Marcha
+- **Kennedy**: asesinado en Dallas
+- **Che Guevara**: argentino que peleó en Sierra Maestra
+- **Ho Chi Minh**: cuyo nombre lleva la antigua Saigón
+- **Galtieri**: que gobernaba en 1982
+- **Thatcher**: apodada la Dama de Hierro
+- **Gorbachov**: de la perestroika
+- **Mandela**: que pasó 27 años preso
+- **Julio César**: que cruzó el Rubicón
+- **Aníbal**: que cruzó los Alpes con elefantes
+
+## Imperios Antiguos (42)
+
+- **Ramsés II**: del tratado de paz con los hititas
+- **Keops**: faraón de la mayor pirámide de Guiza
+- **Tutankamón**: cuya tumba halló Howard Carter
+- **Cleopatra**: que según la historia murió por un áspid
+- **Hatshepsut**: mujer que gobernó como faraón
+- **Akenatón**: que impuso el culto al disco solar
+- **Hammurabi**: del ojo por ojo
+- **Nabucodonosor II**: al que se le atribuyen los jardines colgantes
+- **Gilgamesh**: héroe de la epopeya más antigua
+- **Sargón**: que según la leyenda fue abandonado en una canasta
+- **Asurbanipal**: que reunió miles de tablillas
+- **Ciro II**: que permitió volver a los judíos de Babilonia
+- **Darío I**: derrotado en Maratón
+- **Jerjes**: que hizo azotar el mar
+- **Leónidas**: rey que cayó en las Termópilas
+- **Pericles**: que dio nombre a su siglo
+- **Sócrates**: que bebió la cicuta
+- **Platón**: de la alegoría de la caverna
+- **Aristóteles**: maestro de Alejandro
+- **Alejandro Magno**: que montaba a Bucéfalo
+- **Arquímedes**: que gritó eureka
+- **Homero**: poeta ciego de la guerra de Troya
+- **Augusto**: primer emperador de Roma
+- **Nerón**: emperador durante el gran incendio
+- **Trajano**: que conquistó Dacia
+- **Adriano**: que frenó a los pictos con piedra
+- **Constantino**: que refundó Bizancio con su nombre
+- **Marco Aurelio**: emperador filósofo estoico
+- **Vespasiano**: que puso impuesto a la orina
+- **Espartaco**: gladiador que desafió a Roma
+- **Cicerón**: el orador más famoso de Roma
+- **Atila**: llamado el azote de Dios
+- **Justiniano**: que compiló el derecho romano
+- **Qin Shi Huang**: primer emperador chino
+- **Confucio**: maestro de la armonía y el respeto
+- **Ashoka**: que abrazó el budismo tras Kalinga
+- **Pacal**: de la célebre lápida esculpida
+- **Pachacútec**: que transformó el Cusco
+- **Moctezuma II**: que recibió a los españoles
+- **Minos**: del laberinto
+- **Salomón**: famoso por su sabiduría
+- **Zenobia**: reina que desafió a Aureliano
+
+## Ciencia y Espacio (42)
+
+- **Einstein**: de la fórmula E=mc²
+- **Newton**: de la manzana que cae
+- **Galileo**: que descubrió las lunas de Júpiter
+- **Copérnico**: que puso al Sol en el centro
+- **Kepler**: de las tres leyes del movimiento planetario
+- **Darwin**: que viajó en el Beagle
+- **Marie Curie**: que ganó dos premios Nobel
+- **Pasteur**: que creó la vacuna antirrábica
+- **Fleming**: que notó un moho que mataba bacterias
+- **Mendel**: que experimentó con arvejas
+- **Franklin**: de la fotografía 51
+- **Mendeléyev**: que dejó huecos para elementos futuros
+- **Tesla**: serbio rival de Edison
+- **Faraday**: de la jaula que aísla campos
+- **Hawking**: autor de Breve historia del tiempo
+- **Hubble**: cuyo nombre lleva un telescopio espacial
+- **Houssay**: primer Nobel argentino de ciencias
+- **Leloir**: que ganó el Nobel de Química estudiando azúcares
+- **Milstein**: Nobel de Medicina nacido en Bahía Blanca
+- **Favaloro**: del primer bypass con vena safena
+- **Turing**: que descifró la máquina Enigma
+- **Ada Lovelace**: que escribió el primer algoritmo para una máquina
+- **Gagarin**: que voló en la Vostok 1
+- **Tereshkova**: primera mujer en el espacio
+- **Armstrong**: que dio el primer paso en la Luna
+- **Laika**: la perra del Sputnik 2
+- **Sputnik 1**: la esfera que emitía un bip
+- **Apolo 13**: del «Houston, tenemos un problema»
+- **Voyager 1**: que lleva un disco de oro
+- **Curiosity**: el robot que recorre el cráter Gale
+- **Rosetta**: que soltó el módulo Philae
+- **James Webb**: del espejo dorado hexagonal
+- **Luna**: que provoca las mareas
+- **Marte**: que tiene el monte Olimpo
+- **Júpiter**: de la Gran Mancha Roja
+- **Saturno**: que flotaría en el agua
+- **Venus**: el planeta más caliente
+- **Plutón**: que dejó de ser planeta en 2006
+- **Halley**: que volvió a verse en 1986
+- **Sagan**: que presentó la serie Cosmos
+- **Lemaître**: sacerdote que propuso el átomo primigenio
+- **Hipócrates**: del juramento de los médicos
+
+## Tecnología e Inventos (40)
+
+- **Imprenta**: que permitió imprimir la Biblia en serie
+- **Teléfono**: por el que se dijo «señor Watson, venga»
+- **Lámpara incandescente**: que se volvió símbolo de las ideas
+- **Fonógrafo**: que grababa en cilindros
+- **Radio**: de la telegrafía sin hilos
+- **Televisión**: que primero mostró un muñeco de ventrílocuo
+- **Avión**: que voló en Kitty Hawk
+- **Automóvil**: de tres ruedas y motor a explosión
+- **Locomotora**: cuyo modelo famoso se llamó Rocket
+- **Máquina de vapor**: que impulsó la Revolución Industrial
+- **Dinamita**: cuyo creador fundó unos premios
+- **Teléfono móvil**: que pesaba un kilo en su primera llamada
+- **World Wide Web**: nacida en el CERN
+- **Correo electrónico**: que popularizó la arroba
+- **Computadora Apple II**: con el logo de colores
+- **Windows**: de las ventanas
+- **Linux**: del pingüino
+- **iPhone**: presentado como iPod, teléfono e internet en uno
+- **Microscopio**: que abrió el mundo de lo diminuto
+- **Termómetro de mercurio**: cuyo creador tiene su propia escala
+- **Pararrayos**: que se ensayó con un barrilete
+- **Pila eléctrica**: de discos apilados
+- **Fotografía**: que tomó la vista desde una ventana
+- **Cinematógrafo**: que mostró un tren llegando a la estación
+- **Bolígrafo**: que acá se llama birome
+- **Colectivo**: nacido como taxi compartido
+- **Huella dactilar**: que resolvió un crimen en Necochea
+- **Transfusión citratada**: que evitó que la sangre se coagulara
+- **Dibujo animado largo**: que se llamó El apóstol
+- **Horno de microondas**: descubierto al derretirse un chocolate
+- **Penicilina industrial**: que salvó miles en la guerra
+- **Braille**: de seis puntos en relieve
+- **Cierre relámpago**: que reemplazó botones en la ropa
+- **Velcro**: inspirado en los abrojos
+- **Post-it**: que usa un pegamento fallido
+- **GPS**: que usa satélites para ubicarte
+- **Transistor**: que reemplazó a las válvulas
+- **Heladera**: que conserva con frío
+- **Ascensor seguro**: con freno automático
+- **Reloj de péndulo**: que marcaba con un vaivén
+
+## Cine y Series (41)
+
+- **El Padrino**: de la oferta que no se puede rechazar
+- **Tiburón**: del barco que no era lo bastante grande
+- **Star Wars**: de la Fuerza y los sables de luz
+- **Alien**: de que en el espacio nadie oye gritos
+- **El resplandor**: del hotel Overlook
+- **Volver al futuro**: del DeLorean
+- **Terminator**: del cyborg que promete volver
+- **Pulp Fiction**: del maletín que brilla
+- **Forrest Gump**: de la caja de bombones
+- **Toy Story**: de un vaquero y un guardián espacial
+- **Titanic**: del iceberg
+- **Matrix**: de la pastilla roja
+- **Gladiador**: de Máximo Décimo Meridio
+- **El señor de los anillos**: del Anillo Único
+- **Harry Potter**: del niño con la cicatriz en forma de rayo
+- **El viaje de Chihiro**: de la casa de baños de los espíritus
+- **El secreto de sus ojos**: de la escena en la cancha de Huracán
+- **Nueve reinas**: de la plancha de estampillas
+- **La historia oficial**: primer Óscar argentino
+- **Relatos salvajes**: de la fiesta de casamiento que estalla
+- **Argentina, 1985**: del juicio a las juntas
+- **Esperando la carroza**: de las tres empanadas
+- **El origen**: del trompo que no para
+- **Interestelar**: del planeta donde una hora son siete años
+- **Parásitos**: primera no inglesa en ganar el Óscar a mejor película
+- **Coco**: del Día de Muertos
+- **Amélie**: del gnomo viajero
+- **Rocky**: de las escaleras de Filadelfia
+- **E.T.**: del dedo que se ilumina
+- **Psicosis**: de la escena de la ducha
+- **Casablanca**: del «siempre nos quedará París»
+- **El mago de Oz**: de los zapatos rojos
+- **Breaking Bad**: del profesor de química
+- **Los Simpson**: de la familia amarilla de Springfield
+- **Game of Thrones**: del Trono de Hierro
+- **Stranger Things**: del Mundo del Revés
+- **Friends**: del café Central Perk
+- **Lost**: de la isla y los números
+- **El juego del calamar**: de la muñeca de luz roja, luz verde
+- **Los simuladores**: que resuelven problemas con montajes
+- **El Chavo del 8**: del barril
+
+## Música (40)
+
+- **Soda Stereo**: cuyo líder era Gustavo Cerati
+- **Los Redondos**: del Indio Solari
+- **Charly García**: que integró Sui Generis y Serú Girán
+- **Spinetta**: apodado el Flaco
+- **Fito Páez**: de El amor después del amor
+- **Mercedes Sosa**: apodada la Negra
+- **Carlos Gardel**: el Zorzal Criollo
+- **Astor Piazzolla**: que revolucionó con el bandoneón
+- **Rodrigo**: apodado el Potro
+- **Gilda**: la santa popular de la bailanta
+- **Babasónicos**: de Adrián Dárgelos
+- **Callejeros**: de Pato Fontanet
+- **Divididos**: llamados la aplanadora
+- **The Beatles**: los del cruce de Abbey Road
+- **Rolling Stones**: del logo de la lengua
+- **Queen**: de Freddie Mercury
+- **Pink Floyd**: del prisma en la tapa
+- **Led Zeppelin**: de Jimmy Page
+- **Black Sabbath**: de Ozzy Osbourne
+- **AC/DC**: del guitarrista vestido de colegial
+- **Nirvana**: de Kurt Cobain
+- **Guns N' Roses**: de Slash y su galera
+- **Metallica**: de James Hetfield
+- **U2**: de Bono
+- **Bob Marley**: el rey del reggae
+- **Michael Jackson**: del paso lunar
+- **Madonna**: la reina del pop
+- **Elvis Presley**: el rey del rock and roll
+- **David Bowie**: que creó a Ziggy Stardust
+- **ABBA**: que ganó Eurovisión con Waterloo
+- **Daft Punk**: de los cascos de robot
+- **Shakira**: nacida en Barranquilla
+- **Juanes**: de A Dios le pido
+- **Luis Miguel**: llamado el Sol de México
+- **Héroes del Silencio**: de Enrique Bunbury
+- **Calle 13**: de Residente y Visitante
+- **Duki**: que surgió en las batallas de El Quinto Escalón
+- **La Renga**: de Chizzo
+- **Sumo**: del italoescocés Luca Prodan
+- **Los Fabulosos Cadillacs**: de Vicentico
+
+## Videojuegos (40)
+
+- **Super Mario Bros.**: del plomero que salta sobre hongos
+- **The Legend of Zelda**: de la Trifuerza
+- **Metroid**: de la cazarrecompensas con armadura
+- **Pokémon Rojo**: de atraparlos a todos
+- **Sonic**: de los anillos dorados
+- **Pac-Man**: que come puntos y huye de fantasmas
+- **Tetris**: creado en la Unión Soviética
+- **Doom**: de los demonios en Marte
+- **Street Fighter II**: del hadoken
+- **Mortal Kombat**: de las fatalities
+- **Resident Evil**: de la corporación Umbrella
+- **Silent Hill**: del pueblo cubierto de niebla
+- **Metal Gear Solid**: del soldado que se esconde en una caja
+- **Final Fantasy VII**: de la espada gigante
+- **Tomb Raider**: de la arqueóloga británica
+- **Half-Life**: del científico con palanca
+- **GTA V**: de la ciudad de Los Santos
+- **Red Dead Redemption 2**: del forajido de la banda de Dutch
+- **The Last of Us**: del hongo cordyceps
+- **Uncharted**: del cazatesoros descendiente de un corsario
+- **God of War**: del espartano con cadenas
+- **Halo**: del anillo gigante en el espacio
+- **Gears of War**: del fusil con motosierra
+- **Minecraft**: de los bloques y los creepers
+- **Fortnite**: de construir mientras se combate
+- **The Witcher 3**: del cazador de monstruos de Rivia
+- **Skyrim**: de los gritos contra dragones
+- **Portal**: de la torta que es mentira
+- **Assassin's Creed**: del salto de fe
+- **Far Cry 3**: del villano Vaas
+- **Elden Ring**: de las Tierras Intermedias
+- **Cuphead**: que imita los dibujos de los años treinta
+- **Hollow Knight**: del reino de los insectos
+- **Celeste**: de la escalada contra la ansiedad
+- **Animal Crossing**: de pagar la casa a un mapache
+- **Donkey Kong**: del gorila que tira barriles
+- **Kirby**: que absorbe a sus enemigos
+- **Crash Bandicoot**: del marsupial naranja
+- **Spyro**: del dragoncito que planea
+- **Age of Empires II**: del sacerdote que hace wololo
+
+## Superhéroes (40)
+
+- **Superman**: que trabaja como Clark Kent
+- **Batman**: que vive en la mansión Wayne
+- **Mujer Maravilla**: del lazo de la verdad
+- **Flash**: que es Barry Allen
+- **Aquaman**: que habla con los peces
+- **Linterna Verde**: que recita un juramento ante su batería
+- **Flecha Verde**: arquero llamado Oliver Queen
+- **Cyborg**: que es Victor Stone
+- **Shazam**: que se transforma al decir una palabra
+- **Supergirl**: prima del Hombre de Acero
+- **Batichica**: que es Barbara Gordon
+- **Nightwing**: que fue el primer Robin
+- **Zatanna**: maga que habla al revés
+- **Constantine**: del impermeable y el cigarrillo
+- **Spider-Man**: que aprendió que un gran poder trae responsabilidad
+- **Iron Man**: que es Tony Stark
+- **Capitán América**: del escudo de vibranio
+- **Thor**: que empuña el Mjölnir
+- **Hulk**: que se pone verde al enojarse
+- **Viuda Negra**: que es Natasha Romanoff
+- **Ojo de Halcón**: que es Clint Barton
+- **Pantera Negra**: rey T'Challa
+- **Doctor Strange**: del Ojo de Agamotto
+- **Wolverine**: de las garras de adamantium
+- **Profesor X**: que dirige una escuela de mutantes
+- **Tormenta**: que es Ororo Munroe
+- **Cíclope**: que usa visor de cuarzo rubí
+- **Jean Grey**: que fue la Fénix
+- **Deadpool**: que rompe la cuarta pared
+- **Daredevil**: abogado ciego
+- **Ant-Man**: que controla hormigas
+- **Capitana Marvel**: que es Carol Danvers
+- **Bruja Escarlata**: que es Wanda Maximoff
+- **Visión**: androide con una gema en la frente
+- **Silver Surfer**: que viaja en una tabla
+- **Mister Fantástico**: que es Reed Richards
+- **La Mole**: que grita «es hora de las tortas»
+- **Antorcha Humana**: que grita «llamas a mí»
+- **Groot**: que solo dice tres palabras
+- **Gamora**: la mujer más peligrosa de la galaxia
+
+## La Biblia (41)
+
+- **Adán**: que puso nombre a los animales
+- **Eva**: formada de una costilla
+- **Caín**: que preguntó si era guardián de su hermano
+- **Noé**: que soltó una paloma
+- **Abraham**: a quien prometieron descendencia como las estrellas
+- **Sara**: que fue madre a los noventa años
+- **Isaac**: hijo de la promesa
+- **Jacob**: que luchó con un ángel
+- **José**: de la túnica de colores
+- **Moisés**: que abrió el mar
+- **Aarón**: cuya vara floreció
+- **Josué**: que pidió que el sol se detuviera
+- **Débora**: profetisa que acompañó a Barac
+- **Gedeón**: del vellón con rocío
+- **Sansón**: cuya fuerza estaba en el pelo
+- **Rut**: que espigaba en el campo de Booz
+- **Samuel**: que de niño oyó su nombre de noche
+- **Saúl**: que buscaba unas asnas
+- **David**: pastor que tocaba el arpa
+- **Salomón**: del juicio de las dos madres
+- **Elías**: que subió en un carro de fuego
+- **Eliseo**: heredero del manto del profeta
+- **Jonás**: que no quería predicar
+- **Daniel**: que leyó la escritura en la pared
+- **Ester**: reina cuya fiesta es Purim
+- **Job**: que perdió todo sin maldecir
+- **Isaías**: del carbón encendido en los labios
+- **Jeremías**: del yugo al cuello
+- **Ezequiel**: de la visión de las ruedas
+- **María**: que cantó el Magníficat
+- **Juan el Bautista**: que comía langostas y miel
+- **Jesús**: nacido en un pesebre
+- **Pedro**: pescador al que le cantó el gallo
+- **Juan**: llamado el discípulo amado
+- **Judas**: de las treinta monedas
+- **Tomás**: que quiso ver las heridas
+- **Lázaro**: hermano de Marta y María
+- **Magdalena**: que confundió al Maestro con un jardinero
+- **Zaqueo**: cobrador de impuestos de baja estatura
+- **Pablo**: que cayó encandilado
+- **Esteban**: diácono que vio los cielos abiertos
+
+## Misterios sin Resolver (40)
+
+- **Triángulo de las Bermudas**: del vuelo 19 perdido
+- **Mary Celeste**: del bergantín hallado sin tripulación
+- **Paso Diátlov**: de la carpa cortada desde adentro
+- **Amelia Earhart**: de la aviadora que intentaba dar la vuelta al mundo
+- **D. B. Cooper**: del hombre que saltó en paracaídas con el rescate
+- **Manuscrito Voynich**: ilustrado con plantas que no existen
+- **Líneas de Nazca**: visibles desde el aire
+- **Moáis**: que miran tierra adentro
+- **Stonehenge**: del círculo de piedras
+- **Anticitera**: de la computadora analógica hallada en un naufragio
+- **Atlántida**: que describió Platón
+- **El Dorado**: de la ciudad de oro
+- **Roanoke**: de la palabra Croatoan
+- **Señal Wow!**: anotada al margen de una hoja
+- **Tunguska**: que arrasó miles de kilómetros de bosque
+- **Sábana de Turín**: fechada con carbono 14
+- **Kaspar Hauser**: del joven que apareció sin saber hablar bien
+- **Hombre de la máscara**: encerrado en la Bastilla
+- **Princesas de la Torre**: de los dos hermanos encerrados por su tío
+- **Faro de Flannan**: de tres guardias que nunca aparecieron
+- **Vuelo MH370**: que salió de Kuala Lumpur
+- **Isabella Gardner**: del museo que dejó los marcos vacíos
+- **Mona Lisa robada**: de Vincenzo Peruggia
+- **Alcatraz 1962**: de las cabezas de papel maché
+- **Dorothy Arnold**: que salió a comprar un libro y no volvió
+- **Agatha Christie**: de la escritora que reapareció en un hotel
+- **Somerton**: del papel que decía Tamam Shud
+- **Luces de Hessdalen**: vistas en un valle
+- **Cicada 3301**: del logo de la chicharra
+- **Max Headroom**: del enmascarado que interrumpió la señal
+- **Isla Oak**: del pozo que se inunda al excavar
+- **Chupacabras**: del supuesto atacante de ganado
+- **Manos de Perón**: del robo en una bóveda
+- **Ovni de Trancas**: de las luces vistas desde una estancia
+- **Caso Roswell**: del globo que dijeron meteorológico
+- **Monstruo del lago Ness**: de la foto del cirujano
+- **Yeti**: el abominable hombre de las nieves
+- **Nahuelito**: la criatura del Nahuel Huapi
+- **Piedras de Ica**: grabadas con supuestos dinosaurios
+- **Disco de Festos**: de arcilla con signos en espiral
+
+## Asesinos Seriales (44)
+
+- **Cayetano Santos Godino**: que terminó preso en Ushuaia
+- **Carlos Robledo Puch**: de rulos y cara de chico
+- **María Bolla Aponte**: de las masas finas envenenadas
+- **Ted Bundy**: que se defendió a sí mismo en el juicio
+- **John Wayne Gacy**: que animaba fiestas disfrazado
+- **Jeffrey Dahmer**: arrestado en su departamento de Wisconsin
+- **Dennis Rader**: delatado por un disquete
+- **David Berkowitz**: que decía obedecer a un perro
+- **Gary Ridgway**: identificado por ADN casi veinte años después
+- **Joseph DeAngelo**: ex policía hallado por genealogía genética
+- **Richard Ramírez**: reconocido y retenido por vecinos
+- **H. H. Holmes**: del hotel con pasadizos en Chicago
+- **Aileen Wuornos**: cuya historia se filmó en Monster
+- **Dorothea Puente**: que regenteaba una pensión en Sacramento
+- **Albert Fish**: anciano delatado por una carta
+- **Arthur Shawcross**: detenido en Rochester
+- **Rodney Alcala**: que participó en un programa de televisión
+- **Henri Landru**: que seducía viudas durante la Gran Guerra
+- **Marcel Petiot**: que engañaba a quienes querían huir de la guerra
+- **Joseph Vacher**: vagabundo que recorría los campos
+- **Gilles de Rais**: compañero de armas de Juana de Arco
+- **Peter Kürten**: que aterrorizó una ciudad del Rin
+- **Fritz Haarmann**: que era informante de la policía
+- **Harold Shipman**: médico de cabecera condenado en 2000
+- **Peter Sutcliffe**: detenido en Sheffield
+- **John Christie**: por cuyo crimen ahorcaron antes a un inocente
+- **Amelia Dyer**: enfermera victoriana
+- **Mary Ann Cotton**: del té con arsénico
+- **Dennis Nilsen**: descubierto por las cañerías tapadas
+- **Andréi Chikatilo**: maestro condenado en los años noventa
+- **Alexander Pichushkin**: del parque Bitsa en Moscú
+- **Anatoly Onoprienko**: detenido en la región de Leópolis
+- **Luis Garavito**: detenido en Villavicencio
+- **Pedro Alonso López**: detenido en Ecuador
+- **Juana Barraza**: ex luchadora profesional
+- **Gilberto Chamba**: que reincidió en España
+- **José Antonio Rodríguez Vega**: que actuaba en Santander
+- **Manuel Blanco Romasanta**: que dijo sufrir una maldición
+- **Juan Díaz de Garayo**: ejecutado en Vitoria
+- **Charles Sobhraj**: que acechaba a mochileros en Asia
+- **Robert Pickton**: que tenía una granja en Columbia Británica
+- **Yang Xinhai**: que recorría pueblos en bicicleta
+- **Ted Kaczynski**: matemático que enviaba paquetes explosivos
+- **Michel Fourniret**: que actuaba junto a su esposa
+
+## Deportes (40)
+
+- **Maradona**: del gol con la mano a Inglaterra
+- **Messi**: de los ocho Balones de Oro
+- **Pelé**: ganador de tres Mundiales
+- **Cruyff**: del giro que lleva su nombre
+- **Cristiano Ronaldo**: del festejo «siuu»
+- **Zidane**: del cabezazo en la final de 2006
+- **Di Stéfano**: leyenda de cinco Copas de Europa seguidas
+- **Francescoli**: ídolo de River nacido en Montevideo
+- **Riquelme**: ídolo de Boca del Topo Gigio
+- **Ginóbili**: de cuatro anillos en los Spurs
+- **Michael Jordan**: de los seis anillos con Chicago
+- **LeBron James**: máximo anotador histórico de la NBA
+- **Kobe Bryant**: que hizo 81 puntos en un partido
+- **Federer**: de ocho títulos en Wimbledon
+- **Nadal**: de catorce Roland Garros
+- **Djokovic**: de diez títulos en Australia
+- **Vilas**: que ganó cuatro Grand Slam en los 70
+- **Del Potro**: campeón del US Open 2009
+- **Nalbandian**: finalista de Wimbledon 2002
+- **Serena Williams**: de 23 Grand Slam individuales
+- **Fangio**: pentacampeón de los años 50
+- **Senna**: del casco amarillo
+- **Schumacher**: heptacampeón con cinco títulos en Ferrari
+- **Hamilton**: heptacampeón nacido en Stevenage
+- **Verstappen**: que es el más joven en haber ganado un Gran Premio
+- **Reutemann**: que después fue gobernador
+- **Kempes**: goleador del Mundial 1978
+- **Muhammad Ali**: que flotaba como mariposa
+- **Sergio Martínez**: campeón mediano nacido en Quilmes
+- **Bonavena**: que peleó con Ali
+- **Usain Bolt**: récord de los 100 metros
+- **Phelps**: de 23 oros olímpicos
+- **Luciana Aymar**: ocho veces mejor del mundo con las Leonas
+- **Tevez**: que creció en Fuerte Apache
+- **Maidana**: que peleó dos veces con Mayweather
+- **Aimar**: enganche nacido en Río Cuarto
+- **Roberto De Vicenzo**: ganador del Abierto Británico 1967
+- **Paula Pareto**: médica y oro en Río 2016
+- **Batistuta**: ídolo de la Fiorentina
+- **Di María**: que hizo un gol en la final del Mundial 2022
+
+## Marcas y Logos (42)
+
+- **Apple**: del logo de la manzana mordida
+- **Google**: del buscador que nació en Stanford
+- **Microsoft**: que creó Windows
+- **Amazon**: que empezó vendiendo libros por internet
+- **Netflix**: que empezó alquilando DVD por correo
+- **Spotify**: de la lista anual "Wrapped"
+- **Nike**: del lema "Just Do It"
+- **Adidas**: de las tres tiras
+- **Puma**: fundada por el hermano de Adi Dassler
+- **Coca-Cola**: de la fórmula secreta creada en Atlanta
+- **McDonald's**: de los arcos dorados
+- **Starbucks**: de la sirena de dos colas
+- **Disney**: de Mickey Mouse
+- **Nintendo**: de Mario y Zelda
+- **PlayStation**: de la consola de Sony
+- **Sega**: de Sonic
+- **Sony**: que inventó el Walkman
+- **Toyota**: del modelo Corolla
+- **Samsung**: de los celulares Galaxy
+- **LG**: del lema "Life's Good"
+- **Ferrari**: del cavallino rampante
+- **Fiat**: de Turín que fabricó el 600
+- **Lamborghini**: del logo del toro
+- **Ford**: que fabricó el Modelo T
+- **Tesla**: de autos eléctricos que lleva el apellido de un inventor serbio
+- **Volkswagen**: que creó el Escarabajo
+- **BMW**: de Baviera con la hélice azul y blanca
+- **Audi**: de los cuatro anillos
+- **Renault**: del logo del rombo
+- **Peugeot**: del león en el logo
+- **IKEA**: de los muebles para armar en casa
+- **H&M**: sueca de moda rápida
+- **Zara**: de Amancio Ortega
+- **Lego**: de los ladrillitos encastrables
+- **Nokia**: del celular 1100
+- **Huawei**: de Shenzhen que dirige Ren Zhengfei
+- **Xiaomi**: de los celulares Redmi
+- **Mercado Libre**: del apretón de manos fundada por Marcos Galperin
+- **YPF**: petrolera que impulsó Enrique Mosconi
+- **Arcor**: de golosinas nacida en Arroyito
+- **Intel**: de los procesadores Core
+- **Red Bull**: de la bebida que "te da alas"
