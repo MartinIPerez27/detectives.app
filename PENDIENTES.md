@@ -6,12 +6,13 @@ Lista acordada. Todavía no está implementada.
 - [ ] Reescribir las pistas de ficha, con una frase propia por categoría
 - [ ] Botón "Hay una versión nueva, actualizar"
 - [ ] Pantalla "Cómo se juega"
+- [ ] Elegir tu detective (avatar propio), a confirmar
+- [ ] Estadísticas
 
 ## Categorías
 - [ ] Argentina
 - [ ] Animales
 - [ ] Comidas del mundo
-- [ ] Fútbol
 - [ ] Televisión argentina
 - [ ] Animación y dibujitos
 - [ ] Libros y autores
@@ -20,6 +21,12 @@ Lista acordada. Todavía no está implementada.
 - [ ] Autos y motos
 - [ ] Monumentos y maravillas
 - [ ] Años 80 y 90
+
+## Deportes (categorías propias, pedidas por separado)
+- [ ] Fútbol: las 5 grandes ligas, Champions, Europa League, Libertadores, Sudamericana y Mundiales
+- [ ] Básquet: NBA y algo de Juegos Olímpicos
+- [ ] Tenis
+- [ ] Fórmula 1
 
 ## Modos
 - [ ] Caso del día
