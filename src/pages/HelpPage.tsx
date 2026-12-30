@@ -7,6 +7,7 @@ const STEPS: [string, string][] = [
   ['Celdas especiales', 'Una celda con diagonal lleva dos personas. El marco de color une dos columnas que comparten la opción. El candado se abre al completar otras celdas.'],
   ['Saber del tema', 'Algunas pistas usan lo que sabés de la categoría. Son un atajo: el caso se resuelve igual sin ellas.'],
   ['Los botones', 'El lápiz anota posibilidades, la esponja las borra y la lamparita revela una celda a cambio de monedas.'],
+  ['Modo Culpable', 'Desapareció algo. Completá la grilla, leé las declaraciones de los testigos y acusá a una persona. Acusar mal cuesta una vida.'],
   ['Monedas y racha', 'Cada caso nuevo da monedas. Sin errores hay premio extra, y la racha lo agranda.'],
 ];
 

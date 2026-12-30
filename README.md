@@ -22,7 +22,7 @@ npm run verify:levels   # falla si algún caso no tiene solución única
 npm run build           # chequeo de tipos y build
 ```
 
-Además: **Caso del día** (uno distinto por fecha, paga una vez), **Tu detective** (avatar y estadísticas) y **Cómo se juega**.
+Además: **Caso del día** (uno distinto por fecha, paga una vez) con resultado para compartir, **Modo Culpable** (1000 casos que terminan acusando a una persona), **Tu detective** (avatar y estadísticas) y **Cómo se juega**.
 
 ## Cómo funciona un caso
 

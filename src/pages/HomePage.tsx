@@ -3,6 +3,7 @@ import Art, { asset } from '../components/Art';
 import Header from '../components/Header';
 import { chip, primary, secondary } from '../components/ui';
 import { CATEGORIES } from '../engine/categories';
+import { CULPRIT } from '../engine/culprit';
 import { dailyCase, today } from '../engine/daily';
 import { LEVELS } from '../engine/economy';
 import { useSave } from '../store/gameStore';
@@ -15,7 +16,7 @@ export default function HomePage() {
   const solved = (id: string) => Object.keys(save.done[id] ?? {}).length;
   const total = CATEGORIES.reduce((sum, c) => sum + solved(c.id), 0);
   const [lastCat, lastLevel] = save.last?.split(':') ?? [];
-  const last = CATEGORIES.find((c) => c.id === lastCat);
+  const last = [...CATEGORIES, CULPRIT].find((c) => c.id === lastCat);
 
   return (
     <main className="mx-auto max-w-2xl pb-6">
@@ -34,6 +35,10 @@ export default function HomePage() {
         <a href="#/diario" className={`${secondary} mt-3`}>
           <Art name="calendar" size={20} />
           {save.daily[day] ? 'Caso del día resuelto' : `Caso del día: ${dailyCase(day).category.name}`}
+        </a>
+        <a href={`#/c/${CULPRIT.id}`} className={`${secondary} mt-3`}>
+          <Art name={CULPRIT.icon} size={20} />
+          Modo Culpable
         </a>
         <a href="#/ayuda" className="mt-1 grid min-h-11 place-items-center text-sm font-bold underline">Cómo se juega</a>
       </div>

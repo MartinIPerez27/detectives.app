@@ -225,11 +225,11 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
       const values: Value[] = shuffle(PEOPLE, rand).slice(0, n + t.splits).map(([v, label]) => ({ id: v, label, visual: { type: 'face', value: v } }));
       const masks = singles();
       masks.push(...singles().slice(0, t.splits));
-      rows.push({ key, label: 'Quién', icon: 'users', values });
+      rows.push({ key, verb: 'es {x}', label: 'Quién', icon: 'users', values });
       solution.push(masks);
       verbs.push('es {x}');
     } else if (key === 'entity') {
-      rows.push({ key, label: entity.label, icon: entity.icon, values: chosen.map((f) => ({ id: f.id, label: f.name, visual: f.visual })) });
+      rows.push({ key, verb: entity.verb, label: entity.label, icon: entity.icon, values: chosen.map((f) => ({ id: f.id, label: f.name, visual: f.visual })) });
       solution.push(singles());
       verbs.push(entity.verb);
     } else {
@@ -239,7 +239,7 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
       const free = singles();
       const masks = picked.map((_, i) => (i < links ? free.pop()! | free.pop()! : 0));
       for (let i = links; i < picked.length; i++) masks[i] = free.pop()!;
-      rows.push({ key, label: flavor.label, icon: flavor.icon, values: picked.map(([v, label, icon]) => ({ id: v, label, visual: { type: 'icon', value: icon } })) });
+      rows.push({ key, verb: flavor.verb, label: flavor.label, icon: flavor.icon, values: picked.map(([v, label, icon]) => ({ id: v, label, visual: { type: 'icon', value: icon } })) });
       solution.push(masks);
       verbs.push(flavor.verb);
     }

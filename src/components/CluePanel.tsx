@@ -9,7 +9,7 @@ import { secondary } from './ui';
 const COLORS = ['#2450b0', '#0f6b4c', '#5b2f9e', '#9c2670'];
 
 /** **named** values get their picture and their row's colour. */
-function rich(clue: Clue, level: Level): ReactNode[] {
+export function rich(clue: Pick<Clue, 'text'>, level: Level): ReactNode[] {
   return clue.text.split('**').map((part, i) => {
     // An opening quote travels with the name, after its picture.
     if (!(i % 2)) return part.replace(/«$/, '');

@@ -15,7 +15,10 @@ export interface Fact {
 }
 
 export interface Value { id: string; label: string; visual?: Visual }
-export interface Row { key: string; label: string; icon: string; values: Value[] }
+export interface Row {
+  /** How a clue talks about a value of this row: 'pagó con {x}'. */
+  verb?: string;
+  key: string; label: string; icon: string; values: Value[] }
 
 /** A value is addressed by [row, index]. */
 export type Ref = [number, number];

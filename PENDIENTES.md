@@ -37,7 +37,7 @@ Lista acordada. Lo marcado ya está publicado.
 
 ## Modos
 - [x] Caso del día
-- [ ] Culpable
+- [x] Culpable
 - [ ] Contrarreloj
 - [ ] Sin errores
 - [ ] Modo fácil para chicos

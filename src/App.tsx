@@ -1,7 +1,9 @@
 import { useEffect, useSyncExternalStore } from 'react';
 import UpdateBanner from './components/UpdateBanner';
 import { CATEGORIES } from './engine/categories';
+import { CULPRIT } from './engine/culprit';
 import { THEMES } from './engine/economy';
+import CulpritPage from './pages/CulpritPage';
 import DailyPage from './pages/DailyPage';
 import HelpPage from './pages/HelpPage';
 import ProfilePage from './pages/ProfilePage';
@@ -41,6 +43,10 @@ function Screen() {
   if (page === 'ayuda') return <HelpPage />;
   if (page === 'perfil') return <ProfilePage />;
   if (page === 'diario') return <DailyPage />;
+  if (categoryId === CULPRIT.id) {
+    if (page === 'c') return <CategoryPage key={CULPRIT.id} category={CULPRIT} />;
+    if (page === 'jugar') return <CulpritPage key={hash} id={Number(level)} />;
+  }
   const category = CATEGORIES.find((c) => c.id === categoryId);
   if (category && page === 'c') return <CategoryPage key={category.id} category={category} />;
   if (category && page === 'jugar') return <PlayPage key={hash} category={category} id={Number(level)} />;

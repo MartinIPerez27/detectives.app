@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import AccusePanel from '../components/AccusePanel';
 import Art from '../components/Art';
 import CellPickerModal from '../components/CellPickerModal';
 import CluePanel from '../components/CluePanel';
@@ -8,6 +9,7 @@ import PuzzleGrid from '../components/PuzzleGrid';
 import ShopModal, { type ShopItem } from '../components/ShopModal';
 import { play } from '../components/SoundManager';
 import { primary, secondary } from '../components/ui';
+import { CULPRIT, CULPRIT_SEED, mystery } from '../engine/culprit';
 import { LEVELS, PRICES, blockOf } from '../engine/economy';
 import { loadLevel } from '../engine/levelLoader';
 import { colsOf } from '../engine/solver';
@@ -16,32 +18,41 @@ import type { Category, Level } from '../types';
 
 const clock = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
-/** `day` set = this is the daily case. */
-export default function PlayPage({ category, id, day }: { category: Category; id: number; day?: string }) {
+/** `day` set = this is the daily case. `culprit` = the case ends with an accusation; `category` only lends its data. */
+export default function PlayPage({ category, id, day, culprit }: { category: Category; id: number; day?: string; culprit?: boolean }) {
   const [level, setLevel] = useState<Level | null>(null);
   const [error, setError] = useState(false);
   useEffect(() => {
     if (!Number.isInteger(id) || id < 1 || id > LEVELS) return setError(true);
-    loadLevel(category.id, id).then(setLevel).catch(() => setError(true));
-  }, [category.id, id]);
+    loadLevel(category.id, id, culprit ? CULPRIT_SEED : 0).then(setLevel).catch(() => setError(true));
+  }, [category.id, id, culprit]);
 
   if (error || !level)
     return (
       <main>
-        <Header title={day ? 'Caso del día' : `Caso #${id}`} back={day ? '#/' : `#/c/${category.id}`} />
+        <Header title={day ? 'Caso del día' : `Caso #${id}`} back={day ? '#/' : `#/c/${culprit ? CULPRIT.id : category.id}`} />
         <p className="p-4 text-mute">{error ? 'No se pudo cargar el caso. Conectate una vez para bajarlo y volvé a intentar.' : 'Abriendo expediente…'}</p>
       </main>
     );
-  return <Board category={category} level={level} day={day} />;
+  return <Board category={category} level={level} day={day} culprit={culprit} />;
 }
 
 const fingerprint = (level: Level) =>
   [...JSON.stringify([level.solution, level.rows.map((r) => r.values.map((v) => v.id))])].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0, 0);
 
-function Board({ category, level, day }: { category: Category; level: Level; day?: string }) {
-  const home = day ? '#/' : `#/c/${category.id}`;
+/** Phone share sheet (WhatsApp and friends); where there is none, copy to the clipboard. */
+function share(text: string) {
+  const url = location.origin + location.pathname;
+  if (navigator.share) navigator.share({ text, url }).catch(() => {});
+  else navigator.clipboard?.writeText(`${text} ${url}`).then(() => alert('Copiado.'), () => {});
+}
+
+function Board({ category, level, day, culprit }: { category: Category; level: Level; day?: string; culprit?: boolean }) {
+  const section = culprit ? CULPRIT : category;
+  const home = day ? '#/' : `#/c/${section.id}`;
+  const story = useMemo(() => (culprit ? mystery(level) : null), [culprit, level]);
   // Tied to the board itself: if the data changes a case, its half-played state is not reused.
-  const key = `${day ? `diario:${day}` : `${category.id}:${level.id}`}:${fingerprint(level)}`;
+  const key = `${day ? `diario:${day}` : `${section.id}:${level.id}`}:${fingerprint(level)}`;
   const save = useSave();
   const [progress, setProgress] = useState<Progress>(() => getSave().current[key] ?? newProgress());
   const [picker, setPicker] = useState<{ row: number; col: number; anchor: DOMRect } | null>(null);
@@ -56,6 +67,7 @@ function Board({ category, level, day }: { category: Category; level: Level; day
   const total = level.rows.reduce((sum, r) => sum + r.values.length, 0);
   const placed = new Set(progress.placed);
   const lost = progress.lives <= 0 && !result;
+  const questioning = !!story && progress.placed.length === total && !result;
   const solved = level.clues.map((c) => c.refs.every(([r, v]) => placed.has(`${r}:${v}`)));
 
   useEffect(() => {
@@ -75,10 +87,20 @@ function Board({ category, level, day }: { category: Category; level: Level; day
     setProgress(next);
     setMarked(null);
     setHighlight(null);
-    if (next.placed.length === total) {
-      setResult(day ? finishDaily(day, next) : finishCase(category.id, level.id, next));
-      play('win');
-    } else play('ok');
+    if (next.placed.length === total && !story) finish(next);
+    else play('ok');
+  }
+
+  function finish(done: Progress) {
+    setResult(day ? finishDaily(day, done) : finishCase(section.id, level.id, done));
+    play('win');
+  }
+
+  function accuse(suspect: number) {
+    if (suspect === story!.culprit) return finish(progress);
+    play('bad');
+    setMessage(`${level.rows[0].values[suspect].label} es inocente. Perdiste una vida.`);
+    setProgress({ ...progress, lives: progress.lives - 1, errors: progress.errors + 1 });
   }
 
   function pick(index: number) {
@@ -163,11 +185,11 @@ function Board({ category, level, day }: { category: Category; level: Level; day
       <header className="flex items-center justify-between gap-2 px-2 pt-1.5 pb-0.5">
         <div className="flex w-24"><Back href={home} /></div>
         <div className="text-center leading-none">
-          <h1 className="text-xl font-extrabold">{day ? 'Caso del día' : `Caso ${level.id}`}</h1>
+          <h1 className="text-xl font-extrabold">{day ? 'Caso del día' : culprit ? `Culpable ${level.id}` : `Caso ${level.id}`}</h1>
           <span role="img" aria-label={`${progress.lives} vidas`} className="flex justify-center gap-0.5">
             {Array.from({ length: Math.max(maxLives(save), progress.lives) }, (_, i) => <Art key={i} name={i < progress.lives ? 'heart' : 'heart-empty'} size={20} />)}
           </span>
-          <span className="text-[11px] font-bold text-white/80 tabular-nums">{day ? category.name : blockOf(level.id).name} · {clock(progress.seconds)}</span>
+          <span className="text-[11px] font-bold text-white/80 tabular-nums">{day ? category.name : culprit ? category.name : blockOf(level.id).name} · {clock(progress.seconds)}</span>
         </div>
         <div className="flex w-24 justify-end"><Coins onClick={() => setShop(true)} /></div>
       </header>
@@ -179,7 +201,8 @@ function Board({ category, level, day }: { category: Category; level: Level; day
         </div>
         <div className="flex min-h-0 flex-1 flex-col landscape:md:w-[420px] landscape:md:flex-none">
           <p role="status" className="h-5 shrink-0 text-center text-sm font-extrabold text-folder">{message || (mode === 'notes' ? 'Modo notas: tocá una celda' : mode === 'erase' ? 'Tocá una celda para borrar sus notas' : '')}</p>
-          <div className="flex shrink-0 items-center gap-2.5 px-3 pb-2.5">
+          {/* Once the grid is complete there is nothing left to note or reveal: the witnesses need the room. */}
+          <div className={`shrink-0 items-center gap-2.5 px-3 pb-2.5 ${questioning ? 'hidden' : 'flex'}`}>
             <div className="relative grid h-7 flex-1 place-items-center overflow-hidden rounded-full bg-deep text-sm font-extrabold">
               <span className="absolute inset-y-0 left-0 bg-filled" style={{ width: `${(done / count) * 100}%` }} />
               <span className="relative">Pistas: {done}/{count}</span>
@@ -189,7 +212,10 @@ function Board({ category, level, day }: { category: Category; level: Level; day
             <button type="button" aria-label="Borrar notas" aria-pressed={mode === 'erase'} onClick={() => setMode(mode === 'erase' ? 'play' : 'erase')} className={`${round} ${mode === 'erase' ? 'bg-go' : 'bg-red'}`}><Art name="sponge" size={28} /></button>
           </div>
           <div className="min-h-0 flex-1 overflow-y-auto rounded-t-[20px] border-t-4 border-[#a8745a] bg-drawer pb-[env(safe-area-inset-bottom)]">
-            <CluePanel level={level} solved={solved} marked={marked} revealed={!!progress.revealed} canPay={save.coins >= PRICES.clue} onReveal={revealClue} />
+            {story && !questioning && !result && <p className="px-3 pt-2 text-center text-sm font-extrabold text-folder">Desapareció {story.loot}. Completá la grilla y vas a poder acusar.</p>}
+            {story && (questioning || result)
+              ? <AccusePanel level={level} mystery={story} disabled={!!result || lost} onAccuse={accuse} />
+              : <CluePanel level={level} solved={solved} marked={marked} revealed={!!progress.revealed} canPay={save.coins >= PRICES.clue} onReveal={revealClue} />}
           </div>
         </div>
       </div>
@@ -215,14 +241,16 @@ function Board({ category, level, day }: { category: Category; level: Level; day
           {Array.from({ length: 24 }, (_, i) => (
             <span key={i} aria-hidden="true" className="confetti" style={{ left: `${(i * 37) % 100}%`, background: ['#ffd23f', '#ff8fc7', '#6cbf45', '#4a90d9'][i % 4], animationDelay: `${(i % 8) * 70}ms` }} />
           ))}
+          {story && <p className="mb-2 text-center text-lg font-extrabold">Fue {level.rows[0].values[story.culprit].label}.</p>}
           <p className="mb-2 text-center font-bold">En {clock(progress.seconds)}, {progress.errors === 0 ? 'sin errores' : `con ${progress.errors} error(es)`}.</p>
           {result.lines.map(([label, value]) => (
             <p key={label} className="flex justify-between border-b-2 border-card py-1 font-semibold"><span>{label}</span><span>+{value}</span></p>
           ))}
           <p className="flex items-center justify-between py-2 text-lg font-extrabold"><span>Monedas ganadas</span><span className="flex items-center gap-1"><Art name="coin" size={20} />+{result.total}</span></p>
           <div className="flex flex-col gap-3">
-            {!day && level.id < LEVELS && <a href={`#/jugar/${category.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
-            <a href={home} className={secondary}>{day ? 'Volver al inicio' : `Volver a ${category.name}`}</a>
+            {!day && level.id < LEVELS && <a href={`#/jugar/${section.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
+            {day && <button type="button" onClick={() => share(`Detectives, caso del día ${day}: resuelto en ${clock(progress.seconds)}, ${progress.errors === 0 ? 'sin errores' : `con ${progress.errors} error(es)`}.`)} className={primary}>Compartir resultado</button>}
+            <a href={home} className={secondary}>{day ? 'Volver al inicio' : `Volver a ${section.name}`}</a>
           </div>
         </Modal>
       )}

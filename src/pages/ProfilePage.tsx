@@ -1,6 +1,7 @@
 import { asset } from '../components/Art';
 import Header from '../components/Header';
 import { CATEGORIES } from '../engine/categories';
+import { CULPRIT } from '../engine/culprit';
 import { dailyStreak, today } from '../engine/daily';
 import { BLOCKS, LEVELS, blockOf } from '../engine/economy';
 import { PEOPLE } from '../engine/generator';
@@ -22,7 +23,7 @@ export default function ProfilePage() {
     ['Casos del día', Object.keys(save.daily).length],
     ['Días seguidos', dailyStreak(Object.keys(save.daily), today())],
   ];
-  const played = CATEGORIES.map((c) => [c, Object.keys(save.done[c.id] ?? {}).length] as const).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
+  const played = [...CATEGORIES, CULPRIT].map((c) => [c, Object.keys(save.done[c.id] ?? {}).length] as const).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
   const card = 'mx-3 mb-3 rounded-2xl bg-cream p-4 text-ink';
   const line = 'flex justify-between gap-3 border-b-2 border-card py-1.5 font-semibold last:border-0';
 
