@@ -8,7 +8,8 @@
    "simbolo": "rayo"
   },
   "triviaHints": [
-   "que destronó a su padre Cronos"
+   "que destronó a su padre Cronos",
+   "que lanza el rayo"
   ],
   "visual": {
    "type": "monogram",
@@ -24,7 +25,8 @@
    "simbolo": "tridente"
   },
   "triviaHints": [
-   "que persiguió a Odiseo por cegar a Polifemo"
+   "que persiguió a Odiseo por cegar a Polifemo",
+   "que empuña el tridente"
   ],
   "visual": {
    "type": "monogram",
@@ -40,7 +42,8 @@
    "simbolo": "casco de invisibilidad"
   },
   "triviaHints": [
-   "que raptó a Perséfone"
+   "que raptó a Perséfone",
+   "señor del inframundo griego"
   ],
   "visual": {
    "type": "monogram",
@@ -56,7 +59,8 @@
    "simbolo": "lechuza"
   },
   "triviaHints": [
-   "que nació de la cabeza de su padre"
+   "que nació de la cabeza de su padre",
+   "que nació de la cabeza de Zeus"
   ],
   "visual": {
    "type": "monogram",
@@ -88,7 +92,8 @@
    "simbolo": "arco de plata"
   },
   "triviaHints": [
-   "hermana melliza de Apolo"
+   "hermana melliza de Apolo",
+   "diosa de la caza"
   ],
   "visual": {
    "type": "monogram",
@@ -104,7 +109,8 @@
    "simbolo": "lanza"
   },
   "triviaHints": [
-   "amante de Afrodita e hijo de Hera"
+   "amante de Afrodita e hijo de Hera",
+   "dios griego de la guerra"
   ],
   "visual": {
    "type": "monogram",
@@ -120,7 +126,8 @@
    "simbolo": "paloma"
   },
   "triviaHints": [
-   "nacida de la espuma del mar"
+   "nacida de la espuma del mar",
+   "que nació de la espuma del mar"
   ],
   "visual": {
    "type": "monogram",
@@ -136,7 +143,8 @@
    "simbolo": "sandalias aladas"
   },
   "triviaHints": [
-   "que de bebé robó el ganado de Apolo"
+   "que de bebé robó el ganado de Apolo",
+   "mensajero de sandalias aladas"
   ],
   "visual": {
    "type": "monogram",
@@ -152,7 +160,8 @@
    "simbolo": "yunque"
   },
   "triviaHints": [
-   "que fabricó las armas de Aquiles"
+   "que fabricó las armas de Aquiles",
+   "herrero de los dioses"
   ],
   "visual": {
    "type": "monogram",
@@ -184,7 +193,8 @@
    "simbolo": "tirso"
   },
   "triviaHints": [
-   "de las bacantes"
+   "de las bacantes",
+   "dios del vino"
   ],
   "visual": {
    "type": "monogram",
@@ -200,7 +210,8 @@
    "simbolo": "lanza Gungnir"
   },
   "triviaHints": [
-   "que entregó un ojo para beber del pozo de Mimir"
+   "que entregó un ojo para beber del pozo de Mimir",
+   "que entregó un ojo a cambio de sabiduría"
   ],
   "visual": {
    "type": "monogram",
@@ -216,7 +227,8 @@
    "simbolo": "martillo Mjölnir"
   },
   "triviaHints": [
-   "que pelea con la serpiente Jörmungandr"
+   "que pelea con la serpiente Jörmungandr",
+   "del martillo Mjolnir"
   ],
   "visual": {
    "type": "monogram",
@@ -232,7 +244,8 @@
    "simbolo": "red de pesca"
   },
   "triviaHints": [
-   "padre del lobo Fenrir"
+   "padre del lobo Fenrir",
+   "el embaucador nórdico"
   ],
   "visual": {
    "type": "monogram",
@@ -248,7 +261,8 @@
    "simbolo": "collar Brisingamen"
   },
   "triviaHints": [
-   "del carro tirado por gatos"
+   "del carro tirado por gatos",
+   "que viaja en un carro tirado por gatos"
   ],
   "visual": {
    "type": "monogram",
@@ -264,7 +278,8 @@
    "simbolo": "cuerno Gjallarhorn"
   },
   "triviaHints": [
-   "que cuida el puente Bifröst"
+   "que cuida el puente Bifröst",
+   "que vigila el puente Bifrost"
   ],
   "visual": {
    "type": "monogram",
@@ -280,7 +295,8 @@
    "simbolo": "mano perdida"
   },
   "triviaHints": [
-   "al que Fenrir le arrancó una mano"
+   "al que Fenrir le arrancó una mano",
+   "que perdió una mano"
   ],
   "visual": {
    "type": "monogram",
@@ -296,7 +312,8 @@
    "simbolo": "rostro mitad vivo y mitad muerto"
   },
   "triviaHints": [
-   "hija de Loki que gobierna Helheim"
+   "hija de Loki que gobierna Helheim",
+   "que reina sobre los muertos nórdicos"
   ],
   "visual": {
    "type": "monogram",
@@ -312,7 +329,8 @@
    "simbolo": "muérdago"
   },
   "triviaHints": [
-   "que murió por una rama de muérdago"
+   "que murió por una rama de muérdago",
+   "a quien mató una rama de muérdago"
   ],
   "visual": {
    "type": "monogram",
@@ -328,7 +346,8 @@
    "simbolo": "disco solar"
   },
   "triviaHints": [
-   "que cada noche combate a la serpiente Apofis"
+   "que cada noche combate a la serpiente Apofis",
+   "dios egipcio del sol"
   ],
   "visual": {
    "type": "monogram",
@@ -344,7 +363,8 @@
    "simbolo": "cayado y mayal"
   },
   "triviaHints": [
-   "al que su hermano Seth descuartizó"
+   "al que su hermano Seth descuartizó",
+   "que juzga a los muertos egipcios"
   ],
   "visual": {
    "type": "monogram",
@@ -360,7 +380,8 @@
    "simbolo": "trono sobre la cabeza"
   },
   "triviaHints": [
-   "que reunió los restos de su esposo Osiris"
+   "que reunió los restos de su esposo Osiris",
+   "que reunió los pedazos de su esposo"
   ],
   "visual": {
    "type": "monogram",
@@ -376,7 +397,8 @@
    "simbolo": "cabeza de chacal"
   },
   "triviaHints": [
-   "que pesa el corazón de los difuntos"
+   "que pesa el corazón de los difuntos",
+   "con cabeza de chacal"
   ],
   "visual": {
    "type": "monogram",
@@ -392,7 +414,8 @@
    "simbolo": "ojo udjat"
   },
   "triviaHints": [
-   "con cabeza de halcón hijo de Isis"
+   "con cabeza de halcón hijo de Isis",
+   "con cabeza de halcón"
   ],
   "visual": {
    "type": "monogram",
@@ -408,7 +431,8 @@
    "simbolo": "cetro was"
   },
   "triviaHints": [
-   "que asesinó a Osiris"
+   "que asesinó a Osiris",
+   "que asesinó a su hermano Osiris"
   ],
   "visual": {
    "type": "monogram",
@@ -424,7 +448,8 @@
    "simbolo": "cabeza de ibis"
   },
   "triviaHints": [
-   "al que se atribuye la invención de los jeroglíficos"
+   "al que se atribuye la invención de los jeroglíficos",
+   "con cabeza de ibis"
   ],
   "visual": {
    "type": "monogram",
@@ -440,7 +465,8 @@
    "simbolo": "sistro"
   },
   "triviaHints": [
-   "venerada en la ciudad de Bubastis"
+   "venerada en la ciudad de Bubastis",
+   "diosa con cabeza de gata"
   ],
   "visual": {
    "type": "monogram",
@@ -456,7 +482,8 @@
    "simbolo": "serpiente emplumada"
   },
   "triviaHints": [
-   "que según el mito se fue al mar y prometió volver"
+   "que según el mito se fue al mar y prometió volver",
+   "la serpiente emplumada"
   ],
   "visual": {
    "type": "monogram",
@@ -472,7 +499,8 @@
    "simbolo": "colibrí"
   },
   "triviaHints": [
-   "que guio a los mexicas hasta Tenochtitlán"
+   "que guio a los mexicas hasta Tenochtitlán",
+   "dios mexica de la guerra"
   ],
   "visual": {
    "type": "monogram",
@@ -488,7 +516,8 @@
    "simbolo": "anteojeras y colmillos"
   },
   "triviaHints": [
-   "que compartía el Templo Mayor con el dios de la guerra"
+   "que compartía el Templo Mayor con el dios de la guerra",
+   "dios mexica de la lluvia"
   ],
   "visual": {
    "type": "monogram",
@@ -504,7 +533,8 @@
    "simbolo": "espejo humeante"
   },
   "triviaHints": [
-   "rival de la serpiente emplumada"
+   "rival de la serpiente emplumada",
+   "del espejo humeante"
   ],
   "visual": {
    "type": "monogram",
@@ -520,7 +550,8 @@
    "simbolo": "máscara de oro"
   },
   "triviaHints": [
-   "honrado en el Inti Raymi"
+   "honrado en el Inti Raymi",
+   "dios inca del sol"
   ],
   "visual": {
    "type": "monogram",
@@ -536,7 +567,8 @@
    "simbolo": "dos varas"
   },
   "triviaHints": [
-   "creador que emergió del lago Titicaca"
+   "creador que emergió del lago Titicaca",
+   "creador en la mitología andina"
   ],
   "visual": {
    "type": "monogram",
@@ -552,7 +584,8 @@
    "simbolo": "ofrenda enterrada"
   },
   "triviaHints": [
-   "a la que se le convida cada primero de agosto"
+   "a la que se le convida cada primero de agosto",
+   "a quien se honra cada primero de agosto"
   ],
   "visual": {
    "type": "monogram",
@@ -568,7 +601,8 @@
    "simbolo": "tercer ojo"
   },
   "triviaHints": [
-   "que baila la danza cósmica"
+   "que baila la danza cósmica",
+   "que danza y destruye el universo"
   ],
   "visual": {
    "type": "monogram",
@@ -584,7 +618,8 @@
    "simbolo": "disco Sudarshana"
   },
   "triviaHints": [
-   "que encarnó como Krishna"
+   "que encarnó como Krishna",
+   "que tiene a Krishna como avatar"
   ],
   "visual": {
    "type": "monogram",
@@ -600,7 +635,8 @@
    "simbolo": "cabeza de elefante"
   },
   "triviaHints": [
-   "que remueve los obstáculos"
+   "que remueve los obstáculos",
+   "con cabeza de elefante"
   ],
   "visual": {
    "type": "monogram",
@@ -616,7 +652,8 @@
    "simbolo": "espejo sagrado"
   },
   "triviaHints": [
-   "que se escondió en una cueva y dejó al mundo a oscuras"
+   "que se escondió en una cueva y dejó al mundo a oscuras",
+   "diosa japonesa del sol"
   ],
   "visual": {
    "type": "monogram",
@@ -632,7 +669,8 @@
    "simbolo": "espada Kusanagi"
   },
   "triviaHints": [
-   "que venció a la serpiente de ocho cabezas"
+   "que venció a la serpiente de ocho cabezas",
+   "dios japonés de las tormentas"
   ],
   "visual": {
    "type": "monogram",
@@ -648,7 +686,8 @@
    "simbolo": "cuervo"
   },
   "triviaHints": [
-   "que acosó al héroe Cú Chulainn"
+   "que acosó al héroe Cú Chulainn",
+   "diosa celta que aparece como cuervo"
   ],
   "visual": {
    "type": "monogram",
@@ -664,11 +703,272 @@
    "simbolo": "caldero"
   },
   "triviaHints": [
-   "padre de Brigid"
+   "padre de Brigid",
+   "dios celta del caldero sin fondo"
   ],
   "visual": {
    "type": "monogram",
    "value": "D"
+  }
+ },
+ {
+  "id": "perseo",
+  "name": "Perseo",
+  "attrs": {},
+  "triviaHints": [
+   "que decapitó a Medusa",
+   "hijo de Dánae"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crystal-ball"
+  }
+ },
+ {
+  "id": "heracles",
+  "name": "Heracles",
+  "attrs": {},
+  "triviaHints": [
+   "de los doce trabajos",
+   "que de bebé estranguló dos serpientes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flexed-biceps"
+  }
+ },
+ {
+  "id": "teseo",
+  "name": "Teseo",
+  "attrs": {},
+  "triviaHints": [
+   "que venció al Minotauro",
+   "que salió del laberinto con el hilo de Ariadna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ox"
+  }
+ },
+ {
+  "id": "aquiles",
+  "name": "Aquiles",
+  "attrs": {},
+  "triviaHints": [
+   "de talón vulnerable",
+   "héroe de la Ilíada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "running-shoe"
+  }
+ },
+ {
+  "id": "medusa",
+  "name": "Medusa",
+  "attrs": {},
+  "triviaHints": [
+   "que petrificaba con la mirada",
+   "de cabellos de serpientes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snake"
+  }
+ },
+ {
+  "id": "minotauro",
+  "name": "Minotauro",
+  "attrs": {},
+  "triviaHints": [
+   "con cabeza de toro del laberinto de Creta",
+   "hijo de Pasífae"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cow"
+  }
+ },
+ {
+  "id": "pandora",
+  "name": "Pandora",
+  "attrs": {},
+  "triviaHints": [
+   "que abrió la caja de los males",
+   "creada por orden de Zeus"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "package"
+  }
+ },
+ {
+  "id": "icaro",
+  "name": "Ícaro",
+  "attrs": {},
+  "triviaHints": [
+   "cuyas alas de cera se derritieron",
+   "hijo de Dédalo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "feather"
+  }
+ },
+ {
+  "id": "fenrir",
+  "name": "Fenrir",
+  "attrs": {},
+  "triviaHints": [
+   "lobo que devorará a Odín en el Ragnarök",
+   "que le arrancó la mano a Tyr"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wolf"
+  }
+ },
+ {
+  "id": "valquiria",
+  "name": "Valquiria",
+  "attrs": {},
+  "triviaHints": [
+   "que lleva a los caídos al Valhalla",
+   "doncella guerrera al servicio de Odín"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  }
+ },
+ {
+  "id": "cerbero",
+  "name": "Cerbero",
+  "attrs": {},
+  "triviaHints": [
+   "perro de tres cabezas",
+   "guardián del inframundo griego"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog"
+  }
+ },
+ {
+  "id": "lobizon",
+  "name": "Lobizón",
+  "attrs": {},
+  "triviaHints": [
+   "que según la leyenda es el séptimo hijo varón",
+   "que se transforma en luna llena"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "full-moon"
+  }
+ },
+ {
+  "id": "pombero",
+  "name": "Pombero",
+  "attrs": {},
+  "triviaHints": [
+   "duende guaraní de la siesta y la noche",
+   "al que se le deja tabaco y caña"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "owl"
+  }
+ },
+ {
+  "id": "la-llorona",
+  "name": "La Llorona",
+  "attrs": {},
+  "triviaHints": [
+   "que llora de noche por sus hijos",
+   "fantasma de leyenda latinoamericana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crying-face"
+  }
+ },
+ {
+  "id": "la-difunta-correa",
+  "name": "La Difunta Correa",
+  "attrs": {},
+  "triviaHints": [
+   "a quien le dejan botellas de agua",
+   "que amamantó a su hijo después de morir"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baby-bottle"
+  }
+ },
+ {
+  "id": "el-gauchito-gil",
+  "name": "El Gauchito Gil",
+  "attrs": {},
+  "triviaHints": [
+   "de los santuarios con banderas rojas",
+   "correntino venerado al costado de las rutas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "triangular-flag"
+  }
+ },
+ {
+  "id": "el-familiar",
+  "name": "El Familiar",
+  "attrs": {},
+  "triviaHints": [
+   "de los ingenios azucareros tucumanos",
+   "perro del diablo que pactaba con los patrones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "black-cat"
+  }
+ },
+ {
+  "id": "la-salamanca",
+  "name": "La Salamanca",
+  "attrs": {},
+  "triviaHints": [
+   "cueva donde se aprende con el diablo",
+   "de los aquelarres santiagueños"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  }
+ },
+ {
+  "id": "yasy-yatere",
+  "name": "Yasy Yateré",
+  "attrs": {},
+  "triviaHints": [
+   "duende rubio guaraní con un bastón dorado",
+   "que se lleva a los chicos a la siesta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lollipop"
+  }
+ },
+ {
+  "id": "el-caleuche",
+  "name": "El Caleuche",
+  "attrs": {},
+  "triviaHints": [
+   "barco fantasma de Chiloé",
+   "que navega de noche con luces y música"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
   }
  }
 ]

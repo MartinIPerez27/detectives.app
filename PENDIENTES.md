@@ -10,8 +10,8 @@ Lista acordada. Lo marcado ya está publicado.
 - [ ] Estadísticas
 
 ## Categorías
-- [ ] Argentina
-- [ ] Animales
+- [x] Argentina
+- [x] Animales
 - [ ] Comidas del mundo
 - [ ] Televisión argentina
 - [ ] Animación y dibujitos
@@ -22,22 +22,9 @@ Lista acordada. Lo marcado ya está publicado.
 - [ ] Monumentos y maravillas
 - [ ] Años 80 y 90
 
-## Contenido a reforzar (todas las categorías)
-- [ ] Unos 60 elementos por categoría, con varias pistas de ficha cada uno
-- [ ] Más contenido argentino en todas
-- [ ] Geografía: ciudades, ríos, montañas, provincias argentinas
-- [ ] Historia: Edad Media, historia argentina y latinoamericana
-- [ ] Imperios Antiguos: vikingos, fenicios, otomanos
-- [ ] Mitología: criaturas y leyendas argentinas
-- [ ] Ciencia y Espacio: ciencia actual y argentina
-- [ ] Tecnología: internet y tecnología reciente
-- [ ] Cine y Series: series actuales y sagas
-- [ ] Música: cumbia, folclore, reguetón, artistas actuales
-- [ ] Videojuegos: celulares y juegos online
-- [ ] Superhéroes: villanos y otras editoriales
-- [ ] La Biblia: lugares, milagros y parábolas
-- [ ] Misterios: más casos argentinos
-- [ ] Marcas: marcas argentinas
+## Contenido
+- [x] Unos 60 elementos por categoría y más contenido argentino
+- [ ] Segunda pista para los elementos que tienen una sola
 
 ## Niveles
 - [x] 200 casos por dificultad (1000 por categoría), generados en el celular al abrirlos

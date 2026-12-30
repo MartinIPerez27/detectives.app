@@ -1,0 +1,842 @@
+[
+ {
+  "id": "leon",
+  "name": "León",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el rey de la selva",
+   "cuyo macho tiene melena"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lion"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "tigre",
+  "name": "Tigre",
+  "attrs": {},
+  "triviaHints": [
+   "el felino más grande",
+   "de rayas negras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tiger-face"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "elefante",
+  "name": "Elefante",
+  "attrs": {},
+  "triviaHints": [
+   "el animal terrestre más grande",
+   "de trompa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "elephant"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "jirafa",
+  "name": "Jirafa",
+  "attrs": {},
+  "triviaHints": [
+   "el animal más alto",
+   "de cuello larguísimo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "giraffe"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "cebra",
+  "name": "Cebra",
+  "attrs": {},
+  "triviaHints": [
+   "de rayas blancas y negras",
+   "parienta africana del caballo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "zebra"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "oso-panda",
+  "name": "Oso panda",
+  "attrs": {},
+  "triviaHints": [
+   "que come bambú",
+   "de ojeras negras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "panda"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "canguro",
+  "name": "Canguro",
+  "attrs": {},
+  "triviaHints": [
+   "que lleva su cría en una bolsa",
+   "que avanza a saltos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kangaroo"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "koala",
+  "name": "Koala",
+  "attrs": {},
+  "triviaHints": [
+   "que come hojas de eucalipto",
+   "que duerme casi todo el día"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "koala"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "yaguarete",
+  "name": "Yaguareté",
+  "attrs": {},
+  "triviaHints": [
+   "el felino más grande de América",
+   "monumento natural argentino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "leopard"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "carpincho",
+  "name": "Carpincho",
+  "attrs": {},
+  "triviaHints": [
+   "el roedor más grande del mundo",
+   "de los esteros"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beaver"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "guanaco",
+  "name": "Guanaco",
+  "attrs": {},
+  "triviaHints": [
+   "camélido de la Patagonia",
+   "que escupe cuando se enoja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "llama"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "oso-hormiguero",
+  "name": "Oso hormiguero",
+  "attrs": {},
+  "triviaHints": [
+   "de lengua larguísima",
+   "que no tiene dientes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ant"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "zorro",
+  "name": "Zorro",
+  "attrs": {},
+  "triviaHints": [
+   "de cola tupida y fama de astuto",
+   "pequeño cánido de orejas puntiagudas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fox"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "murcielago",
+  "name": "Murciélago",
+  "attrs": {},
+  "triviaHints": [
+   "el único mamífero que vuela",
+   "que se orienta por el eco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bat"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "aguila",
+  "name": "Águila",
+  "attrs": {},
+  "triviaHints": [
+   "de vista muy aguda",
+   "rapaz símbolo de muchos escudos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "condor",
+  "name": "Cóndor",
+  "attrs": {},
+  "triviaHints": [
+   "ave planeadora de los Andes",
+   "carroñero de collar blanco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "feather"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "pinguino",
+  "name": "Pingüino",
+  "attrs": {},
+  "triviaHints": [
+   "ave que nada y no vuela",
+   "que camina en frac"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "penguin"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "flamenco",
+  "name": "Flamenco",
+  "attrs": {},
+  "triviaHints": [
+   "rosado y de patas largas",
+   "que descansa en una pata"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flamingo"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "loro",
+  "name": "Loro",
+  "attrs": {},
+  "triviaHints": [
+   "que imita la voz humana",
+   "de pico curvo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "parrot"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "buho",
+  "name": "Búho",
+  "attrs": {},
+  "triviaHints": [
+   "cazador nocturno",
+   "que gira mucho la cabeza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "owl"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "pavo-real",
+  "name": "Pavo real",
+  "attrs": {},
+  "triviaHints": [
+   "que abre la cola en abanico",
+   "de plumas con ojos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "peacock"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "nandu",
+  "name": "Ñandú",
+  "attrs": {},
+  "triviaHints": [
+   "ave corredora sudamericana",
+   "cuyo macho empolla los huevos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "egg"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "cisne",
+  "name": "Cisne",
+  "attrs": {},
+  "triviaHints": [
+   "de cuello curvo y elegante",
+   "del cuento del patito feo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "swan"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "tucan",
+  "name": "Tucán",
+  "attrs": {},
+  "triviaHints": [
+   "de pico grande y colorido",
+   "de la selva misionera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "parrot"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "colibri",
+  "name": "Colibrí",
+  "attrs": {},
+  "triviaHints": [
+   "que puede volar hacia atrás",
+   "el ave más pequeña"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hibiscus"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "gallo",
+  "name": "Gallo",
+  "attrs": {},
+  "triviaHints": [
+   "que canta al amanecer",
+   "de cresta roja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rooster"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "ballena-franca-austral",
+  "name": "Ballena franca austral",
+  "attrs": {},
+  "triviaHints": [
+   "que se avista en Península Valdés",
+   "de callosidades en la cabeza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "whale"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "delfin",
+  "name": "Delfín",
+  "attrs": {},
+  "triviaHints": [
+   "mamífero marino muy sociable",
+   "que usa ecolocación"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dolphin"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "tiburon",
+  "name": "Tiburón",
+  "attrs": {},
+  "triviaHints": [
+   "pez de dientes que se renuevan",
+   "de esqueleto de cartílago"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shark"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "pulpo",
+  "name": "Pulpo",
+  "attrs": {},
+  "triviaHints": [
+   "de ocho brazos",
+   "que tiene tres corazones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "octopus"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "orca",
+  "name": "Orca",
+  "attrs": {},
+  "triviaHints": [
+   "negra y blanca",
+   "el mayor de los delfines"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spouting-whale"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "lobo-marino",
+  "name": "Lobo marino",
+  "attrs": {},
+  "triviaHints": [
+   "que abunda en el puerto de Mar del Plata",
+   "de rugido ronco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "seal"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "caballito-de-mar",
+  "name": "Caballito de mar",
+  "attrs": {},
+  "triviaHints": [
+   "cuyo macho lleva las crías",
+   "pez que nada vertical"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tropical-fish"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "medusa",
+  "name": "Medusa",
+  "attrs": {},
+  "triviaHints": [
+   "de cuerpo gelatinoso",
+   "sin cerebro y con tentáculos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "jellyfish"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "cangrejo",
+  "name": "Cangrejo",
+  "attrs": {},
+  "triviaHints": [
+   "que camina de costado",
+   "de dos pinzas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crab"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "langosta-de-mar",
+  "name": "Langosta de mar",
+  "attrs": {},
+  "triviaHints": [
+   "de pinzas grandes y caparazón",
+   "que enrojece al cocinarse"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lobster"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "estrella-de-mar",
+  "name": "Estrella de mar",
+  "attrs": {},
+  "triviaHints": [
+   "que puede regenerar sus brazos",
+   "de forma de cinco puntas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "calamar",
+  "name": "Calamar",
+  "attrs": {},
+  "triviaHints": [
+   "que lanza tinta",
+   "molusco de diez apéndices"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "squid"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "cocodrilo",
+  "name": "Cocodrilo",
+  "attrs": {},
+  "triviaHints": [
+   "de hocico en V",
+   "que puede vivir en agua salada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crocodile"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "tortuga",
+  "name": "Tortuga",
+  "attrs": {},
+  "triviaHints": [
+   "que lleva su casa a cuestas",
+   "de vida muy larga"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "turtle"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "serpiente",
+  "name": "Serpiente",
+  "attrs": {},
+  "triviaHints": [
+   "que muda la piel",
+   "que se arrastra sin patas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snake"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "lagarto-overo",
+  "name": "Lagarto overo",
+  "attrs": {},
+  "triviaHints": [
+   "reptil grande del litoral",
+   "también llamado tegu"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lizard"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "rana",
+  "name": "Rana",
+  "attrs": {},
+  "triviaHints": [
+   "que de chica fue renacuajo",
+   "anfibio saltarín"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "frog"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "camaleon",
+  "name": "Camaleón",
+  "attrs": {},
+  "triviaHints": [
+   "que cambia de color",
+   "de ojos que se mueven por separado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rainbow"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "abeja",
+  "name": "Abeja",
+  "attrs": {},
+  "triviaHints": [
+   "que fabrica miel",
+   "que danza para avisar dónde hay flores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "honeybee"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "mariposa",
+  "name": "Mariposa",
+  "attrs": {},
+  "triviaHints": [
+   "que antes fue oruga",
+   "de alas de colores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "butterfly"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "hormiga",
+  "name": "Hormiga",
+  "attrs": {},
+  "triviaHints": [
+   "que carga muchas veces su peso",
+   "que vive en colonias con reina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ant"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "arana",
+  "name": "Araña",
+  "attrs": {},
+  "triviaHints": [
+   "de ocho patas",
+   "que teje telas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spider"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "escorpion",
+  "name": "Escorpión",
+  "attrs": {},
+  "triviaHints": [
+   "de aguijón en la cola",
+   "arácnido de pinzas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scorpion"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "vaquita-de-san-antonio",
+  "name": "Vaquita de San Antonio",
+  "attrs": {},
+  "triviaHints": [
+   "roja con puntos negros",
+   "a la que se le piden deseos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lady-beetle"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "hipopotamo",
+  "name": "Hipopótamo",
+  "attrs": {},
+  "triviaHints": [
+   "de boca enorme que pasa el día en el agua",
+   "pariente lejano de las ballenas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hippopotamus"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "rinoceronte",
+  "name": "Rinoceronte",
+  "attrs": {},
+  "triviaHints": [
+   "de cuerno en el hocico",
+   "de piel gruesa como armadura"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rhinoceros"
+  },
+  "kind": "mamifero"
+ },
+ {
+  "id": "avestruz",
+  "name": "Avestruz",
+  "attrs": {},
+  "triviaHints": [
+   "el ave más grande del mundo",
+   "que corre veloz en África"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "egg"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "paloma",
+  "name": "Paloma",
+  "attrs": {},
+  "triviaHints": [
+   "símbolo de la paz",
+   "que usaban de mensajera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dove"
+  },
+  "kind": "ave"
+ },
+ {
+  "id": "tortuga-marina",
+  "name": "Tortuga marina",
+  "attrs": {},
+  "triviaHints": [
+   "que vuelve a desovar a su playa",
+   "de aletas como remos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "turtle"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "pinguino-emperador",
+  "name": "Pingüino emperador",
+  "attrs": {},
+  "triviaHints": [
+   "que incuba el huevo sobre las patas",
+   "el más grande de la Antártida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "penguin"
+  },
+  "kind": "marino"
+ },
+ {
+  "id": "yacare",
+  "name": "Yacaré",
+  "attrs": {},
+  "triviaHints": [
+   "de los Esteros del Iberá",
+   "de hocico ancho y correntino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crocodile"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "iguana",
+  "name": "Iguana",
+  "attrs": {},
+  "triviaHints": [
+   "de cresta en el lomo",
+   "lagarto verde de los árboles"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon-face"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "luciernaga",
+  "name": "Luciérnaga",
+  "attrs": {},
+  "triviaHints": [
+   "que brilla en la noche",
+   "bichito de luz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sparkles"
+  },
+  "kind": "reptil"
+ },
+ {
+  "id": "grillo",
+  "name": "Grillo",
+  "attrs": {},
+  "triviaHints": [
+   "que canta frotando las alas",
+   "de patas saltadoras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cricket"
+  },
+  "kind": "reptil"
+ }
+]

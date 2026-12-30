@@ -6,6 +6,8 @@ export const CATEGORIES: Category[] = [
   { id: 'basquet', name: 'Básquet', group: 'Deportes', color: '#3B8EA5', icon: 'basketball', columnNoun: 'Hincha' },
   { id: 'tenis', name: 'Tenis', group: 'Deportes', color: '#3B8EA5', icon: 'tennis', columnNoun: 'Hincha' },
   { id: 'formula1', name: 'Fórmula 1', group: 'Deportes', color: '#3B8EA5', icon: 'racing-car', columnNoun: 'Hincha' },
+  { id: 'argentina', name: 'Argentina', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'mate', columnNoun: 'Turista' },
+  { id: 'animales', name: 'Animales', group: 'Ciencia y Tecnología', color: '#3B8EA5', icon: 'lion', columnNoun: 'Explorador' },
   { id: 'geografia', name: 'Geografía', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'globe', columnNoun: 'Viajero' },
   { id: 'mitologia', name: 'Mitología', group: 'Misterio y Fe', color: '#8A6BBF', icon: 'temple', columnNoun: 'Cronista' },
   { id: 'historia', name: 'Historia', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'crossed-swords', columnNoun: 'Historiador' },

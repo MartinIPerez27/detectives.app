@@ -8,12 +8,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de las cataratas del Iguazú compartidas con Brasil y del tango rioplatense"
+   "de las cataratas del Iguazú compartidas con Brasil y del tango rioplatense",
+   "de la Puna y la Patagonia"
   ],
   "visual": {
    "type": "flag",
    "value": "ar"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "br",
@@ -24,12 +26,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "del Cristo Redentor de Río"
+   "del Cristo Redentor de Río",
+   "de la samba"
   ],
   "visual": {
    "type": "flag",
    "value": "br"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "pe",
@@ -40,12 +44,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de Machu Picchu"
+   "de Machu Picchu",
+   "del ceviche"
   ],
   "visual": {
    "type": "flag",
    "value": "pe"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "cl",
@@ -56,12 +62,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de la Isla de Pascua"
+   "de la Isla de Pascua",
+   "largo y angosto junto al Pacífico"
   ],
   "visual": {
    "type": "flag",
    "value": "cl"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "uy",
@@ -72,12 +80,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de Colonia del Sacramento"
+   "de Colonia del Sacramento",
+   "de Punta del Este"
   ],
   "visual": {
    "type": "flag",
    "value": "uy"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "co",
@@ -88,12 +98,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de Cartagena de Indias"
+   "de Cartagena de Indias",
+   "del café suave"
   ],
   "visual": {
    "type": "flag",
    "value": "co"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "mx",
@@ -104,12 +116,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de Chichén Itzá"
+   "de Chichén Itzá",
+   "de los tacos"
   ],
   "visual": {
    "type": "flag",
    "value": "mx"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "cu",
@@ -120,12 +134,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "del Malecón habanero"
+   "del Malecón habanero",
+   "de La Habana"
   ],
   "visual": {
    "type": "flag",
    "value": "cu"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "ca",
@@ -136,12 +152,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "de la hoja de arce en la bandera"
+   "de la hoja de arce en la bandera",
+   "de la hoja de arce"
   ],
   "visual": {
    "type": "flag",
    "value": "ca"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "us",
@@ -157,7 +175,8 @@
   "visual": {
    "type": "flag",
    "value": "us"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "bo",
@@ -168,12 +187,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "del Salar de Uyuni"
+   "del Salar de Uyuni",
+   "del salar de Uyuni"
   ],
   "visual": {
    "type": "flag",
    "value": "bo"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "py",
@@ -184,12 +205,14 @@
   },
   "continent": "América",
   "triviaHints": [
-   "del guaraní como lengua cooficial"
+   "del guaraní como lengua cooficial",
+   "donde se habla guaraní"
   ],
   "visual": {
    "type": "flag",
    "value": "py"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "es",
@@ -200,12 +223,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de la Sagrada Familia"
+   "de la Sagrada Familia",
+   "del flamenco"
   ],
   "visual": {
    "type": "flag",
    "value": "es"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "fr",
@@ -216,12 +241,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de la Torre Eiffel"
+   "de la Torre Eiffel",
+   "del museo del Louvre"
   ],
   "visual": {
    "type": "flag",
    "value": "fr"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "it",
@@ -232,12 +259,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "del Coliseo"
+   "del Coliseo",
+   "con forma de bota"
   ],
   "visual": {
    "type": "flag",
    "value": "it"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "de",
@@ -248,12 +277,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de la Puerta de Brandeburgo"
+   "de la Puerta de Brandeburgo",
+   "de la puerta de Brandeburgo"
   ],
   "visual": {
    "type": "flag",
    "value": "de"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "gb",
@@ -264,12 +295,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "del Big Ben"
+   "del Big Ben",
+   "del palacio de Buckingham"
   ],
   "visual": {
    "type": "flag",
    "value": "gb"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "pt",
@@ -285,7 +318,8 @@
   "visual": {
    "type": "flag",
    "value": "pt"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "gr",
@@ -301,7 +335,8 @@
   "visual": {
    "type": "flag",
    "value": "gr"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "no",
@@ -312,12 +347,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de los fiordos de Bergen"
+   "de los fiordos de Bergen",
+   "de los fiordos"
   ],
   "visual": {
    "type": "flag",
    "value": "no"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "se",
@@ -328,12 +365,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de los premios Nobel científicos"
+   "de los premios Nobel científicos",
+   "que entrega la mayoría de los Nobel"
   ],
   "visual": {
    "type": "flag",
    "value": "se"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "ch",
@@ -344,12 +383,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "del monte Cervino y los relojes"
+   "del monte Cervino y los relojes",
+   "de los relojes y el chocolate"
   ],
   "visual": {
    "type": "flag",
    "value": "ch"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "pl",
@@ -360,12 +401,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de Chopin y Copérnico"
+   "de Chopin y Copérnico",
+   "donde nació Chopin"
   ],
   "visual": {
    "type": "flag",
    "value": "pl"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "ru",
@@ -376,12 +419,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de la Plaza Roja"
+   "de la Plaza Roja",
+   "el más extenso del mundo"
   ],
   "visual": {
    "type": "flag",
    "value": "ru"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "ie",
@@ -392,12 +437,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "del Día de San Patricio"
+   "del Día de San Patricio",
+   "del trébol"
   ],
   "visual": {
    "type": "flag",
    "value": "ie"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "nl",
@@ -408,12 +455,14 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "de los tulipanes y los canales"
+   "de los tulipanes y los canales",
+   "de los tulipanes y molinos"
   ],
   "visual": {
    "type": "flag",
    "value": "nl"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "jp",
@@ -429,7 +478,8 @@
   "visual": {
    "type": "flag",
    "value": "jp"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "cn",
@@ -445,7 +495,8 @@
   "visual": {
    "type": "flag",
    "value": "cn"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "in",
@@ -461,7 +512,8 @@
   "visual": {
    "type": "flag",
    "value": "in"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "th",
@@ -472,12 +524,14 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "que antes se llamaba Siam"
+   "que antes se llamaba Siam",
+   "antiguo reino de Siam"
   ],
   "visual": {
    "type": "flag",
    "value": "th"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "kr",
@@ -493,7 +547,8 @@
   "visual": {
    "type": "flag",
    "value": "kr"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "vn",
@@ -509,7 +564,8 @@
   "visual": {
    "type": "flag",
    "value": "vn"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "tr",
@@ -520,12 +576,14 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "de Capadocia"
+   "de Capadocia",
+   "de la Capadocia"
   ],
   "visual": {
    "type": "flag",
    "value": "tr"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "il",
@@ -536,12 +594,14 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "de Tel Aviv"
+   "de Tel Aviv",
+   "cuya moneda es el shéquel"
   ],
   "visual": {
    "type": "flag",
    "value": "il"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "eg",
@@ -552,12 +612,14 @@
   },
   "continent": "África",
   "triviaHints": [
-   "de las pirámides de Guiza"
+   "de las pirámides de Guiza",
+   "de la Esfinge"
   ],
   "visual": {
    "type": "flag",
    "value": "eg"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "ke",
@@ -568,12 +630,14 @@
   },
   "continent": "África",
   "triviaHints": [
-   "de la reserva Masái Mara"
+   "de la reserva Masái Mara",
+   "de los safaris del Masái Mara"
   ],
   "visual": {
    "type": "flag",
    "value": "ke"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "za",
@@ -584,12 +648,14 @@
   },
   "continent": "África",
   "triviaHints": [
-   "de Nelson Mandela"
+   "de Nelson Mandela",
+   "del cabo de Buena Esperanza"
   ],
   "visual": {
    "type": "flag",
    "value": "za"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "ma",
@@ -600,12 +666,14 @@
   },
   "continent": "África",
   "triviaHints": [
-   "de la ciudad de Marrakech"
+   "de la ciudad de Marrakech",
+   "de Marrakech"
   ],
   "visual": {
    "type": "flag",
    "value": "ma"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "au",
@@ -616,12 +684,14 @@
   },
   "continent": "Oceanía",
   "triviaHints": [
-   "de la Ópera de Sídney"
+   "de la Ópera de Sídney",
+   "de los koalas"
   ],
   "visual": {
    "type": "flag",
    "value": "au"
-  }
+  },
+  "kind": "pais"
  },
  {
   "id": "nz",
@@ -632,11 +702,545 @@
   },
   "continent": "Oceanía",
   "triviaHints": [
-   "de los maoríes"
+   "de los maoríes",
+   "de los kiwis y el haka"
   ],
   "visual": {
    "type": "flag",
    "value": "nz"
-  }
+  },
+  "kind": "pais"
+ },
+ {
+  "id": "buenos-aires",
+  "name": "Buenos Aires",
+  "attrs": {},
+  "triviaHints": [
+   "del Obelisco",
+   "a orillas del Río de la Plata"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cityscape"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "paris",
+  "name": "París",
+  "attrs": {},
+  "triviaHints": [
+   "de la torre Eiffel",
+   "apodada la Ciudad Luz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "croissant"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "roma",
+  "name": "Roma",
+  "attrs": {},
+  "triviaHints": [
+   "de la Fontana di Trevi",
+   "construida sobre siete colinas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "londres",
+  "name": "Londres",
+  "attrs": {},
+  "triviaHints": [
+   "de los autobuses rojos de dos pisos",
+   "a orillas del Támesis"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ferris-wheel"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "nueva-york",
+  "name": "Nueva York",
+  "attrs": {},
+  "triviaHints": [
+   "de la Gran Manzana",
+   "del Central Park"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "statue-of-liberty"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "tokio",
+  "name": "Tokio",
+  "attrs": {},
+  "triviaHints": [
+   "capital de Japón",
+   "antes llamada Edo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tokyo-tower"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "rio-de-janeiro",
+  "name": "Río de Janeiro",
+  "attrs": {},
+  "triviaHints": [
+   "del Cristo Redentor",
+   "de la playa de Copacabana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beach-with-umbrella"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "el-cairo",
+  "name": "El Cairo",
+  "attrs": {},
+  "triviaHints": [
+   "junto a las pirámides de Guiza",
+   "capital de Egipto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camel"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "venecia",
+  "name": "Venecia",
+  "attrs": {},
+  "triviaHints": [
+   "de los canales y las góndolas",
+   "famosa por sus máscaras de carnaval"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "barcelona",
+  "name": "Barcelona",
+  "attrs": {},
+  "triviaHints": [
+   "del Parque Güell",
+   "capital de Cataluña"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "church"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "estambul",
+  "name": "Estambul",
+  "attrs": {},
+  "triviaHints": [
+   "repartida entre Europa y Asia",
+   "antes llamada Constantinopla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mosque"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "sidney",
+  "name": "Sídney",
+  "attrs": {},
+  "triviaHints": [
+   "de la Ópera con techos en forma de velas",
+   "la ciudad más poblada de Australia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kangaroo"
+  },
+  "kind": "ciudad"
+ },
+ {
+  "id": "aconcagua",
+  "name": "Aconcagua",
+  "attrs": {},
+  "triviaHints": [
+   "que es la cumbre más alta de América",
+   "que está en Mendoza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snow-capped-mountain"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "everest",
+  "name": "Everest",
+  "attrs": {},
+  "triviaHints": [
+   "que es la montaña más alta del mundo",
+   "de la cordillera del Himalaya"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mountain"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "kilimanjaro",
+  "name": "Kilimanjaro",
+  "attrs": {},
+  "triviaHints": [
+   "que es el pico más alto de África",
+   "que está en Tanzania"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "elephant"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "amazonas",
+  "name": "Amazonas",
+  "attrs": {},
+  "triviaHints": [
+   "que es el río más caudaloso del mundo",
+   "que desemboca en el Atlántico brasileño"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crocodile"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "nilo",
+  "name": "Nilo",
+  "attrs": {},
+  "triviaHints": [
+   "que desemboca en el Mediterráneo por un delta",
+   "a cuyas orillas creció el Egipto antiguo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear-of-corn"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "parana",
+  "name": "Paraná",
+  "attrs": {},
+  "triviaHints": [
+   "que pasa por Rosario",
+   "que se une con el Uruguay para formar el Río de la Plata"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fish"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "cataratas-del-iguazu",
+  "name": "Cataratas del Iguazú",
+  "attrs": {},
+  "triviaHints": [
+   "de la Garganta del Diablo",
+   "compartidas entre Argentina y Brasil"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "glaciar-perito-moreno",
+  "name": "Glaciar Perito Moreno",
+  "attrs": {},
+  "triviaHints": [
+   "famoso por sus rupturas de hielo",
+   "cercano a El Calafate"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ice"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "sahara",
+  "name": "Sahara",
+  "attrs": {},
+  "triviaHints": [
+   "que es el mayor desierto cálido del mundo",
+   "que cruza el norte de África"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "mar-muerto",
+  "name": "Mar Muerto",
+  "attrs": {},
+  "triviaHints": [
+   "tan salado que se flota sin nadar",
+   "en la depresión más baja de la superficie terrestre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "salt"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "gran-barrera-de-coral",
+  "name": "Gran Barrera de Coral",
+  "attrs": {},
+  "triviaHints": [
+   "que es el mayor arrecife del mundo",
+   "frente a la costa australiana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tropical-fish"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "quebrada-de-humahuaca",
+  "name": "Quebrada de Humahuaca",
+  "attrs": {},
+  "triviaHints": [
+   "de los cerros de colores",
+   "que está en Jujuy"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cactus"
+  },
+  "kind": "natural"
+ },
+ {
+  "id": "mendoza",
+  "name": "Mendoza",
+  "attrs": {},
+  "triviaHints": [
+   "famosa por el Malbec",
+   "de la fiesta de la Vendimia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wine-glass"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "cordoba",
+  "name": "Córdoba",
+  "attrs": {},
+  "triviaHints": [
+   "del cuarteto",
+   "del festival de Cosquín"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "guitar"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "salta",
+  "name": "Salta",
+  "attrs": {},
+  "triviaHints": [
+   "apodada la Linda",
+   "del Tren a las Nubes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-pepper"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "jujuy",
+  "name": "Jujuy",
+  "attrs": {},
+  "triviaHints": [
+   "del Cerro de Siete Colores",
+   "que limita con Bolivia y Chile"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "llama"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "tucuman",
+  "name": "Tucumán",
+  "attrs": {},
+  "triviaHints": [
+   "donde se declaró la independencia en 1816",
+   "apodada el Jardín de la República"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lemon"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "misiones",
+  "name": "Misiones",
+  "attrs": {},
+  "triviaHints": [
+   "de la tierra colorada",
+   "de las ruinas de San Ignacio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "parrot"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "santa-fe",
+  "name": "Santa Fe",
+  "attrs": {},
+  "triviaHints": [
+   "donde está el Monumento a la Bandera",
+   "de la ciudad de Rosario"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "triangular-flag"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "neuquen",
+  "name": "Neuquén",
+  "attrs": {},
+  "triviaHints": [
+   "de Villa La Angostura",
+   "del yacimiento de Vaca Muerta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sauropod"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "chubut",
+  "name": "Chubut",
+  "attrs": {},
+  "triviaHints": [
+   "de la Península Valdés",
+   "de la colonia galesa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "whale"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "santa-cruz",
+  "name": "Santa Cruz",
+  "attrs": {},
+  "triviaHints": [
+   "de la Cueva de las Manos",
+   "de El Chaltén y el monte Fitz Roy"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "penguin"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "tierra-del-fuego",
+  "name": "Tierra del Fuego",
+  "attrs": {},
+  "triviaHints": [
+   "cuya capital es Ushuaia",
+   "la más austral del país"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snowflake"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "san-juan",
+  "name": "San Juan",
+  "attrs": {},
+  "triviaHints": [
+   "del parque de Ischigualasto",
+   "tierra natal de Sarmiento"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "volcano"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "entre-rios",
+  "name": "Entre Ríos",
+  "attrs": {},
+  "triviaHints": [
+   "de los carnavales de Gualeguaychú",
+   "rodeada por el Paraná y el Uruguay"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bathtub"
+  },
+  "kind": "provincia"
+ },
+ {
+  "id": "la-rioja",
+  "name": "La Rioja",
+  "attrs": {},
+  "triviaHints": [
+   "del Parque Talampaya",
+   "tierra de Facundo Quiroga"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "olive"
+  },
+  "kind": "provincia"
  }
 ]

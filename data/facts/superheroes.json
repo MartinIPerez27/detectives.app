@@ -8,7 +8,8 @@
    "base": "Metrópolis"
   },
   "triviaHints": [
-   "que trabaja como Clark Kent"
+   "que trabaja como Clark Kent",
+   "que llegó desde Krypton"
   ],
   "visual": {
    "type": "icon",
@@ -24,7 +25,8 @@
    "base": "Ciudad Gótica"
   },
   "triviaHints": [
-   "que vive en la mansión Wayne"
+   "que vive en la mansión Wayne",
+   "el Caballero de la Noche"
   ],
   "visual": {
    "type": "icon",
@@ -40,7 +42,8 @@
    "base": "Temiscira"
   },
   "triviaHints": [
-   "del lazo de la verdad"
+   "del lazo de la verdad",
+   "amazona de Themyscira"
   ],
   "visual": {
    "type": "icon",
@@ -56,7 +59,8 @@
    "base": "Central City"
   },
   "triviaHints": [
-   "que es Barry Allen"
+   "que es Barry Allen",
+   "el hombre más veloz"
   ],
   "visual": {
    "type": "icon",
@@ -72,7 +76,8 @@
    "base": "Atlantis"
   },
   "triviaHints": [
-   "que habla con los peces"
+   "que habla con los peces",
+   "rey de la Atlántida"
   ],
   "visual": {
    "type": "icon",
@@ -88,7 +93,8 @@
    "base": "Coast City"
   },
   "triviaHints": [
-   "que recita un juramento ante su batería"
+   "que recita un juramento ante su batería",
+   "del anillo de poder"
   ],
   "visual": {
    "type": "icon",
@@ -104,7 +110,8 @@
    "base": "Star City"
   },
   "triviaHints": [
-   "arquero llamado Oliver Queen"
+   "arquero llamado Oliver Queen",
+   "arquero millonario de Star City"
   ],
   "visual": {
    "type": "icon",
@@ -120,7 +127,8 @@
    "base": "Torre Titán"
   },
   "triviaHints": [
-   "que es Victor Stone"
+   "que es Victor Stone",
+   "mitad hombre y mitad máquina"
   ],
   "visual": {
    "type": "icon",
@@ -136,7 +144,8 @@
    "base": "Fawcett City"
   },
   "triviaHints": [
-   "que se transforma al decir una palabra"
+   "que se transforma al decir una palabra",
+   "chico que se transforma con una palabra"
   ],
   "visual": {
    "type": "icon",
@@ -152,7 +161,8 @@
    "base": "Argo City"
   },
   "triviaHints": [
-   "prima del Hombre de Acero"
+   "prima del Hombre de Acero",
+   "prima kryptoniana"
   ],
   "visual": {
    "type": "icon",
@@ -184,7 +194,8 @@
    "base": "Blüdhaven"
   },
   "triviaHints": [
-   "que fue el primer Robin"
+   "que fue el primer Robin",
+   "el primer Robin ya adulto"
   ],
   "visual": {
    "type": "icon",
@@ -216,7 +227,8 @@
    "base": "Liverpool"
   },
   "triviaHints": [
-   "del impermeable y el cigarrillo"
+   "del impermeable y el cigarrillo",
+   "detective de lo oculto con gabardina"
   ],
   "visual": {
    "type": "icon",
@@ -232,7 +244,8 @@
    "base": "Queens"
   },
   "triviaHints": [
-   "que aprendió que un gran poder trae responsabilidad"
+   "que aprendió que un gran poder trae responsabilidad",
+   "al que picó una araña"
   ],
   "visual": {
    "type": "icon",
@@ -264,7 +277,8 @@
    "base": "Brooklyn"
   },
   "triviaHints": [
-   "del escudo de vibranio"
+   "del escudo de vibranio",
+   "del escudo estrellado"
   ],
   "visual": {
    "type": "icon",
@@ -280,7 +294,8 @@
    "base": "Asgard"
   },
   "triviaHints": [
-   "que empuña el Mjölnir"
+   "que empuña el Mjölnir",
+   "hijo de Odín en Marvel"
   ],
   "visual": {
    "type": "icon",
@@ -296,7 +311,8 @@
    "base": "Nuevo México"
   },
   "triviaHints": [
-   "que se pone verde al enojarse"
+   "que se pone verde al enojarse",
+   "el gigante verde"
   ],
   "visual": {
    "type": "icon",
@@ -312,7 +328,8 @@
    "base": "Sala Roja"
   },
   "triviaHints": [
-   "que es Natasha Romanoff"
+   "que es Natasha Romanoff",
+   "espía rusa de los Vengadores"
   ],
   "visual": {
    "type": "icon",
@@ -328,7 +345,8 @@
    "base": "Iowa"
   },
   "triviaHints": [
-   "que es Clint Barton"
+   "que es Clint Barton",
+   "arquero de los Vengadores"
   ],
   "visual": {
    "type": "icon",
@@ -344,7 +362,8 @@
    "base": "Wakanda"
   },
   "triviaHints": [
-   "rey T'Challa"
+   "rey T'Challa",
+   "rey de Wakanda"
   ],
   "visual": {
    "type": "icon",
@@ -360,7 +379,8 @@
    "base": "Sanctum de Nueva York"
   },
   "triviaHints": [
-   "del Ojo de Agamotto"
+   "del Ojo de Agamotto",
+   "Hechicero Supremo"
   ],
   "visual": {
    "type": "icon",
@@ -392,7 +412,8 @@
    "base": "Mansión X"
   },
   "triviaHints": [
-   "que dirige una escuela de mutantes"
+   "que dirige una escuela de mutantes",
+   "telépata que fundó los X-Men"
   ],
   "visual": {
    "type": "icon",
@@ -408,7 +429,8 @@
    "base": "El Cairo"
   },
   "triviaHints": [
-   "que es Ororo Munroe"
+   "que es Ororo Munroe",
+   "que controla el clima"
   ],
   "visual": {
    "type": "icon",
@@ -424,7 +446,8 @@
    "base": "Anchorage"
   },
   "triviaHints": [
-   "que usa visor de cuarzo rubí"
+   "que usa visor de cuarzo rubí",
+   "que dispara rayos por los ojos"
   ],
   "visual": {
    "type": "icon",
@@ -440,7 +463,8 @@
    "base": "Annandale"
   },
   "triviaHints": [
-   "que fue la Fénix"
+   "que fue la Fénix",
+   "poseída por el Fénix"
   ],
   "visual": {
    "type": "icon",
@@ -472,7 +496,8 @@
    "base": "Hell's Kitchen"
   },
   "triviaHints": [
-   "abogado ciego"
+   "abogado ciego",
+   "abogado ciego de Hell's Kitchen"
   ],
   "visual": {
    "type": "icon",
@@ -488,7 +513,8 @@
    "base": "Laboratorio Pym"
   },
   "triviaHints": [
-   "que controla hormigas"
+   "que controla hormigas",
+   "que se achica al tamaño de una hormiga"
   ],
   "visual": {
    "type": "icon",
@@ -520,7 +546,8 @@
    "base": "Westview"
   },
   "triviaHints": [
-   "que es Wanda Maximoff"
+   "que es Wanda Maximoff",
+   "Wanda Maximoff"
   ],
   "visual": {
    "type": "icon",
@@ -552,7 +579,8 @@
    "base": "Zenn-La"
   },
   "triviaHints": [
-   "que viaja en una tabla"
+   "que viaja en una tabla",
+   "que surfea el espacio en una tabla"
   ],
   "visual": {
    "type": "icon",
@@ -568,7 +596,8 @@
    "base": "Edificio Baxter"
   },
   "triviaHints": [
-   "que es Reed Richards"
+   "que es Reed Richards",
+   "que estira el cuerpo"
   ],
   "visual": {
    "type": "icon",
@@ -584,7 +613,8 @@
    "base": "Yancy Street"
   },
   "triviaHints": [
-   "que grita «es hora de las tortas»"
+   "que grita «es hora de las tortas»",
+   "el hombre de piedra"
   ],
   "visual": {
    "type": "icon",
@@ -600,7 +630,8 @@
    "base": "Glenville"
   },
   "triviaHints": [
-   "que grita «llamas a mí»"
+   "que grita «llamas a mí»",
+   "que se envuelve en llamas"
   ],
   "visual": {
    "type": "icon",
@@ -616,7 +647,8 @@
    "base": "Planeta X"
   },
   "triviaHints": [
-   "que solo dice tres palabras"
+   "que solo dice tres palabras",
+   "que solo dice su nombre"
   ],
   "visual": {
    "type": "icon",
@@ -632,11 +664,298 @@
    "base": "Nave Milano"
   },
   "triviaHints": [
-   "la mujer más peligrosa de la galaxia"
+   "la mujer más peligrosa de la galaxia",
+   "hija adoptiva de Thanos"
   ],
   "visual": {
    "type": "icon",
    "value": "crossed-swords"
+  }
+ },
+ {
+  "id": "joker",
+  "name": "Joker",
+  "attrs": {},
+  "triviaHints": [
+   "payaso enemigo de Batman",
+   "de la sonrisa permanente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clown-face"
+  }
+ },
+ {
+  "id": "lex-luthor",
+  "name": "Lex Luthor",
+  "attrs": {},
+  "triviaHints": [
+   "millonario calvo enemigo de Superman",
+   "dueño de LexCorp"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "briefcase"
+  }
+ },
+ {
+  "id": "thanos",
+  "name": "Thanos",
+  "attrs": {},
+  "triviaHints": [
+   "que juntó las Gemas del Infinito",
+   "titán violeta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gem-stone"
+  }
+ },
+ {
+  "id": "duende-verde",
+  "name": "Duende Verde",
+  "attrs": {},
+  "triviaHints": [
+   "enemigo de Spider-Man en planeador",
+   "que es Norman Osborn"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "jack-o-lantern"
+  }
+ },
+ {
+  "id": "venom",
+  "name": "Venom",
+  "attrs": {},
+  "triviaHints": [
+   "simbionte negro",
+   "que se unió a Eddie Brock"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bat"
+  }
+ },
+ {
+  "id": "magneto",
+  "name": "Magneto",
+  "attrs": {},
+  "triviaHints": [
+   "que controla el metal",
+   "líder de la Hermandad de mutantes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magnet"
+  }
+ },
+ {
+  "id": "doctor-octopus",
+  "name": "Doctor Octopus",
+  "attrs": {},
+  "triviaHints": [
+   "de brazos mecánicos",
+   "que es Otto Octavius"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "octopus"
+  }
+ },
+ {
+  "id": "harley-quinn",
+  "name": "Harley Quinn",
+  "attrs": {},
+  "triviaHints": [
+   "que fue psiquiatra en Arkham",
+   "del mazo y las coletas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer"
+  }
+ },
+ {
+  "id": "catwoman",
+  "name": "Catwoman",
+  "attrs": {},
+  "triviaHints": [
+   "ladrona del látigo",
+   "que es Selina Kyle"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cat"
+  }
+ },
+ {
+  "id": "el-pinguino",
+  "name": "El Pingüino",
+  "attrs": {},
+  "triviaHints": [
+   "criminal del paraguas",
+   "de Ciudad Gótica y el frac"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "penguin"
+  }
+ },
+ {
+  "id": "dos-caras",
+  "name": "Dos Caras",
+  "attrs": {},
+  "triviaHints": [
+   "que decide con una moneda",
+   "que fue el fiscal Harvey Dent"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coin"
+  }
+ },
+ {
+  "id": "acertijo",
+  "name": "Acertijo",
+  "attrs": {},
+  "triviaHints": [
+   "que deja enigmas",
+   "Edward Nygma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-question-mark"
+  }
+ },
+ {
+  "id": "darkseid",
+  "name": "Darkseid",
+  "attrs": {},
+  "triviaHints": [
+   "tirano de Apokolips",
+   "que busca la ecuación antivida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  }
+ },
+ {
+  "id": "ultron",
+  "name": "Ultrón",
+  "attrs": {},
+  "triviaHints": [
+   "inteligencia artificial que se rebela contra los Vengadores",
+   "robot creado por Hank Pym en los cómics"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  }
+ },
+ {
+  "id": "galactus",
+  "name": "Galactus",
+  "attrs": {},
+  "triviaHints": [
+   "devorador de mundos",
+   "que tiene a Silver Surfer como heraldo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "milky-way"
+  }
+ },
+ {
+  "id": "red-skull",
+  "name": "Red Skull",
+  "attrs": {},
+  "triviaHints": [
+   "de la cara roja",
+   "villano de Hydra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "skull"
+  }
+ },
+ {
+  "id": "doctor-doom",
+  "name": "Doctor Doom",
+  "attrs": {},
+  "triviaHints": [
+   "gobernante de Latveria",
+   "de la armadura y capa verde"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  }
+ },
+ {
+  "id": "kingpin",
+  "name": "Kingpin",
+  "attrs": {},
+  "triviaHints": [
+   "jefe del crimen de Nueva York",
+   "Wilson Fisk"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bowling"
+  }
+ },
+ {
+  "id": "hellboy",
+  "name": "Hellboy",
+  "attrs": {},
+  "triviaHints": [
+   "demonio rojo de cuernos limados",
+   "de la editorial Dark Horse"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ox"
+  }
+ },
+ {
+  "id": "spawn",
+  "name": "Spawn",
+  "attrs": {},
+  "triviaHints": [
+   "antihéroe de Image Comics",
+   "creado por Todd McFarlane"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chains"
+  }
+ },
+ {
+  "id": "rorschach",
+  "name": "Rorschach",
+  "attrs": {},
+  "triviaHints": [
+   "de la máscara de manchas",
+   "de Watchmen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "detective"
+  }
+ },
+ {
+  "id": "el-chapulin-colorado",
+  "name": "El Chapulín Colorado",
+  "attrs": {},
+  "triviaHints": [
+   "del chipote chillón",
+   "de la frase No contaban con mi astucia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer-and-wrench"
   }
  }
 ]

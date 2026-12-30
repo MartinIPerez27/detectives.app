@@ -1,0 +1,842 @@
+[
+ {
+  "id": "obelisco",
+  "name": "Obelisco",
+  "attrs": {},
+  "triviaHints": [
+   "de la avenida 9 de Julio",
+   "donde se festejan los campeonatos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "casa-rosada",
+  "name": "Casa Rosada",
+  "attrs": {},
+  "triviaHints": [
+   "sede del Poder Ejecutivo",
+   "del balcón frente a Plaza de Mayo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "la-bombonera",
+  "name": "La Bombonera",
+  "attrs": {},
+  "triviaHints": [
+   "estadio con forma de caja de bombones",
+   "del barrio de La Boca"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "caminito",
+  "name": "Caminito",
+  "attrs": {},
+  "triviaHints": [
+   "de las casas de colores",
+   "pasaje de La Boca"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "artist-palette"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "teatro-colon",
+  "name": "Teatro Colón",
+  "attrs": {},
+  "triviaHints": [
+   "famoso por su acústica",
+   "teatro lírico porteño"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "violin"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "cabildo",
+  "name": "Cabildo",
+  "attrs": {},
+  "triviaHints": [
+   "donde se reunió la gente en mayo de 1810",
+   "de la Revolución de Mayo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "casa-de-tucuman",
+  "name": "Casa de Tucumán",
+  "attrs": {},
+  "triviaHints": [
+   "donde se firmó la independencia",
+   "de la Casa Histórica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "monumento-a-la-bandera",
+  "name": "Monumento a la Bandera",
+  "attrs": {},
+  "triviaHints": [
+   "que está en Rosario",
+   "a orillas del Paraná junto a Belgrano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "triangular-flag"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "mar-del-plata",
+  "name": "Mar del Plata",
+  "attrs": {},
+  "triviaHints": [
+   "de los lobos marinos de la rambla",
+   "la ciudad feliz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beach-with-umbrella"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "bariloche",
+  "name": "Bariloche",
+  "attrs": {},
+  "triviaHints": [
+   "de los viajes de egresados",
+   "junto al lago Nahuel Huapi"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chocolate-bar"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "ushuaia",
+  "name": "Ushuaia",
+  "attrs": {},
+  "triviaHints": [
+   "llamada la ciudad del fin del mundo",
+   "junto al canal Beagle"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "penguin"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "villa-carlos-paz",
+  "name": "Villa Carlos Paz",
+  "attrs": {},
+  "triviaHints": [
+   "del reloj cucú gigante",
+   "de la temporada de teatro cordobesa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clapper-board"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "asado",
+  "name": "Asado",
+  "attrs": {},
+  "triviaHints": [
+   "que se hace a la parrilla",
+   "del ritual del domingo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cut-of-meat"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "empanada",
+  "name": "Empanada",
+  "attrs": {},
+  "triviaHints": [
+   "con repulgue",
+   "que cambia de relleno según la provincia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dumpling"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "milanesa",
+  "name": "Milanesa",
+  "attrs": {},
+  "triviaHints": [
+   "de carne apanada",
+   "que a la napolitana lleva jamón y queso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "poultry-leg"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "dulce-de-leche",
+  "name": "Dulce de leche",
+  "attrs": {},
+  "triviaHints": [
+   "de leche y azúcar cocidas",
+   "relleno preferido de los alfajores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "honey-pot"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "mate",
+  "name": "Mate",
+  "attrs": {},
+  "triviaHints": [
+   "que se ceba y se comparte",
+   "infusión de yerba con bombilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mate"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "locro",
+  "name": "Locro",
+  "attrs": {},
+  "triviaHints": [
+   "guiso de las fechas patrias",
+   "de maíz y zapallo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pot-of-food"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "choripan",
+  "name": "Choripán",
+  "attrs": {},
+  "triviaHints": [
+   "de chorizo en pan",
+   "clásico de la cancha"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-dog"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "alfajor",
+  "name": "Alfajor",
+  "attrs": {},
+  "triviaHints": [
+   "de dos tapas y relleno",
+   "golosina de kiosco por excelencia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cookie"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "chimichurri",
+  "name": "Chimichurri",
+  "attrs": {},
+  "triviaHints": [
+   "salsa de perejil, ajo y ají",
+   "que acompaña la parrilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-pepper"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "fernet-con-cola",
+  "name": "Fernet con cola",
+  "attrs": {},
+  "triviaHints": [
+   "trago cordobés por adopción",
+   "de la jarra compartida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tumbler-glass"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "provoleta",
+  "name": "Provoleta",
+  "attrs": {},
+  "triviaHints": [
+   "de queso a la parrilla",
+   "que se sirve antes del asado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cheese-wedge"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "medialuna",
+  "name": "Medialuna",
+  "attrs": {},
+  "triviaHints": [
+   "de manteca o de grasa",
+   "del desayuno de café con leche"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "croissant"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "quino",
+  "name": "Quino",
+  "attrs": {},
+  "triviaHints": [
+   "que creó a Mafalda",
+   "dibujante mendocino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "girl"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "borges",
+  "name": "Borges",
+  "attrs": {},
+  "triviaHints": [
+   "autor de Ficciones",
+   "escritor de El Aleph"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "cortazar",
+  "name": "Cortázar",
+  "attrs": {},
+  "triviaHints": [
+   "autor de Rayuela",
+   "escritor de Cronopios"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "open-book"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "rene-favaloro",
+  "name": "René Favaloro",
+  "attrs": {},
+  "triviaHints": [
+   "pionero del bypass",
+   "médico platense"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "anatomical-heart"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "tita-merello",
+  "name": "Tita Merello",
+  "attrs": {},
+  "triviaHints": [
+   "cantante de Se dice de mí",
+   "actriz de Arrabalera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microphone"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "alberto-olmedo",
+  "name": "Alberto Olmedo",
+  "attrs": {},
+  "triviaHints": [
+   "de No toca botón",
+   "cómico rosarino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clown-face"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "maria-elena-walsh",
+  "name": "María Elena Walsh",
+  "attrs": {},
+  "triviaHints": [
+   "de Manuelita la tortuga",
+   "autora de canciones infantiles"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-notes"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "roberto-fontanarrosa",
+  "name": "Roberto Fontanarrosa",
+  "attrs": {},
+  "triviaHints": [
+   "que creó a Inodoro Pereyra",
+   "humorista rosarino de El mundo ha vivido equivocado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "tato-bores",
+  "name": "Tato Bores",
+  "attrs": {},
+  "triviaHints": [
+   "de los monólogos políticos con frac y peluca",
+   "actor cómico del habano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "nini-marshall",
+  "name": "Niní Marshall",
+  "attrs": {},
+  "triviaHints": [
+   "creadora de Catita",
+   "gran cómica de la radio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "performing-arts"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "ricardo-darin",
+  "name": "Ricardo Darín",
+  "attrs": {},
+  "triviaHints": [
+   "protagonista de Nueve reinas",
+   "actor de El Eternauta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clapper-board"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "mirtha-legrand",
+  "name": "Mirtha Legrand",
+  "attrs": {},
+  "triviaHints": [
+   "de los almuerzos televisivos",
+   "conductora de la mesa más famosa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fork-and-knife-with-plate"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "bandera-argentina",
+  "name": "Bandera argentina",
+  "attrs": {},
+  "triviaHints": [
+   "celeste y blanca con un sol",
+   "creada por Belgrano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "triangular-flag"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "himno-nacional",
+  "name": "Himno Nacional",
+  "attrs": {},
+  "triviaHints": [
+   "escrito por Vicente López y Planes",
+   "que pide oír el grito sagrado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-score"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "hornero",
+  "name": "Hornero",
+  "attrs": {},
+  "triviaHints": [
+   "ave nacional",
+   "que construye su nido de barro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "ceibo",
+  "name": "Ceibo",
+  "attrs": {},
+  "triviaHints": [
+   "flor nacional",
+   "de color rojo intenso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hibiscus"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "escarapela",
+  "name": "Escarapela",
+  "attrs": {},
+  "triviaHints": [
+   "que se usa en el pecho en las fechas patrias",
+   "de cintas celestes y blancas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rosette"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "el-gaucho",
+  "name": "El gaucho",
+  "attrs": {},
+  "triviaHints": [
+   "jinete de las pampas",
+   "del Martín Fierro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cowboy-hat-face"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "bombo-leguero",
+  "name": "Bombo legüero",
+  "attrs": {},
+  "triviaHints": [
+   "que según dicen se oye a leguas",
+   "instrumento del folclore santiagueño"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "drum"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "bandoneon",
+  "name": "Bandoneón",
+  "attrs": {},
+  "triviaHints": [
+   "instrumento del tango",
+   "de fuelle y botones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "accordion"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "boleadoras",
+  "name": "Boleadoras",
+  "attrs": {},
+  "triviaHints": [
+   "de tres bolas atadas con tientos",
+   "para enlazar animales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yarn"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "poncho",
+  "name": "Poncho",
+  "attrs": {},
+  "triviaHints": [
+   "abrigo con una abertura para la cabeza",
+   "tejido del norte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scarf"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "fileteado",
+  "name": "Fileteado",
+  "attrs": {},
+  "triviaHints": [
+   "arte porteño de volutas y colores",
+   "que adornaba carros y colectivos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "paintbrush"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "el-truco",
+  "name": "El truco",
+  "attrs": {},
+  "triviaHints": [
+   "juego de cartas con envido",
+   "donde se canta flor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flower-playing-cards"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "cerro-de-los-siete-colores",
+  "name": "Cerro de los Siete Colores",
+  "attrs": {},
+  "triviaHints": [
+   "que se ve desde Purmamarca",
+   "postal de la Quebrada jujeña"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rainbow"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "puerto-madero",
+  "name": "Puerto Madero",
+  "attrs": {},
+  "triviaHints": [
+   "del Puente de la Mujer",
+   "de los viejos diques reciclados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "vitel-tone",
+  "name": "Vitel toné",
+  "attrs": {},
+  "triviaHints": [
+   "de carne fría con salsa de atún",
+   "que no falta en Navidad"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fish"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "humita",
+  "name": "Humita",
+  "attrs": {},
+  "triviaHints": [
+   "de choclo rallado",
+   "que se envuelve en chala"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear-of-corn"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "torta-frita",
+  "name": "Torta frita",
+  "attrs": {},
+  "triviaHints": [
+   "masa frita de los días de lluvia",
+   "que acompaña el mate en el campo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "doughnut"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "chocotorta",
+  "name": "Chocotorta",
+  "attrs": {},
+  "triviaHints": [
+   "de galletitas de chocolate y crema",
+   "que no necesita horno"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "birthday-cake"
+  },
+  "kind": "comida"
+ },
+ {
+  "id": "juana-manso",
+  "name": "Juana Manso",
+  "attrs": {},
+  "triviaHints": [
+   "educadora pionera del siglo diecinueve",
+   "aliada de Sarmiento en las escuelas mixtas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "luca-prodan",
+  "name": "Luca Prodan",
+  "attrs": {},
+  "triviaHints": [
+   "cantante italiano que lideró Sumo",
+   "pelado de la ginebra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "guitar"
+  },
+  "kind": "persona"
+ },
+ {
+  "id": "la-sortija",
+  "name": "La sortija",
+  "attrs": {},
+  "triviaHints": [
+   "que se saca en la calesita",
+   "premio de una vuelta gratis"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "el-sifon",
+  "name": "El sifón",
+  "attrs": {},
+  "triviaHints": [
+   "de soda sobre la mesa",
+   "que repartía el sodero"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cup-with-straw"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "el-guardapolvo-blanco",
+  "name": "El guardapolvo blanco",
+  "attrs": {},
+  "triviaHints": [
+   "uniforme de la escuela pública",
+   "que iguala a los chicos en el aula"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coat"
+  },
+  "kind": "simbolo"
+ },
+ {
+  "id": "la-pelota-de-trapo",
+  "name": "La pelota de trapo",
+  "attrs": {},
+  "triviaHints": [
+   "juguete de potrero",
+   "hecha con medias viejas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "simbolo"
+ }
+]

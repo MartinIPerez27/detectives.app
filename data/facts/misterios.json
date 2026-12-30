@@ -8,7 +8,8 @@
    "tipo": "zona de desapariciones"
   },
   "triviaHints": [
-   "del vuelo 19 perdido"
+   "del vuelo 19 perdido",
+   "zona del Atlántico donde se pierden naves"
   ],
   "visual": {
    "type": "icon",
@@ -25,7 +26,8 @@
    "tipo": "barco abandonado"
   },
   "triviaHints": [
-   "del bergantín hallado sin tripulación"
+   "del bergantín hallado sin tripulación",
+   "hallado a la deriva en 1872"
   ],
   "visual": {
    "type": "icon",
@@ -42,7 +44,8 @@
    "tipo": "expedición trágica"
   },
   "triviaHints": [
-   "de la carpa cortada desde adentro"
+   "de la carpa cortada desde adentro",
+   "de los esquiadores muertos en los Urales"
   ],
   "visual": {
    "type": "icon",
@@ -59,7 +62,8 @@
    "tipo": "vuelo perdido"
   },
   "triviaHints": [
-   "de la aviadora que intentaba dar la vuelta al mundo"
+   "de la aviadora que intentaba dar la vuelta al mundo",
+   "aviadora perdida en el Pacífico"
   ],
   "visual": {
    "type": "icon",
@@ -76,7 +80,8 @@
    "tipo": "secuestro aéreo"
   },
   "triviaHints": [
-   "del hombre que saltó en paracaídas con el rescate"
+   "del hombre que saltó en paracaídas con el rescate",
+   "secuestrador que saltó con el dinero"
   ],
   "visual": {
    "type": "icon",
@@ -93,7 +98,8 @@
    "tipo": "libro indescifrable"
   },
   "triviaHints": [
-   "ilustrado con plantas que no existen"
+   "ilustrado con plantas que no existen",
+   "libro en un idioma indescifrado"
   ],
   "visual": {
    "type": "icon",
@@ -110,7 +116,8 @@
    "tipo": "geoglifos"
   },
   "triviaHints": [
-   "visibles desde el aire"
+   "visibles desde el aire",
+   "dibujos gigantes en el desierto peruano"
   ],
   "visual": {
    "type": "icon",
@@ -127,7 +134,8 @@
    "tipo": "estatuas gigantes"
   },
   "triviaHints": [
-   "que miran tierra adentro"
+   "que miran tierra adentro",
+   "cabezas gigantes de la isla de Pascua"
   ],
   "visual": {
    "type": "icon",
@@ -144,7 +152,8 @@
    "tipo": "monumento megalítico"
   },
   "triviaHints": [
-   "del círculo de piedras"
+   "del círculo de piedras",
+   "círculo de piedras de Inglaterra"
   ],
   "visual": {
    "type": "icon",
@@ -161,7 +170,8 @@
    "tipo": "artefacto antiguo"
   },
   "triviaHints": [
-   "de la computadora analógica hallada en un naufragio"
+   "de la computadora analógica hallada en un naufragio",
+   "mecanismo griego hallado en un naufragio"
   ],
   "visual": {
    "type": "icon",
@@ -178,7 +188,8 @@
    "tipo": "ciudad perdida"
   },
   "triviaHints": [
-   "que describió Platón"
+   "que describió Platón",
+   "isla hundida que describió Platón"
   ],
   "visual": {
    "type": "icon",
@@ -195,7 +206,8 @@
    "tipo": "tesoro buscado"
   },
   "triviaHints": [
-   "de la ciudad de oro"
+   "de la ciudad de oro",
+   "leyenda de la ciudad de oro"
   ],
   "visual": {
    "type": "icon",
@@ -212,7 +224,8 @@
    "tipo": "colonia desvanecida"
   },
   "triviaHints": [
-   "de la palabra Croatoan"
+   "de la palabra Croatoan",
+   "colonia inglesa que se esfumó"
   ],
   "visual": {
    "type": "icon",
@@ -229,7 +242,8 @@
    "tipo": "señal de radio"
   },
   "triviaHints": [
-   "anotada al margen de una hoja"
+   "anotada al margen de una hoja",
+   "captada por un radiotelescopio en 1977"
   ],
   "visual": {
    "type": "icon",
@@ -246,7 +260,8 @@
    "tipo": "explosión aérea"
   },
   "triviaHints": [
-   "que arrasó miles de kilómetros de bosque"
+   "que arrasó miles de kilómetros de bosque",
+   "explosión que arrasó un bosque siberiano"
   ],
   "visual": {
    "type": "icon",
@@ -263,7 +278,8 @@
    "tipo": "reliquia debatida"
   },
   "triviaHints": [
-   "fechada con carbono 14"
+   "fechada con carbono 14",
+   "lienzo con la figura de un hombre"
   ],
   "visual": {
    "type": "icon",
@@ -280,7 +296,8 @@
    "tipo": "identidad incierta"
   },
   "triviaHints": [
-   "del joven que apareció sin saber hablar bien"
+   "del joven que apareció sin saber hablar bien",
+   "joven aparecido de la nada en Núremberg"
   ],
   "visual": {
    "type": "icon",
@@ -297,7 +314,8 @@
    "tipo": "preso anónimo"
   },
   "triviaHints": [
-   "encerrado en la Bastilla"
+   "encerrado en la Bastilla",
+   "prisionero de Luis XIV"
   ],
   "visual": {
    "type": "icon",
@@ -314,7 +332,8 @@
    "tipo": "príncipes perdidos"
   },
   "triviaHints": [
-   "de los dos hermanos encerrados por su tío"
+   "de los dos hermanos encerrados por su tío",
+   "de los niños desaparecidos en la Torre de Londres"
   ],
   "visual": {
    "type": "icon",
@@ -331,7 +350,8 @@
    "tipo": "fareros esfumados"
   },
   "triviaHints": [
-   "de tres guardias que nunca aparecieron"
+   "de tres guardias que nunca aparecieron",
+   "de los tres fareros desaparecidos"
   ],
   "visual": {
    "type": "icon",
@@ -348,7 +368,8 @@
    "tipo": "avión perdido"
   },
   "triviaHints": [
-   "que salió de Kuala Lumpur"
+   "que salió de Kuala Lumpur",
+   "avión de Malaysia perdido en 2014"
   ],
   "visual": {
    "type": "icon",
@@ -365,7 +386,8 @@
    "tipo": "robo de arte"
   },
   "triviaHints": [
-   "del museo que dejó los marcos vacíos"
+   "del museo que dejó los marcos vacíos",
+   "del robo al museo de Boston"
   ],
   "visual": {
    "type": "icon",
@@ -382,7 +404,8 @@
    "tipo": "hurto célebre"
   },
   "triviaHints": [
-   "de Vincenzo Peruggia"
+   "de Vincenzo Peruggia",
+   "robo del Louvre en 1911"
   ],
   "visual": {
    "type": "icon",
@@ -399,7 +422,8 @@
    "tipo": "fuga sin rastro"
   },
   "triviaHints": [
-   "de las cabezas de papel maché"
+   "de las cabezas de papel maché",
+   "de la fuga con cabezas de papel maché"
   ],
   "visual": {
    "type": "icon",
@@ -416,7 +440,8 @@
    "tipo": "heredera perdida"
   },
   "triviaHints": [
-   "que salió a comprar un libro y no volvió"
+   "que salió a comprar un libro y no volvió",
+   "heredera esfumada en Nueva York"
   ],
   "visual": {
    "type": "icon",
@@ -433,7 +458,8 @@
    "tipo": "ausencia de once días"
   },
   "triviaHints": [
-   "de la escritora que reapareció en un hotel"
+   "de la escritora que reapareció en un hotel",
+   "de los once días perdida una escritora"
   ],
   "visual": {
    "type": "icon",
@@ -450,7 +476,8 @@
    "tipo": "cuerpo sin nombre"
   },
   "triviaHints": [
-   "del papel que decía Tamam Shud"
+   "del papel que decía Tamam Shud",
+   "del hombre sin nombre en una playa australiana"
   ],
   "visual": {
    "type": "icon",
@@ -467,7 +494,8 @@
    "tipo": "luces inexplicadas"
   },
   "triviaHints": [
-   "vistas en un valle"
+   "vistas en un valle",
+   "fenómeno luminoso de un valle noruego"
   ],
   "visual": {
    "type": "icon",
@@ -484,7 +512,8 @@
    "tipo": "acertijo cifrado"
   },
   "triviaHints": [
-   "del logo de la chicharra"
+   "del logo de la chicharra",
+   "acertijos anónimos en internet"
   ],
   "visual": {
    "type": "icon",
@@ -501,7 +530,8 @@
    "tipo": "intrusión televisiva"
   },
   "triviaHints": [
-   "del enmascarado que interrumpió la señal"
+   "del enmascarado que interrumpió la señal",
+   "interrupción pirata de la televisión de Chicago"
   ],
   "visual": {
    "type": "icon",
@@ -518,7 +548,8 @@
    "tipo": "tesoro enterrado"
   },
   "triviaHints": [
-   "del pozo que se inunda al excavar"
+   "del pozo que se inunda al excavar",
+   "del pozo del tesoro en Canadá"
   ],
   "visual": {
    "type": "icon",
@@ -535,7 +566,8 @@
    "tipo": "criatura temida"
   },
   "triviaHints": [
-   "del supuesto atacante de ganado"
+   "del supuesto atacante de ganado",
+   "criatura que ataca ganado"
   ],
   "visual": {
    "type": "icon",
@@ -552,7 +584,8 @@
    "tipo": "profanación"
   },
   "triviaHints": [
-   "del robo en una bóveda"
+   "del robo en una bóveda",
+   "de la profanación de una tumba en 1987"
   ],
   "visual": {
    "type": "icon",
@@ -569,7 +602,8 @@
    "tipo": "avistamiento"
   },
   "triviaHints": [
-   "de las luces vistas desde una estancia"
+   "de las luces vistas desde una estancia",
+   "avistamiento tucumano de 1963"
   ],
   "visual": {
    "type": "icon",
@@ -586,7 +620,8 @@
    "tipo": "supuesto ovni"
   },
   "triviaHints": [
-   "del globo que dijeron meteorológico"
+   "del globo que dijeron meteorológico",
+   "del objeto caído en Nuevo México"
   ],
   "visual": {
    "type": "icon",
@@ -603,7 +638,8 @@
    "tipo": "criatura esquiva"
   },
   "triviaHints": [
-   "de la foto del cirujano"
+   "de la foto del cirujano",
+   "criatura escocesa apodada Nessie"
   ],
   "visual": {
    "type": "icon",
@@ -637,7 +673,8 @@
    "tipo": "leyenda lacustre"
   },
   "triviaHints": [
-   "la criatura del Nahuel Huapi"
+   "la criatura del Nahuel Huapi",
+   "criatura del lago Nahuel Huapi"
   ],
   "visual": {
    "type": "icon",
@@ -671,12 +708,234 @@
    "tipo": "sellos sin descifrar"
   },
   "triviaHints": [
-   "de arcilla con signos en espiral"
+   "de arcilla con signos en espiral",
+   "disco cretense de signos sin descifrar"
   ],
   "visual": {
    "type": "icon",
    "value": "cyclone"
   },
   "year": 1910
+ },
+ {
+  "id": "caso-nisman",
+  "name": "Caso Nisman",
+  "attrs": {},
+  "triviaHints": [
+   "del fiscal hallado muerto en 2015",
+   "que había denunciado el memorándum con Irán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  }
+ },
+ {
+  "id": "caso-garcia-belsunce",
+  "name": "Caso García Belsunce",
+  "attrs": {},
+  "triviaHints": [
+   "del crimen en el country Carmel",
+   "de María Marta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  }
+ },
+ {
+  "id": "círculos-en-los-cultivos",
+  "name": "Círculos en los cultivos",
+  "attrs": {},
+  "triviaHints": [
+   "de los dibujos que aparecen en campos sembrados",
+   "de las figuras en los trigales ingleses"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sheaf-of-rice"
+  }
+ },
+ {
+  "id": "desaparicion-de-julio-lopez",
+  "name": "Desaparición de Julio López",
+  "attrs": {},
+  "triviaHints": [
+   "del testigo desaparecido en 2006",
+   "de La Plata"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-hand"
+  }
+ },
+ {
+  "id": "el-crimen-de-nora-dalmasso",
+  "name": "El crimen de Nora Dalmasso",
+  "attrs": {},
+  "triviaHints": [
+   "del crimen en Río Cuarto de 2006",
+   "que sacudió a un barrio cordobés"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "window"
+  }
+ },
+ {
+  "id": "jimmy-hoffa",
+  "name": "Jimmy Hoffa",
+  "attrs": {},
+  "triviaHints": [
+   "del sindicalista esfumado en Detroit",
+   "de los camioneros estadounidenses, visto por última vez en 1975"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "briefcase"
+  }
+ },
+ {
+  "id": "luz-mala",
+  "name": "Luz mala",
+  "attrs": {},
+  "triviaHints": [
+   "del resplandor nocturno en el campo",
+   "que los gauchos atribuían a almas en pena"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  }
+ },
+ {
+  "id": "la-ciudad-de-los-cesares",
+  "name": "La ciudad de los Césares",
+  "attrs": {},
+  "triviaHints": [
+   "de la ciudad de oro buscada en la Patagonia",
+   "que nunca apareció"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  }
+ },
+ {
+  "id": "ovni-de-victoria",
+  "name": "Ovni de Victoria",
+  "attrs": {},
+  "triviaHints": [
+   "de las luces sobre una ciudad entrerriana",
+   "del museo ovni junto al Paraná"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  }
+ },
+ {
+  "id": "jack-el-destripador",
+  "name": "Jack el Destripador",
+  "attrs": {},
+  "triviaHints": [
+   "del asesino nunca identificado de Whitechapel",
+   "de Londres en 1888"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kitchen-knife"
+  }
+ },
+ {
+  "id": "asesino-del-zodiaco",
+  "name": "Asesino del Zodíaco",
+  "attrs": {},
+  "triviaHints": [
+   "de las cartas cifradas",
+   "que aterrorizó California"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "input-symbols"
+  }
+ },
+ {
+  "id": "esferas-de-costa-rica",
+  "name": "Esferas de Costa Rica",
+  "attrs": {},
+  "triviaHints": [
+   "de las bolas de piedra casi perfectas",
+   "de piedras redondas halladas en el Diquís"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rock"
+  }
+ },
+ {
+  "id": "la-dalia-negra",
+  "name": "La Dalia Negra",
+  "attrs": {},
+  "triviaHints": [
+   "del crimen de Elizabeth Short",
+   "de Los Ángeles en 1947"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "white-flower"
+  }
+ },
+ {
+  "id": "el-ruido-bloop",
+  "name": "El ruido Bloop",
+  "attrs": {},
+  "triviaHints": [
+   "del sonido submarino captado en 1997",
+   "que resultó ser hielo al quebrarse"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "speaker-high-volume"
+  }
+ },
+ {
+  "id": "lluvia-de-peces-de-yoro",
+  "name": "Lluvia de peces de Yoro",
+  "attrs": {},
+  "triviaHints": [
+   "del fenómeno anual en Honduras",
+   "donde dicen que llueven peces"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fish"
+  }
+ },
+ {
+  "id": "gran-piramide",
+  "name": "Gran Pirámide",
+  "attrs": {},
+  "triviaHints": [
+   "de sus cámaras y vacíos sin explicar",
+   "de Guiza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert"
+  }
+ },
+ {
+  "id": "bigfoot",
+  "name": "Bigfoot",
+  "attrs": {},
+  "triviaHints": [
+   "gigante peludo de Norteamérica",
+   "también llamado Sasquatch"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "footprints"
+  }
  }
 ]

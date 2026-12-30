@@ -53,7 +53,7 @@ const SPECS: Record<string, Spec> = {
     flavor: NOTES,
   },
   asesinos_seriales: {
-    entity: { label: 'Archivo', icon: '', verb: 'abrió el expediente «{x}»', know: 'abrió el archivo del asesino apodado {x}' },
+    entity: { label: 'Archivo', icon: '', verb: 'abrió el expediente «{x}»', know: 'abrió el expediente de alguien {x}' },
     flavor: NOTES,
   },
   misterios: {
@@ -62,6 +62,11 @@ const SPECS: Record<string, Spec> = {
   },
   biblia: {
     entity: { label: 'Personaje', icon: '', verb: 'leyó sobre {x}', know: 'leyó sobre el personaje {x}' },
+    kinds: {
+      personaje: { label: 'Personaje', icon: '', verb: 'leyó sobre {x}', know: 'leyó sobre el personaje {x}' },
+      lugar: { label: 'Lugar', icon: '', verb: 'peregrinó a {x}', know: 'peregrinó al lugar {x}' },
+      milagro: { label: 'Relato', icon: '', verb: 'escuchó «{x}»', know: 'escuchó el relato {x}' },
+    },
     flavor: NOTES,
   },
   deportes: {
@@ -70,6 +75,12 @@ const SPECS: Record<string, Spec> = {
   },
   geografia: {
     entity: { label: 'Destino', icon: 'map-pin', verb: 'fue a {x}', know: 'fue al país {x}' },
+    kinds: {
+      pais: { label: 'Destino', icon: 'map-pin', verb: 'fue a {x}', know: 'fue al país {x}' },
+      ciudad: { label: 'Ciudad', icon: '', verb: 'paseó por {x}', know: 'paseó por la ciudad {x}' },
+      natural: { label: 'Paisaje', icon: '', verb: 'fotografió: {x}', know: 'fotografió el lugar {x}' },
+      provincia: { label: 'Provincia', icon: '', verb: 'recorrió {x}', know: 'recorrió la provincia {x}' },
+    },
     flavor: { label: 'Viajó en', icon: 'plane', verb: 'viajó en {x}', values: [['plane', 'avión', 'plane'], ['ship', 'barco', 'ship'], ['train', 'tren', 'train-front'], ['car', 'auto', 'car'], ['bike', 'bici', 'bike'], ['bus', 'micro', 'bus']] },
   },
   marcas: {
@@ -115,6 +126,20 @@ const SPECS: Record<string, Spec> = {
       circuito: { label: 'Circuito', icon: '', verb: 'viajó a {x}', know: 'viajó al circuito {x}' },
     },
     flavor: PAY,
+  },
+  argentina: {
+    entity: { label: 'Argentina', icon: '', verb: 'eligió {x}', know: 'eligió algo muy argentino {x}' },
+    kinds: {
+      lugar: { label: 'Lugar', icon: '', verb: 'visitó: {x}', know: 'visitó el lugar {x}' },
+      comida: { label: 'Comida', icon: '', verb: 'probó: {x}', know: 'probó algo {x}' },
+      persona: { label: 'Figura', icon: '', verb: 'admira a {x}', know: 'admira a alguien {x}' },
+      simbolo: { label: 'Símbolo', icon: '', verb: 'dibujó: {x}', know: 'dibujó algo {x}' },
+    },
+    flavor: TRAVEL,
+  },
+  animales: {
+    entity: { label: 'Animal', icon: '', verb: 'vio: {x}', know: 'vio un animal {x}' },
+    flavor: NOTES,
   },
 };
 
@@ -176,6 +201,8 @@ function deal(categoryId: string, facts: Fact[], id: number): { kind: string; ch
   }
   return { kind, chosen };
 }
+
+const inline = (hint: string) => (/^(que|de|del|donde|cuy[oa]|con|a quien|al que|sobre|en (la|el) que|junto|para|tan) /.test(hint) ? hint : `(«${hint}»)`);
 
 export function buildLevel(categoryId: string, facts: Fact[], id: number, attempt = 0): Level {
   const spec = SPECS[categoryId];
@@ -307,7 +334,7 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
     const who: Ref = [0, solution[0].findIndex((m) => m === mask(target))];
     const hints = chosen[v].triviaHints;
     const fact = hints[Math.floor(rand() * hints.length)];
-    const hint = categoryId === 'asesinos_seriales' ? `${chosen[v].attrs.apodo}, ${fact}` : fact;
+    const hint = inline(fact);
     if (who[1] >= 0) {
       clues.push({ type: 'same', refs: [who, target], know: true, text: `**${label(who)}** ${entity.know.replace('{x}', hint)}.` });
     }

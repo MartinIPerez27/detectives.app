@@ -7,7 +7,8 @@
    "obra": "Abu Simbel"
   },
   "triviaHints": [
-   "del tratado de paz con los hititas"
+   "del tratado de paz con los hititas",
+   "que hizo tallar los templos de Abu Simbel"
   ],
   "visual": {
    "type": "icon",
@@ -22,7 +23,8 @@
    "obra": "Gran Pirámide"
   },
   "triviaHints": [
-   "faraón de la mayor pirámide de Guiza"
+   "faraón de la mayor pirámide de Guiza",
+   "de la cuarta dinastía egipcia"
   ],
   "visual": {
    "type": "icon",
@@ -37,7 +39,8 @@
    "obra": "Tumba intacta"
   },
   "triviaHints": [
-   "cuya tumba halló Howard Carter"
+   "cuya tumba halló Howard Carter",
+   "el faraón niño"
   ],
   "visual": {
    "type": "icon",
@@ -52,7 +55,8 @@
    "obra": "Alianza con Roma"
   },
   "triviaHints": [
-   "que según la historia murió por un áspid"
+   "que según la historia murió por un áspid",
+   "última reina del Egipto ptolemaico"
   ],
   "visual": {
    "type": "icon",
@@ -82,7 +86,8 @@
    "obra": "Culto a Atón"
   },
   "triviaHints": [
-   "que impuso el culto al disco solar"
+   "que impuso el culto al disco solar",
+   "que impuso el culto a Atón"
   ],
   "visual": {
    "type": "icon",
@@ -97,7 +102,8 @@
    "obra": "Código de leyes"
   },
   "triviaHints": [
-   "del ojo por ojo"
+   "del ojo por ojo",
+   "de un famoso código de leyes"
   ],
   "visual": {
    "type": "icon",
@@ -106,13 +112,14 @@
  },
  {
   "id": "nabucodonosor-ii",
-  "name": "Nabucodonosor II",
+  "name": "Nabucodonosor",
   "attrs": {
    "civilizacion": "Imperio neobabilónico",
    "obra": "Puerta de Ishtar"
   },
   "triviaHints": [
-   "al que se le atribuyen los jardines colgantes"
+   "al que se le atribuyen los jardines colgantes",
+   "de los jardines colgantes"
   ],
   "visual": {
    "type": "icon",
@@ -127,7 +134,8 @@
    "obra": "Murallas de Uruk"
   },
   "triviaHints": [
-   "héroe de la epopeya más antigua"
+   "héroe de la epopeya más antigua",
+   "rey de Uruk que buscó la inmortalidad"
   ],
   "visual": {
    "type": "icon",
@@ -142,7 +150,8 @@
    "obra": "Primer imperio"
   },
   "triviaHints": [
-   "que según la leyenda fue abandonado en una canasta"
+   "que según la leyenda fue abandonado en una canasta",
+   "fundador del imperio de Acad"
   ],
   "visual": {
    "type": "icon",
@@ -157,7 +166,8 @@
    "obra": "Biblioteca de Nínive"
   },
   "triviaHints": [
-   "que reunió miles de tablillas"
+   "que reunió miles de tablillas",
+   "de la gran biblioteca de Nínive"
   ],
   "visual": {
    "type": "icon",
@@ -172,7 +182,8 @@
    "obra": "Cilindro de Ciro"
   },
   "triviaHints": [
-   "que permitió volver a los judíos de Babilonia"
+   "que permitió volver a los judíos de Babilonia",
+   "fundador del imperio persa"
   ],
   "visual": {
    "type": "icon",
@@ -202,7 +213,8 @@
    "obra": "Paso de las Termópilas"
   },
   "triviaHints": [
-   "que hizo azotar el mar"
+   "que hizo azotar el mar",
+   "que cruzó el Helesponto para invadir Grecia"
   ],
   "visual": {
    "type": "icon",
@@ -217,7 +229,8 @@
    "obra": "Defensa de los 300"
   },
   "triviaHints": [
-   "rey que cayó en las Termópilas"
+   "rey que cayó en las Termópilas",
+   "que resistió en las Termópilas"
   ],
   "visual": {
    "type": "icon",
@@ -232,7 +245,8 @@
    "obra": "Partenón"
   },
   "triviaHints": [
-   "que dio nombre a su siglo"
+   "que dio nombre a su siglo",
+   "gobernante del siglo de oro de Atenas"
   ],
   "visual": {
    "type": "icon",
@@ -262,7 +276,8 @@
    "obra": "La República"
   },
   "triviaHints": [
-   "de la alegoría de la caverna"
+   "de la alegoría de la caverna",
+   "que fundó la Academia"
   ],
   "visual": {
    "type": "icon",
@@ -277,7 +292,8 @@
    "obra": "La Lógica"
   },
   "triviaHints": [
-   "maestro de Alejandro"
+   "maestro de Alejandro",
+   "maestro de Alejandro Magno"
   ],
   "visual": {
    "type": "icon",
@@ -292,7 +308,8 @@
    "obra": "Imperio hasta la India"
   },
   "triviaHints": [
-   "que montaba a Bucéfalo"
+   "que montaba a Bucéfalo",
+   "que domó a Bucéfalo"
   ],
   "visual": {
    "type": "icon",
@@ -307,7 +324,8 @@
    "obra": "Principio de flotación"
   },
   "triviaHints": [
-   "que gritó eureka"
+   "que gritó eureka",
+   "sabio de Siracusa"
   ],
   "visual": {
    "type": "icon",
@@ -322,7 +340,8 @@
    "obra": "La Ilíada"
   },
   "triviaHints": [
-   "poeta ciego de la guerra de Troya"
+   "poeta ciego de la guerra de Troya",
+   "a quien se atribuye la Odisea"
   ],
   "visual": {
    "type": "icon",
@@ -337,7 +356,8 @@
    "obra": "Paz romana"
   },
   "triviaHints": [
-   "primer emperador de Roma"
+   "primer emperador de Roma",
+   "primer emperador romano"
   ],
   "visual": {
    "type": "icon",
@@ -352,7 +372,8 @@
    "obra": "Casa Dorada"
   },
   "triviaHints": [
-   "emperador durante el gran incendio"
+   "emperador durante el gran incendio",
+   "emperador durante el gran incendio de Roma"
   ],
   "visual": {
    "type": "icon",
@@ -367,7 +388,8 @@
    "obra": "Columna conmemorativa"
   },
   "triviaHints": [
-   "que conquistó Dacia"
+   "que conquistó Dacia",
+   "que llevó Roma a su máxima extensión"
   ],
   "visual": {
    "type": "icon",
@@ -382,7 +404,8 @@
    "obra": "Muralla del norte"
   },
   "triviaHints": [
-   "que frenó a los pictos con piedra"
+   "que frenó a los pictos con piedra",
+   "de un muro en Britania"
   ],
   "visual": {
    "type": "icon",
@@ -397,7 +420,8 @@
    "obra": "Edicto de Milán"
   },
   "triviaHints": [
-   "que refundó Bizancio con su nombre"
+   "que refundó Bizancio con su nombre",
+   "que legalizó el cristianismo"
   ],
   "visual": {
    "type": "icon",
@@ -412,7 +436,8 @@
    "obra": "Meditaciones"
   },
   "triviaHints": [
-   "emperador filósofo estoico"
+   "emperador filósofo estoico",
+   "emperador filósofo de las Meditaciones"
   ],
   "visual": {
    "type": "icon",
@@ -427,7 +452,8 @@
    "obra": "Coliseo"
   },
   "triviaHints": [
-   "que puso impuesto a la orina"
+   "que puso impuesto a la orina",
+   "que mandó construir el Coliseo"
   ],
   "visual": {
    "type": "icon",
@@ -442,7 +468,8 @@
    "obra": "Revuelta de Capua"
   },
   "triviaHints": [
-   "gladiador que desafió a Roma"
+   "gladiador que desafió a Roma",
+   "gladiador que lideró una rebelión de esclavos"
   ],
   "visual": {
    "type": "icon",
@@ -457,7 +484,8 @@
    "obra": "Catilinarias"
   },
   "triviaHints": [
-   "el orador más famoso de Roma"
+   "el orador más famoso de Roma",
+   "el gran orador de Roma"
   ],
   "visual": {
    "type": "icon",
@@ -472,7 +500,8 @@
    "obra": "Invasión de Italia"
   },
   "triviaHints": [
-   "llamado el azote de Dios"
+   "llamado el azote de Dios",
+   "rey de los hunos"
   ],
   "visual": {
    "type": "icon",
@@ -487,7 +516,8 @@
    "obra": "Santa Sofía"
   },
   "triviaHints": [
-   "que compiló el derecho romano"
+   "que compiló el derecho romano",
+   "que levantó Santa Sofía"
   ],
   "visual": {
    "type": "icon",
@@ -502,7 +532,8 @@
    "obra": "Guerreros de terracota"
   },
   "triviaHints": [
-   "primer emperador chino"
+   "primer emperador chino",
+   "del ejército de terracota"
   ],
   "visual": {
    "type": "icon",
@@ -517,7 +548,8 @@
    "obra": "Analectas"
   },
   "triviaHints": [
-   "maestro de la armonía y el respeto"
+   "maestro de la armonía y el respeto",
+   "maestro chino de las Analectas"
   ],
   "visual": {
    "type": "icon",
@@ -532,7 +564,8 @@
    "obra": "Pilares con edictos"
   },
   "triviaHints": [
-   "que abrazó el budismo tras Kalinga"
+   "que abrazó el budismo tras Kalinga",
+   "emperador indio que abrazó el budismo"
   ],
   "visual": {
    "type": "icon",
@@ -547,7 +580,8 @@
    "obra": "Templo de las Inscripciones"
   },
   "triviaHints": [
-   "de la célebre lápida esculpida"
+   "de la célebre lápida esculpida",
+   "rey maya de Palenque"
   ],
   "visual": {
    "type": "icon",
@@ -562,7 +596,8 @@
    "obra": "Machu Picchu"
   },
   "triviaHints": [
-   "que transformó el Cusco"
+   "que transformó el Cusco",
+   "que engrandeció el imperio inca"
   ],
   "visual": {
    "type": "icon",
@@ -577,7 +612,8 @@
    "obra": "Gran Tenochtitlán"
   },
   "triviaHints": [
-   "que recibió a los españoles"
+   "que recibió a los españoles",
+   "soberano mexica que recibió a Cortés"
   ],
   "visual": {
    "type": "icon",
@@ -592,7 +628,8 @@
    "obra": "Palacio de Cnosos"
   },
   "triviaHints": [
-   "del laberinto"
+   "del laberinto",
+   "legendario rey de Creta"
   ],
   "visual": {
    "type": "icon",
@@ -607,7 +644,8 @@
    "obra": "Primer Templo"
   },
   "triviaHints": [
-   "famoso por su sabiduría"
+   "famoso por su sabiduría",
+   "célebre por su sabiduría"
   ],
   "visual": {
    "type": "icon",
@@ -622,11 +660,246 @@
    "obra": "Reino del desierto"
   },
   "triviaHints": [
-   "reina que desafió a Aureliano"
+   "reina que desafió a Aureliano",
+   "reina de Palmira que desafió a Roma"
   ],
   "visual": {
    "type": "icon",
    "value": "camel"
+  }
+ },
+ {
+  "id": "ragnar",
+  "name": "Ragnar",
+  "attrs": {},
+  "triviaHints": [
+   "legendario rey vikingo de las sagas",
+   "de los calzones peludos según las sagas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  }
+ },
+ {
+  "id": "leif-erikson",
+  "name": "Leif Erikson",
+  "attrs": {},
+  "triviaHints": [
+   "vikingo que llegó a América antes que Colón",
+   "hijo de Erik el Rojo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "compass"
+  }
+ },
+ {
+  "id": "erik-el-rojo",
+  "name": "Erik el Rojo",
+  "attrs": {},
+  "triviaHints": [
+   "que colonizó Groenlandia",
+   "explorador desterrado de Islandia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ice"
+  }
+ },
+ {
+  "id": "harald-hardrada",
+  "name": "Harald Hardrada",
+  "attrs": {},
+  "triviaHints": [
+   "rey noruego que cayó en Stamford Bridge",
+   "que sirvió en la guardia varega de Bizancio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "axe"
+  }
+ },
+ {
+  "id": "dido",
+  "name": "Dido",
+  "attrs": {},
+  "triviaHints": [
+   "fundadora legendaria de Cartago",
+   "reina de la Eneida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  }
+ },
+ {
+  "id": "hiram-de-tiro",
+  "name": "Hiram de Tiro",
+  "attrs": {},
+  "triviaHints": [
+   "rey fenicio que envió cedros a Jerusalén",
+   "aliado de Salomón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "deciduous-tree"
+  }
+ },
+ {
+  "id": "soliman",
+  "name": "Solimán",
+  "attrs": {},
+  "triviaHints": [
+   "sultán otomano llamado el Magnífico",
+   "que sitió Viena en 1529"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "mehmed-ii",
+  "name": "Mehmed II",
+  "attrs": {},
+  "triviaHints": [
+   "que conquistó Constantinopla en 1453",
+   "apodado el Conquistador"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  }
+ },
+ {
+  "id": "osman-i",
+  "name": "Osmán I",
+  "attrs": {},
+  "triviaHints": [
+   "que fundó la dinastía otomana",
+   "que da nombre a los otomanos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bow-and-arrow"
+  }
+ },
+ {
+  "id": "nefertiti",
+  "name": "Nefertiti",
+  "attrs": {},
+  "triviaHints": [
+   "del busto que se exhibe en Berlín",
+   "gran esposa real de Akenatón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman"
+  }
+ },
+ {
+  "id": "imhotep",
+  "name": "Imhotep",
+  "attrs": {},
+  "triviaHints": [
+   "arquitecto de la pirámide escalonada",
+   "sabio después venerado como dios de la medicina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "building-construction"
+  }
+ },
+ {
+  "id": "herodoto",
+  "name": "Heródoto",
+  "attrs": {},
+  "triviaHints": [
+   "llamado el padre de la Historia",
+   "griego que escribió sobre las guerras médicas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scroll"
+  }
+ },
+ {
+  "id": "fidias",
+  "name": "Fidias",
+  "attrs": {},
+  "triviaHints": [
+   "escultor del Partenón",
+   "que hizo la estatua de Zeus en Olimpia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer"
+  }
+ },
+ {
+  "id": "euclides",
+  "name": "Euclides",
+  "attrs": {},
+  "triviaHints": [
+   "que escribió los Elementos de geometría",
+   "llamado el padre de la geometría"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "triangular-ruler"
+  }
+ },
+ {
+  "id": "pitagoras",
+  "name": "Pitágoras",
+  "attrs": {},
+  "triviaHints": [
+   "del teorema del triángulo rectángulo",
+   "filósofo nacido en Samos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "input-numbers"
+  }
+ },
+ {
+  "id": "caligula",
+  "name": "Calígula",
+  "attrs": {},
+  "triviaHints": [
+   "que quiso honrar a su caballo Incitato",
+   "emperador asesinado por la guardia pretoriana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  }
+ },
+ {
+  "id": "vercingetorix",
+  "name": "Vercingétorix",
+  "attrs": {},
+  "triviaHints": [
+   "jefe galo que se rindió en Alesia",
+   "que enfrentó a Julio César"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shield"
+  }
+ },
+ {
+  "id": "boudica",
+  "name": "Boudica",
+  "attrs": {},
+  "triviaHints": [
+   "que se rebeló contra Roma en Britania",
+   "reina de los icenos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wheel"
   }
  }
 ]

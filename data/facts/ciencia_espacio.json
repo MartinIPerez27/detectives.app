@@ -7,7 +7,8 @@
    "pais": "Alemania"
   },
   "triviaHints": [
-   "de la fórmula E=mc²"
+   "de la fórmula E=mc²",
+   "de la teoría de la relatividad"
   ],
   "visual": {
    "type": "icon",
@@ -23,7 +24,8 @@
    "pais": "Inglaterra"
   },
   "triviaHints": [
-   "de la manzana que cae"
+   "de la manzana que cae",
+   "de las tres leyes del movimiento"
   ],
   "visual": {
    "type": "icon",
@@ -39,7 +41,8 @@
    "pais": "Toscana"
   },
   "triviaHints": [
-   "que descubrió las lunas de Júpiter"
+   "que descubrió las lunas de Júpiter",
+   "juzgado por defender que la Tierra se mueve"
   ],
   "visual": {
    "type": "icon",
@@ -71,7 +74,8 @@
    "pais": "Sacro Imperio"
   },
   "triviaHints": [
-   "de las tres leyes del movimiento planetario"
+   "de las tres leyes del movimiento planetario",
+   "de las órbitas elípticas"
   ],
   "visual": {
    "type": "icon",
@@ -87,7 +91,8 @@
    "pais": "Reino Unido"
   },
   "triviaHints": [
-   "que viajó en el Beagle"
+   "que viajó en el Beagle",
+   "de El origen de las especies"
   ],
   "visual": {
    "type": "icon",
@@ -119,7 +124,8 @@
    "pais": "Francia"
   },
   "triviaHints": [
-   "que creó la vacuna antirrábica"
+   "que creó la vacuna antirrábica",
+   "que creó la vacuna contra la rabia"
   ],
   "visual": {
    "type": "icon",
@@ -135,7 +141,8 @@
    "pais": "Escocia"
   },
   "triviaHints": [
-   "que notó un moho que mataba bacterias"
+   "que notó un moho que mataba bacterias",
+   "que descubrió la penicilina"
   ],
   "visual": {
    "type": "icon",
@@ -151,7 +158,8 @@
    "pais": "Imperio austríaco"
   },
   "triviaHints": [
-   "que experimentó con arvejas"
+   "que experimentó con arvejas",
+   "monje de las leyes de la herencia"
   ],
   "visual": {
    "type": "icon",
@@ -183,7 +191,8 @@
    "pais": "Rusia"
   },
   "triviaHints": [
-   "que dejó huecos para elementos futuros"
+   "que dejó huecos para elementos futuros",
+   "de la tabla periódica"
   ],
   "visual": {
    "type": "icon",
@@ -199,7 +208,8 @@
    "pais": "Estados Unidos"
   },
   "triviaHints": [
-   "serbio rival de Edison"
+   "serbio rival de Edison",
+   "de la corriente alterna"
   ],
   "visual": {
    "type": "icon",
@@ -215,7 +225,8 @@
    "pais": "Gran Bretaña"
   },
   "triviaHints": [
-   "de la jaula que aísla campos"
+   "de la jaula que aísla campos",
+   "de la inducción electromagnética"
   ],
   "visual": {
    "type": "icon",
@@ -231,7 +242,8 @@
    "pais": "Universidad de Cambridge"
   },
   "triviaHints": [
-   "autor de Breve historia del tiempo"
+   "autor de Breve historia del tiempo",
+   "de la radiación de los agujeros negros"
   ],
   "visual": {
    "type": "icon",
@@ -247,7 +259,8 @@
    "pais": "Observatorio Wilson"
   },
   "triviaHints": [
-   "cuyo nombre lleva un telescopio espacial"
+   "cuyo nombre lleva un telescopio espacial",
+   "que mostró que el universo se expande"
   ],
   "visual": {
    "type": "icon",
@@ -279,7 +292,8 @@
    "pais": "Argentina"
   },
   "triviaHints": [
-   "que ganó el Nobel de Química estudiando azúcares"
+   "que ganó el Nobel de Química estudiando azúcares",
+   "Nobel de Química por los azúcares"
   ],
   "visual": {
    "type": "icon",
@@ -295,7 +309,8 @@
    "pais": "Argentina"
   },
   "triviaHints": [
-   "Nobel de Medicina nacido en Bahía Blanca"
+   "Nobel de Medicina nacido en Bahía Blanca",
+   "Nobel por los anticuerpos monoclonales"
   ],
   "visual": {
    "type": "icon",
@@ -311,7 +326,8 @@
    "pais": "La Plata"
   },
   "triviaHints": [
-   "del primer bypass con vena safena"
+   "del primer bypass con vena safena",
+   "del bypass coronario"
   ],
   "visual": {
    "type": "icon",
@@ -327,7 +343,8 @@
    "pais": "Manchester"
   },
   "triviaHints": [
-   "que descifró la máquina Enigma"
+   "que descifró la máquina Enigma",
+   "que descifró el código Enigma"
   ],
   "visual": {
    "type": "icon",
@@ -343,7 +360,8 @@
    "pais": "Londres"
   },
   "triviaHints": [
-   "que escribió el primer algoritmo para una máquina"
+   "que escribió el primer algoritmo para una máquina",
+   "autora del primer algoritmo"
   ],
   "visual": {
    "type": "icon",
@@ -359,7 +377,8 @@
    "pais": "Unión Soviética"
   },
   "triviaHints": [
-   "que voló en la Vostok 1"
+   "que voló en la Vostok 1",
+   "primer ser humano en el espacio"
   ],
   "visual": {
    "type": "icon",
@@ -391,7 +410,8 @@
    "pais": "Ohio"
   },
   "triviaHints": [
-   "que dio el primer paso en la Luna"
+   "que dio el primer paso en la Luna",
+   "primer hombre en pisar la Luna"
   ],
   "visual": {
    "type": "icon",
@@ -407,7 +427,8 @@
    "pais": "Moscú"
   },
   "triviaHints": [
-   "la perra del Sputnik 2"
+   "la perra del Sputnik 2",
+   "la perra que orbitó la Tierra"
   ],
   "visual": {
    "type": "icon",
@@ -423,7 +444,8 @@
    "pais": "Unión Soviética"
   },
   "triviaHints": [
-   "la esfera que emitía un bip"
+   "la esfera que emitía un bip",
+   "primer satélite artificial"
   ],
   "visual": {
    "type": "icon",
@@ -439,7 +461,8 @@
    "pais": "NASA"
   },
   "triviaHints": [
-   "del «Houston, tenemos un problema»"
+   "del «Houston, tenemos un problema»",
+   "de la frase sobre tener un problema"
   ],
   "visual": {
    "type": "icon",
@@ -455,7 +478,8 @@
    "pais": "Agencia estadounidense"
   },
   "triviaHints": [
-   "que lleva un disco de oro"
+   "que lleva un disco de oro",
+   "el objeto humano más lejano"
   ],
   "visual": {
    "type": "icon",
@@ -471,7 +495,8 @@
    "pais": "Laboratorio JPL"
   },
   "triviaHints": [
-   "el robot que recorre el cráter Gale"
+   "el robot que recorre el cráter Gale",
+   "rover del cráter Gale"
   ],
   "visual": {
    "type": "icon",
@@ -487,7 +512,8 @@
    "pais": "ESA"
   },
   "triviaHints": [
-   "que soltó el módulo Philae"
+   "que soltó el módulo Philae",
+   "sonda que orbitó un cometa"
   ],
   "visual": {
    "type": "icon",
@@ -503,7 +529,8 @@
    "pais": "NASA, ESA y CSA"
   },
   "triviaHints": [
-   "del espejo dorado hexagonal"
+   "del espejo dorado hexagonal",
+   "telescopio del espejo dorado"
   ],
   "visual": {
    "type": "icon",
@@ -519,7 +546,8 @@
    "pais": "Sistema Tierra"
   },
   "triviaHints": [
-   "que provoca las mareas"
+   "que provoca las mareas",
+   "cuya gravedad mueve las mareas"
   ],
   "visual": {
    "type": "icon",
@@ -535,7 +563,8 @@
    "pais": "Cuarta órbita"
   },
   "triviaHints": [
-   "que tiene el monte Olimpo"
+   "que tiene el monte Olimpo",
+   "el planeta rojo"
   ],
   "visual": {
    "type": "icon",
@@ -551,7 +580,8 @@
    "pais": "Quinta órbita"
   },
   "triviaHints": [
-   "de la Gran Mancha Roja"
+   "de la Gran Mancha Roja",
+   "el planeta más grande"
   ],
   "visual": {
    "type": "icon",
@@ -567,7 +597,8 @@
    "pais": "Sexta órbita"
   },
   "triviaHints": [
-   "que flotaría en el agua"
+   "que flotaría en el agua",
+   "el planeta de los anillos"
   ],
   "visual": {
    "type": "icon",
@@ -583,7 +614,8 @@
    "pais": "Segunda órbita"
   },
   "triviaHints": [
-   "el planeta más caliente"
+   "el planeta más caliente",
+   "llamado el lucero del alba"
   ],
   "visual": {
    "type": "icon",
@@ -615,7 +647,8 @@
    "pais": "Órbita de 76 años"
   },
   "triviaHints": [
-   "que volvió a verse en 1986"
+   "que volvió a verse en 1986",
+   "cometa que vuelve cada 76 años"
   ],
   "visual": {
    "type": "icon",
@@ -631,7 +664,8 @@
    "pais": "Nueva York"
   },
   "triviaHints": [
-   "que presentó la serie Cosmos"
+   "que presentó la serie Cosmos",
+   "que condujo Cosmos"
   ],
   "visual": {
    "type": "icon",
@@ -647,7 +681,8 @@
    "pais": "Bélgica"
   },
   "triviaHints": [
-   "sacerdote que propuso el átomo primigenio"
+   "sacerdote que propuso el átomo primigenio",
+   "sacerdote que propuso el Big Bang"
   ],
   "visual": {
    "type": "icon",
@@ -663,12 +698,312 @@
    "pais": "Grecia antigua"
   },
   "triviaHints": [
-   "del juramento de los médicos"
+   "del juramento de los médicos",
+   "llamado el padre de la medicina"
   ],
   "visual": {
    "type": "icon",
    "value": "medical-symbol"
   },
   "year": -400
+ },
+ {
+  "id": "sadosky",
+  "name": "Sadosky",
+  "attrs": {},
+  "triviaHints": [
+   "que trajo la primera computadora científica argentina",
+   "matemático de la computadora Clementina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "abacus"
+  }
+ },
+ {
+  "id": "arsat-1",
+  "name": "ARSAT-1",
+  "attrs": {},
+  "triviaHints": [
+   "primer satélite geoestacionario argentino",
+   "lanzado en 2014 desde la Guayana Francesa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite"
+  }
+ },
+ {
+  "id": "sac-d",
+  "name": "SAC-D",
+  "attrs": {},
+  "triviaHints": [
+   "satélite argentino que medía la salinidad del mar",
+   "que llevó el instrumento Aquarius"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite-antenna"
+  }
+ },
+ {
+  "id": "gabriela-gonzalez",
+  "name": "Gabriela González",
+  "attrs": {},
+  "triviaHints": [
+   "física cordobesa de las ondas gravitacionales",
+   "vocera de LIGO cuando se anunció el hallazgo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "speaker-high-volume"
+  }
+ },
+ {
+  "id": "maldacena",
+  "name": "Maldacena",
+  "attrs": {},
+  "triviaHints": [
+   "físico argentino de la correspondencia AdS/CFT",
+   "que trabaja en Princeton"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hole"
+  }
+ },
+ {
+  "id": "sandra-diaz",
+  "name": "Sandra Díaz",
+  "attrs": {},
+  "triviaHints": [
+   "bióloga cordobesa experta en biodiversidad",
+   "premio Princesa de Asturias 2019"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  }
+ },
+ {
+  "id": "cecilia-grierson",
+  "name": "Cecilia Grierson",
+  "attrs": {},
+  "triviaHints": [
+   "primera médica argentina",
+   "que fundó la primera escuela de enfermeras del país"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "medical-symbol"
+  }
+ },
+ {
+  "id": "ameghino",
+  "name": "Ameghino",
+  "attrs": {},
+  "triviaHints": [
+   "paleontólogo argentino de los fósiles pampeanos",
+   "autodidacta que dirigió el museo de Ciencias Naturales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bone"
+  }
+ },
+ {
+  "id": "jane-goodall",
+  "name": "Jane Goodall",
+  "attrs": {},
+  "triviaHints": [
+   "que estudió a los chimpancés en Gombe",
+   "primatóloga británica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gorilla"
+  }
+ },
+ {
+  "id": "rosalind-franklin",
+  "name": "Rosalind Franklin",
+  "attrs": {},
+  "triviaHints": [
+   "autora de la foto 51",
+   "clave para descubrir la doble hélice"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dna"
+  }
+ },
+ {
+  "id": "katherine-johnson",
+  "name": "Katherine Johnson",
+  "attrs": {},
+  "triviaHints": [
+   "matemática que calculó trayectorias en la NASA",
+   "de la película Talentos ocultos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "input-numbers"
+  }
+ },
+ {
+  "id": "arquimedes",
+  "name": "Arquímedes",
+  "attrs": {},
+  "triviaHints": [
+   "que gritó Eureka",
+   "del principio de flotación"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bathtub"
+  }
+ },
+ {
+  "id": "freud",
+  "name": "Freud",
+  "attrs": {},
+  "triviaHints": [
+   "padre del psicoanálisis",
+   "que escribió La interpretación de los sueños"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "thought-balloon"
+  }
+ },
+ {
+  "id": "pavlov",
+  "name": "Pavlov",
+  "attrs": {},
+  "triviaHints": [
+   "del experimento con perros y una señal",
+   "del reflejo condicionado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog"
+  }
+ },
+ {
+  "id": "jenner",
+  "name": "Jenner",
+  "attrs": {},
+  "triviaHints": [
+   "que creó la vacuna contra la viruela",
+   "médico rural inglés"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cow"
+  }
+ },
+ {
+  "id": "mercurio",
+  "name": "Mercurio",
+  "attrs": {},
+  "triviaHints": [
+   "el planeta más cercano al Sol",
+   "el planeta más pequeño"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hourglass-done"
+  }
+ },
+ {
+  "id": "neptuno",
+  "name": "Neptuno",
+  "attrs": {},
+  "triviaHints": [
+   "el planeta más lejano del Sol",
+   "hallado primero por cálculos matemáticos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trident-emblem"
+  }
+ },
+ {
+  "id": "urano",
+  "name": "Urano",
+  "attrs": {},
+  "triviaHints": [
+   "que gira casi acostado",
+   "descubierto por William Herschel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "blue-circle"
+  }
+ },
+ {
+  "id": "titan",
+  "name": "Titán",
+  "attrs": {},
+  "triviaHints": [
+   "la mayor luna de Saturno",
+   "donde descendió la sonda Huygens"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fog"
+  }
+ },
+ {
+  "id": "europa",
+  "name": "Europa",
+  "attrs": {},
+  "triviaHints": [
+   "luna de Júpiter con un océano bajo el hielo",
+   "destino de la sonda Europa Clipper"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  }
+ },
+ {
+  "id": "perseverance",
+  "name": "Perseverance",
+  "attrs": {},
+  "triviaHints": [
+   "rover que aterrizó en el cráter Jezero",
+   "que llevó el helicóptero Ingenuity"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  }
+ },
+ {
+  "id": "artemis",
+  "name": "Artemis",
+  "attrs": {},
+  "triviaHints": [
+   "programa para volver a la Luna",
+   "que lleva el nombre de la hermana de Apolo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "full-moon"
+  }
+ },
+ {
+  "id": "estacion-espacial-internacional",
+  "name": "Estación Espacial Internacional",
+  "attrs": {},
+  "triviaHints": [
+   "laboratorio habitado que orbita la Tierra",
+   "que da una vuelta al planeta cada hora y media"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  }
  }
 ]

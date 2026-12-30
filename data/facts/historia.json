@@ -7,7 +7,8 @@
    "pais": "Argentina"
   },
   "triviaHints": [
-   "que cruzó los Andes"
+   "que cruzó los Andes",
+   "que libertó Chile y Perú"
   ],
   "visual": {
    "type": "icon",
@@ -23,7 +24,8 @@
    "pais": "Río de la Plata"
   },
   "triviaHints": [
-   "que creó la bandera argentina"
+   "que creó la bandera argentina",
+   "que dirigió el Éxodo Jujeño"
   ],
   "visual": {
    "type": "icon",
@@ -39,7 +41,8 @@
    "pais": "Venezuela"
   },
   "triviaHints": [
-   "al que llaman el Libertador del norte sudamericano"
+   "al que llaman el Libertador del norte sudamericano",
+   "que da nombre a Bolivia"
   ],
   "visual": {
    "type": "icon",
@@ -55,7 +58,8 @@
    "pais": "Salta"
   },
   "triviaHints": [
-   "de los gauchos del norte"
+   "de los gauchos del norte",
+   "que defendió Salta con sus gauchos"
   ],
   "visual": {
    "type": "icon",
@@ -71,7 +75,8 @@
    "pais": "Francia"
   },
   "triviaHints": [
-   "que fue derrotado en Waterloo"
+   "que fue derrotado en Waterloo",
+   "que terminó exiliado en Santa Elena"
   ],
   "visual": {
    "type": "icon",
@@ -87,7 +92,8 @@
    "pais": "Reino Unido"
   },
   "triviaHints": [
-   "apodado el Duque de Hierro"
+   "apodado el Duque de Hierro",
+   "que venció en Waterloo"
   ],
   "visual": {
    "type": "icon",
@@ -103,7 +109,8 @@
    "pais": "Inglaterra"
   },
   "triviaHints": [
-   "que murió a bordo del Victory"
+   "que murió a bordo del Victory",
+   "que murió en Trafalgar"
   ],
   "visual": {
    "type": "icon",
@@ -119,7 +126,8 @@
    "pais": "Estados Unidos"
   },
   "triviaHints": [
-   "que aparece en el billete de un dólar"
+   "que aparece en el billete de un dólar",
+   "primer presidente estadounidense"
   ],
   "visual": {
    "type": "icon",
@@ -135,7 +143,8 @@
    "pais": "La Unión"
   },
   "triviaHints": [
-   "que abolió la esclavitud en su país"
+   "que abolió la esclavitud en su país",
+   "que abolió la esclavitud en Estados Unidos"
   ],
   "visual": {
    "type": "icon",
@@ -151,7 +160,8 @@
    "pais": "Confederación"
   },
   "triviaHints": [
-   "que se rindió en Appomattox"
+   "que se rindió en Appomattox",
+   "general de los confederados"
   ],
   "visual": {
    "type": "icon",
@@ -167,7 +177,8 @@
    "pais": "Francia medieval"
   },
   "triviaHints": [
-   "que liberó Orleans"
+   "que liberó Orleans",
+   "llamada la Doncella de Orleans"
   ],
   "visual": {
    "type": "icon",
@@ -183,7 +194,8 @@
    "pais": "Normandía"
   },
   "triviaHints": [
-   "llamado el Conquistador"
+   "llamado el Conquistador",
+   "que ganó la batalla de Hastings"
   ],
   "visual": {
    "type": "icon",
@@ -199,7 +211,8 @@
    "pais": "Sultanato ayubí"
   },
   "triviaHints": [
-   "que recuperó Jerusalén"
+   "que recuperó Jerusalén",
+   "que recuperó Jerusalén en 1187"
   ],
   "visual": {
    "type": "icon",
@@ -231,7 +244,8 @@
    "pais": "Mongolia"
   },
   "triviaHints": [
-   "que unificó las tribus de las estepas"
+   "que unificó las tribus de las estepas",
+   "que fundó el Imperio mongol"
   ],
   "visual": {
    "type": "icon",
@@ -247,7 +261,8 @@
    "pais": "Corona de Castilla"
   },
   "triviaHints": [
-   "que llegó a Guanahaní"
+   "que llegó a Guanahaní",
+   "que zarpó con tres carabelas"
   ],
   "visual": {
    "type": "icon",
@@ -263,7 +278,8 @@
    "pais": "España"
   },
   "triviaHints": [
-   "que venció a Moctezuma"
+   "que venció a Moctezuma",
+   "que conquistó México"
   ],
   "visual": {
    "type": "icon",
@@ -279,7 +295,8 @@
    "pais": "Imperio inca"
   },
   "triviaHints": [
-   "que ofreció un cuarto lleno de oro"
+   "que ofreció un cuarto lleno de oro",
+   "último soberano inca antes de la conquista"
   ],
   "visual": {
    "type": "icon",
@@ -295,7 +312,8 @@
    "pais": "Jacobinos"
   },
   "triviaHints": [
-   "del período del Terror"
+   "del período del Terror",
+   "figura del Terror en Francia"
   ],
   "visual": {
    "type": "icon",
@@ -311,7 +329,8 @@
    "pais": "Bolcheviques"
   },
   "triviaHints": [
-   "que volvió a Rusia en un tren sellado"
+   "que volvió a Rusia en un tren sellado",
+   "líder de la revolución bolchevique"
   ],
   "visual": {
    "type": "icon",
@@ -327,7 +346,8 @@
    "pais": "Ejército Rojo"
   },
   "triviaHints": [
-   "asesinado en México con un piolet"
+   "asesinado en México con un piolet",
+   "que organizó el Ejército Rojo"
   ],
   "visual": {
    "type": "icon",
@@ -343,7 +363,8 @@
    "pais": "Austria-Hungría"
   },
   "triviaHints": [
-   "cuya muerte encendió la Gran Guerra"
+   "cuya muerte encendió la Gran Guerra",
+   "cuyo asesinato en Sarajevo desató la Gran Guerra"
   ],
   "visual": {
    "type": "icon",
@@ -359,7 +380,8 @@
    "pais": "Entente"
   },
   "triviaHints": [
-   "que firmó el armisticio en un vagón"
+   "que firmó el armisticio en un vagón",
+   "que firmó el armisticio de 1918"
   ],
   "visual": {
    "type": "icon",
@@ -391,7 +413,8 @@
    "pais": "Resistencia francesa"
   },
   "triviaHints": [
-   "que llamó a resistir por la BBC"
+   "que llamó a resistir por la BBC",
+   "líder de la Francia Libre"
   ],
   "visual": {
    "type": "icon",
@@ -407,7 +430,8 @@
    "pais": "Potencia aliada"
   },
   "triviaHints": [
-   "del New Deal"
+   "del New Deal",
+   "que impulsó el New Deal"
   ],
   "visual": {
    "type": "icon",
@@ -423,7 +447,8 @@
    "pais": "Unión Soviética"
   },
   "triviaHints": [
-   "que gobernó la URSS durante la Segunda Guerra"
+   "que gobernó la URSS durante la Segunda Guerra",
+   "que gobernó la Unión Soviética tras Lenin"
   ],
   "visual": {
    "type": "icon",
@@ -439,7 +464,8 @@
    "pais": "Mando aliado"
   },
   "triviaHints": [
-   "que comandó el Día D y luego fue presidente"
+   "que comandó el Día D y luego fue presidente",
+   "que comandó el desembarco de Normandía"
   ],
   "visual": {
    "type": "icon",
@@ -519,7 +545,8 @@
    "pais": "Partido Comunista"
   },
   "triviaHints": [
-   "de la Larga Marcha"
+   "de la Larga Marcha",
+   "que proclamó la República Popular China"
   ],
   "visual": {
    "type": "icon",
@@ -551,7 +578,8 @@
    "pais": "Guerrilla cubana"
   },
   "triviaHints": [
-   "argentino que peleó en Sierra Maestra"
+   "argentino que peleó en Sierra Maestra",
+   "médico rosarino de la Revolución Cubana"
   ],
   "visual": {
    "type": "icon",
@@ -567,7 +595,8 @@
    "pais": "Vietnam del Norte"
   },
   "triviaHints": [
-   "cuyo nombre lleva la antigua Saigón"
+   "cuyo nombre lleva la antigua Saigón",
+   "líder de la independencia de Vietnam"
   ],
   "visual": {
    "type": "icon",
@@ -583,7 +612,8 @@
    "pais": "Junta militar"
   },
   "triviaHints": [
-   "que gobernaba en 1982"
+   "que gobernaba en 1982",
+   "que ordenó el desembarco en Malvinas"
   ],
   "visual": {
    "type": "icon",
@@ -670,5 +700,265 @@
    "value": "elephant"
   },
   "year": -218
+ },
+ {
+  "id": "sarmiento",
+  "name": "Sarmiento",
+  "attrs": {},
+  "triviaHints": [
+   "que impulsó la escuela pública",
+   "que escribió el Facundo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  }
+ },
+ {
+  "id": "rosas",
+  "name": "Rosas",
+  "attrs": {},
+  "triviaHints": [
+   "que gobernó Buenos Aires con mano dura",
+   "apodado el Restaurador de las Leyes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  }
+ },
+ {
+  "id": "peron",
+  "name": "Perón",
+  "attrs": {},
+  "triviaHints": [
+   "que fue tres veces presidente argentino",
+   "esposo de Evita"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-hand"
+  }
+ },
+ {
+  "id": "eva-peron",
+  "name": "Eva Perón",
+  "attrs": {},
+  "triviaHints": [
+   "apodada la abanderada de los humildes",
+   "que impulsó el voto femenino en Argentina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "white-flower"
+  }
+ },
+ {
+  "id": "alfonsin",
+  "name": "Alfonsín",
+  "attrs": {},
+  "triviaHints": [
+   "primer presidente tras la dictadura de 1983",
+   "cuyo gobierno juzgó a las Juntas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  }
+ },
+ {
+  "id": "yrigoyen",
+  "name": "Yrigoyen",
+  "attrs": {},
+  "triviaHints": [
+   "primer presidente elegido con la ley Sáenz Peña",
+   "líder radical apodado el Peludo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  }
+ },
+ {
+  "id": "moreno",
+  "name": "Moreno",
+  "attrs": {},
+  "triviaHints": [
+   "secretario de la Primera Junta",
+   "que fundó la Gazeta de Buenos Ayres"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "newspaper"
+  }
+ },
+ {
+  "id": "juana-azurduy",
+  "name": "Juana Azurduy",
+  "attrs": {},
+  "triviaHints": [
+   "que peleó por la independencia en el Alto Perú",
+   "que llegó a teniente coronela"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  }
+ },
+ {
+  "id": "artigas",
+  "name": "Artigas",
+  "attrs": {},
+  "triviaHints": [
+   "prócer máximo del Uruguay",
+   "líder de la Liga de los Pueblos Libres"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cow"
+  }
+ },
+ {
+  "id": "tupac-amaru-ii",
+  "name": "Túpac Amaru II",
+  "attrs": {},
+  "triviaHints": [
+   "que lideró la gran rebelión andina de 1780",
+   "ejecutado en la plaza del Cusco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chains"
+  }
+ },
+ {
+  "id": "fidel-castro",
+  "name": "Fidel Castro",
+  "attrs": {},
+  "triviaHints": [
+   "que encabezó la Revolución Cubana",
+   "que gobernó Cuba por décadas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microphone"
+  }
+ },
+ {
+  "id": "salvador-allende",
+  "name": "Salvador Allende",
+  "attrs": {},
+  "triviaHints": [
+   "presidente chileno derrocado en 1973",
+   "que murió en La Moneda"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glasses"
+  }
+ },
+ {
+  "id": "zapata",
+  "name": "Zapata",
+  "attrs": {},
+  "triviaHints": [
+   "del lema Tierra y Libertad",
+   "caudillo del sur en la Revolución Mexicana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear-of-corn"
+  }
+ },
+ {
+  "id": "carlomagno",
+  "name": "Carlomagno",
+  "attrs": {},
+  "triviaHints": [
+   "coronado emperador en el año 800",
+   "rey de los francos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "el-cid",
+  "name": "El Cid",
+  "attrs": {},
+  "triviaHints": [
+   "héroe castellano que conquistó Valencia",
+   "cuyo caballo se llamaba Babieca"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  }
+ },
+ {
+  "id": "marco-polo",
+  "name": "Marco Polo",
+  "attrs": {},
+  "triviaHints": [
+   "que viajó hasta la corte de Kublai Kan",
+   "veneciano del Libro de las maravillas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camel"
+  }
+ },
+ {
+  "id": "ricardo-iii",
+  "name": "Ricardo III",
+  "attrs": {},
+  "triviaHints": [
+   "último rey de York",
+   "cuyos restos aparecieron bajo un estacionamiento"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  }
+ },
+ {
+  "id": "enrique-viii",
+  "name": "Enrique VIII",
+  "attrs": {},
+  "triviaHints": [
+   "que tuvo seis esposas",
+   "que rompió con la Iglesia de Roma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  }
+ },
+ {
+  "id": "isabel-i-de-inglaterra",
+  "name": "Isabel I de Inglaterra",
+  "attrs": {},
+  "triviaHints": [
+   "llamada la Reina Virgen",
+   "que venció a la Armada Invencible"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  }
+ },
+ {
+  "id": "luis-xiv",
+  "name": "Luis XIV",
+  "attrs": {},
+  "triviaHints": [
+   "apodado el Rey Sol",
+   "que mandó ampliar Versalles"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  }
  }
 ]

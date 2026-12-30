@@ -8,12 +8,14 @@
    "hecho": "primer hombre"
   },
   "triviaHints": [
-   "que puso nombre a los animales"
+   "que puso nombre a los animales",
+   "el primer hombre"
   ],
   "visual": {
    "type": "icon",
    "value": "deciduous-tree"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "eva",
@@ -24,12 +26,14 @@
    "hecho": "probar el fruto"
   },
   "triviaHints": [
-   "formada de una costilla"
+   "formada de una costilla",
+   "que comió el fruto prohibido"
   ],
   "visual": {
    "type": "icon",
    "value": "red-apple"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "cain",
@@ -40,12 +44,14 @@
    "hecho": "matar a su hermano"
   },
   "triviaHints": [
-   "que preguntó si era guardián de su hermano"
+   "que preguntó si era guardián de su hermano",
+   "que mató a Abel"
   ],
   "visual": {
    "type": "icon",
    "value": "ear-of-corn"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "noe",
@@ -56,12 +62,14 @@
    "hecho": "construir el arca"
   },
   "triviaHints": [
-   "que soltó una paloma"
+   "que soltó una paloma",
+   "que construyó el arca"
   ],
   "visual": {
    "type": "icon",
    "value": "dove"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "abraham",
@@ -72,12 +80,14 @@
    "hecho": "sellar el pacto"
   },
   "triviaHints": [
-   "a quien prometieron descendencia como las estrellas"
+   "a quien prometieron descendencia como las estrellas",
+   "llamado padre de la fe"
   ],
   "visual": {
    "type": "icon",
    "value": "glowing-star"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "sara",
@@ -88,12 +98,14 @@
    "hecho": "reír ante la promesa"
   },
   "triviaHints": [
-   "que fue madre a los noventa años"
+   "que fue madre a los noventa años",
+   "que fue madre en la vejez"
   ],
   "visual": {
    "type": "icon",
    "value": "old-woman"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "isaac",
@@ -104,12 +116,14 @@
    "hecho": "casi ser sacrificado"
   },
   "triviaHints": [
-   "hijo de la promesa"
+   "hijo de la promesa",
+   "a quien su padre casi sacrifica"
   ],
   "visual": {
    "type": "icon",
    "value": "ewe"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "jacob",
@@ -120,12 +134,14 @@
    "hecho": "soñar la escalera"
   },
   "triviaHints": [
-   "que luchó con un ángel"
+   "que luchó con un ángel",
+   "que soñó con una escalera al cielo"
   ],
   "visual": {
    "type": "icon",
    "value": "ladder"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "jose",
@@ -141,7 +157,8 @@
   "visual": {
    "type": "icon",
    "value": "coat"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "moises",
@@ -152,12 +169,14 @@
    "hecho": "recibir la Ley"
   },
   "triviaHints": [
-   "que abrió el mar"
+   "que abrió el mar",
+   "que liberó a Israel de Egipto"
   ],
   "visual": {
    "type": "icon",
    "value": "scroll"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "aaron",
@@ -168,12 +187,14 @@
    "hecho": "ser sumo sacerdote"
   },
   "triviaHints": [
-   "cuya vara floreció"
+   "cuya vara floreció",
+   "primer sumo sacerdote"
   ],
   "visual": {
    "type": "icon",
    "value": "herb"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "josue",
@@ -184,12 +205,14 @@
    "hecho": "derribar murallas"
   },
   "triviaHints": [
-   "que pidió que el sol se detuviera"
+   "que pidió que el sol se detuviera",
+   "sucesor de Moisés"
   ],
   "visual": {
    "type": "icon",
    "value": "brick"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "debora",
@@ -200,12 +223,14 @@
    "hecho": "juzgar a Israel"
   },
   "triviaHints": [
-   "profetisa que acompañó a Barac"
+   "profetisa que acompañó a Barac",
+   "jueza y profetisa"
   ],
   "visual": {
    "type": "icon",
    "value": "palm-tree"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "gedeon",
@@ -216,12 +241,14 @@
    "hecho": "vencer con 300"
   },
   "triviaHints": [
-   "del vellón con rocío"
+   "del vellón con rocío",
+   "que venció con trescientos hombres"
   ],
   "visual": {
    "type": "icon",
    "value": "trumpet"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "sanson",
@@ -237,7 +264,8 @@
   "visual": {
    "type": "icon",
    "value": "flexed-biceps"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "rut",
@@ -248,12 +276,14 @@
    "hecho": "seguir a Noemí"
   },
   "triviaHints": [
-   "que espigaba en el campo de Booz"
+   "que espigaba en el campo de Booz",
+   "que no quiso abandonar a Noemí"
   ],
   "visual": {
    "type": "icon",
    "value": "sheaf-of-rice"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "samuel",
@@ -264,12 +294,14 @@
    "hecho": "ungir reyes"
   },
   "triviaHints": [
-   "que de niño oyó su nombre de noche"
+   "que de niño oyó su nombre de noche",
+   "que ungió a los primeros reyes"
   ],
   "visual": {
    "type": "icon",
    "value": "ear"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "saul",
@@ -280,12 +312,14 @@
    "hecho": "ser el primer rey"
   },
   "triviaHints": [
-   "que buscaba unas asnas"
+   "que buscaba unas asnas",
+   "primer rey de Israel"
   ],
   "visual": {
    "type": "icon",
    "value": "crown"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "david",
@@ -296,12 +330,14 @@
    "hecho": "vencer a Goliat"
   },
   "triviaHints": [
-   "pastor que tocaba el arpa"
+   "pastor que tocaba el arpa",
+   "que venció a Goliat"
   ],
   "visual": {
    "type": "icon",
    "value": "musical-note"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "salomon",
@@ -312,12 +348,14 @@
    "hecho": "pedir sabiduría"
   },
   "triviaHints": [
-   "del juicio de las dos madres"
+   "del juicio de las dos madres",
+   "que construyó el primer Templo"
   ],
   "visual": {
    "type": "icon",
    "value": "balance-scale"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "elias",
@@ -333,7 +371,8 @@
   "visual": {
    "type": "icon",
    "value": "fire"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "eliseo",
@@ -344,12 +383,14 @@
    "hecho": "sanar a Naamán"
   },
   "triviaHints": [
-   "heredero del manto del profeta"
+   "heredero del manto del profeta",
+   "discípulo de Elías"
   ],
   "visual": {
    "type": "icon",
    "value": "droplet"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "jonas",
@@ -360,12 +401,14 @@
    "hecho": "sobrevivir al gran pez"
   },
   "triviaHints": [
-   "que no quería predicar"
+   "que no quería predicar",
+   "tragado por un gran pez"
   ],
   "visual": {
    "type": "icon",
    "value": "whale"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "daniel",
@@ -376,12 +419,14 @@
    "hecho": "salir de los leones"
   },
   "triviaHints": [
-   "que leyó la escritura en la pared"
+   "que leyó la escritura en la pared",
+   "del foso de los leones"
   ],
   "visual": {
    "type": "icon",
    "value": "lion"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "ester",
@@ -392,12 +437,14 @@
    "hecho": "salvar a su pueblo"
   },
   "triviaHints": [
-   "reina cuya fiesta es Purim"
+   "reina cuya fiesta es Purim",
+   "reina que salvó a su pueblo"
   ],
   "visual": {
    "type": "icon",
    "value": "princess"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "job",
@@ -408,12 +455,14 @@
    "hecho": "resistir con paciencia"
   },
   "triviaHints": [
-   "que perdió todo sin maldecir"
+   "que perdió todo sin maldecir",
+   "modelo de paciencia"
   ],
   "visual": {
    "type": "icon",
    "value": "broken-heart"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "isaias",
@@ -424,12 +473,14 @@
    "hecho": "anunciar al Mesías"
   },
   "triviaHints": [
-   "del carbón encendido en los labios"
+   "del carbón encendido en los labios",
+   "profeta del Emanuel"
   ],
   "visual": {
    "type": "icon",
    "value": "speaking-head"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "jeremias",
@@ -440,12 +491,14 @@
    "hecho": "llorar por la ciudad"
   },
   "triviaHints": [
-   "del yugo al cuello"
+   "del yugo al cuello",
+   "profeta de las lamentaciones"
   ],
   "visual": {
    "type": "icon",
    "value": "crying-face"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "ezequiel",
@@ -456,12 +509,14 @@
    "hecho": "ver huesos vivir"
   },
   "triviaHints": [
-   "de la visión de las ruedas"
+   "de la visión de las ruedas",
+   "de la visión de los huesos secos"
   ],
   "visual": {
    "type": "icon",
    "value": "bone"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "maria",
@@ -472,12 +527,14 @@
    "hecho": "decir sí al ángel"
   },
   "triviaHints": [
-   "que cantó el Magníficat"
+   "que cantó el Magníficat",
+   "madre de Jesús"
   ],
   "visual": {
    "type": "icon",
    "value": "blue-heart"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "juan-el-bautista",
@@ -493,7 +550,8 @@
   "visual": {
    "type": "icon",
    "value": "honey-pot"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "jesus",
@@ -504,12 +562,14 @@
    "hecho": "dar el Sermón del Monte"
   },
   "triviaHints": [
-   "nacido en un pesebre"
+   "nacido en un pesebre",
+   "que predicó el sermón del monte"
   ],
   "visual": {
    "type": "icon",
    "value": "latin-cross"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "pedro",
@@ -520,12 +580,14 @@
    "hecho": "negar tres veces"
   },
   "triviaHints": [
-   "pescador al que le cantó el gallo"
+   "pescador al que le cantó el gallo",
+   "que negó tres veces"
   ],
   "visual": {
    "type": "icon",
    "value": "rooster"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "juan",
@@ -536,12 +598,14 @@
    "hecho": "estar al pie de la cruz"
   },
   "triviaHints": [
-   "llamado el discípulo amado"
+   "llamado el discípulo amado",
+   "el discípulo amado"
   ],
   "visual": {
    "type": "icon",
    "value": "eagle"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "judas",
@@ -552,12 +616,14 @@
    "hecho": "entregar con un beso"
   },
   "triviaHints": [
-   "de las treinta monedas"
+   "de las treinta monedas",
+   "que traicionó por treinta monedas"
   ],
   "visual": {
    "type": "icon",
    "value": "money-bag"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "tomas",
@@ -568,12 +634,14 @@
    "hecho": "dudar y tocar"
   },
   "triviaHints": [
-   "que quiso ver las heridas"
+   "que quiso ver las heridas",
+   "que quiso ver para creer"
   ],
   "visual": {
    "type": "icon",
    "value": "raised-hand"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "lazaro",
@@ -584,12 +652,14 @@
    "hecho": "volver a la vida"
   },
   "triviaHints": [
-   "hermano de Marta y María"
+   "hermano de Marta y María",
+   "que fue resucitado en Betania"
   ],
   "visual": {
    "type": "icon",
    "value": "hourglass-done"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "magdalena",
@@ -600,12 +670,14 @@
    "hecho": "anunciar la resurrección"
   },
   "triviaHints": [
-   "que confundió al Maestro con un jardinero"
+   "que confundió al Maestro con un jardinero",
+   "primera testigo de la resurrección"
   ],
   "visual": {
    "type": "icon",
    "value": "bouquet"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "zaqueo",
@@ -616,12 +688,14 @@
    "hecho": "subir a un árbol"
   },
   "triviaHints": [
-   "cobrador de impuestos de baja estatura"
+   "cobrador de impuestos de baja estatura",
+   "que trepó a un árbol"
   ],
   "visual": {
    "type": "icon",
    "value": "coin"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "pablo",
@@ -632,12 +706,14 @@
    "hecho": "escribir cartas"
   },
   "triviaHints": [
-   "que cayó encandilado"
+   "que cayó encandilado",
+   "que se convirtió camino a Damasco"
   ],
   "visual": {
    "type": "icon",
    "value": "envelope"
-  }
+  },
+  "kind": "personaje"
  },
  {
   "id": "esteban",
@@ -648,11 +724,321 @@
    "hecho": "ser el primer mártir"
   },
   "triviaHints": [
-   "diácono que vio los cielos abiertos"
+   "diácono que vio los cielos abiertos",
+   "primer mártir cristiano"
   ],
   "visual": {
    "type": "icon",
    "value": "rock"
-  }
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "jardin-del-eden",
+  "name": "Jardín del Edén",
+  "attrs": {},
+  "triviaHints": [
+   "del árbol del conocimiento",
+   "primer hogar del hombre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "deciduous-tree"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "monte-sinai",
+  "name": "Monte Sinaí",
+  "attrs": {},
+  "triviaHints": [
+   "donde se entregaron las tablas de la ley",
+   "de la zarza y los mandamientos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mountain"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "belen",
+  "name": "Belén",
+  "attrs": {},
+  "triviaHints": [
+   "donde nació Jesús",
+   "ciudad natal de David"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "nazaret",
+  "name": "Nazaret",
+  "attrs": {},
+  "triviaHints": [
+   "donde se crió Jesús",
+   "del anuncio a María"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "jerusalen",
+  "name": "Jerusalén",
+  "attrs": {},
+  "triviaHints": [
+   "donde se levantó el Templo",
+   "que David hizo su capital"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mosque"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "jerico",
+  "name": "Jericó",
+  "attrs": {},
+  "triviaHints": [
+   "cuyas murallas cayeron",
+   "primera ciudad conquistada por Josué"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brick"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "babel",
+  "name": "Babel",
+  "attrs": {},
+  "triviaHints": [
+   "de la torre y la confusión de lenguas",
+   "donde nadie se entendió"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "building-construction"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "sodoma",
+  "name": "Sodoma",
+  "attrs": {},
+  "triviaHints": [
+   "destruida con fuego y azufre",
+   "de donde huyó Lot"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "rio-jordan",
+  "name": "Río Jordán",
+  "attrs": {},
+  "triviaHints": [
+   "donde fue bautizado Jesús",
+   "que Israel cruzó para entrar en la tierra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "mar-rojo",
+  "name": "Mar Rojo",
+  "attrs": {},
+  "triviaHints": [
+   "que se abrió ante Moisés",
+   "donde se hundió el ejército del faraón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "golgota",
+  "name": "Gólgota",
+  "attrs": {},
+  "triviaHints": [
+   "donde crucificaron a Jesús",
+   "llamado el lugar de la Calavera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "latin-cross"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "getsemani",
+  "name": "Getsemaní",
+  "attrs": {},
+  "triviaHints": [
+   "del huerto donde oró Jesús",
+   "donde fue arrestado Jesús"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  },
+  "kind": "lugar"
+ },
+ {
+  "id": "las-bodas-de-cana",
+  "name": "Las bodas de Caná",
+  "attrs": {},
+  "triviaHints": [
+   "donde el agua se volvió vino",
+   "primer signo según Juan"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wine-glass"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "los-panes-y-los-peces",
+  "name": "Los panes y los peces",
+  "attrs": {},
+  "triviaHints": [
+   "donde comieron cinco mil",
+   "de la multiplicación"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bread"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "el-hijo-prodigo",
+  "name": "El hijo pródigo",
+  "attrs": {},
+  "triviaHints": [
+   "del joven que derrochó su herencia",
+   "cuyo padre mató el ternero cebado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pig-face"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "el-buen-samaritano",
+  "name": "El buen samaritano",
+  "attrs": {},
+  "triviaHints": [
+   "del viajero herido en el camino",
+   "que enseña quién es el prójimo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "adhesive-bandage"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "el-sembrador",
+  "name": "El sembrador",
+  "attrs": {},
+  "triviaHints": [
+   "de la semilla en distintos suelos",
+   "de la tierra buena y las espinas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "seedling"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "la-oveja-perdida",
+  "name": "La oveja perdida",
+  "attrs": {},
+  "triviaHints": [
+   "del pastor que deja noventa y nueve",
+   "de la búsqueda de una sola"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ewe"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "los-talentos",
+  "name": "Los talentos",
+  "attrs": {},
+  "triviaHints": [
+   "de los siervos que recibieron monedas",
+   "del que enterró el dinero"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coin"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "el-grano-de-mostaza",
+  "name": "El grano de mostaza",
+  "attrs": {},
+  "triviaHints": [
+   "de la semilla más pequeña",
+   "que crece como un árbol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "las-diez-virgenes",
+  "name": "Las diez vírgenes",
+  "attrs": {},
+  "triviaHints": [
+   "de las lámparas sin aceite",
+   "de las prudentes y las necias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  },
+  "kind": "milagro"
+ },
+ {
+  "id": "la-casa-sobre-la-roca",
+  "name": "La casa sobre la roca",
+  "attrs": {},
+  "triviaHints": [
+   "del hombre prudente que edificó",
+   "que resistió la tormenta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rock"
+  },
+  "kind": "milagro"
  }
 ]
