@@ -89,7 +89,7 @@ const SPECS: Record<string, Spec> = {
   asesinos_seriales: {
     entity: { label: 'Archivo', icon: '', verb: 'abrió el expediente «{x}»', know: 'tiene esta ficha: «{x}»' },
     attrs: [
-      { key: 'nombre', label: 'Identidad', icon: '', verb: 'anotó el nombre: {x}' },
+      { key: 'apodo', label: 'Apodo', icon: '', verb: 'investigó a «{x}»' },
       { key: 'pais', label: 'Lugar', icon: '', verb: 'viajó a {x}' },
     ],
     flavor: NOTES,

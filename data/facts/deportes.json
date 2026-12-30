@@ -288,15 +288,15 @@
   }
  },
  {
-  "id": "sabatini",
-  "name": "Sabatini",
+  "id": "nalbandian",
+  "name": "Nalbandian",
   "attrs": {
    "disciplina": "tenis",
-   "pais": "Buenos Aires",
-   "apodo": "Gaby"
+   "pais": "Argentina",
+   "apodo": "el Rey David"
   },
   "triviaHints": [
-   "campeona del US Open 1990"
+   "finalista de Wimbledon 2002"
   ],
   "visual": {
    "type": "icon",
@@ -416,19 +416,19 @@
   }
  },
  {
-  "id": "colapinto",
-  "name": "Colapinto",
+  "id": "kempes",
+  "name": "Kempes",
   "attrs": {
-   "disciplina": "Fórmula 1",
-   "pais": "Pilar",
-   "apodo": "Franquito"
+   "disciplina": "fútbol",
+   "pais": "Argentina",
+   "apodo": "el Matador"
   },
   "triviaHints": [
-   "piloto argentino que debutó en 2024"
+   "goleador del Mundial 1978"
   ],
   "visual": {
    "type": "icon",
-   "value": "racing-car"
+   "value": "soccer-ball"
   }
  },
  {
@@ -448,15 +448,15 @@
   }
  },
  {
-  "id": "monzon",
-  "name": "Monzón",
+  "id": "sergio-martinez",
+  "name": "Sergio Martínez",
   "attrs": {
    "disciplina": "boxeo",
-   "pais": "San Javier",
-   "apodo": "Escopeta"
+   "pais": "Argentina",
+   "apodo": "Maravilla"
   },
   "triviaHints": [
-   "campeón mediano de los 70"
+   "campeón mediano nacido en Quilmes"
   ],
   "visual": {
    "type": "icon",
@@ -528,51 +528,51 @@
   }
  },
  {
-  "id": "hugo-porta",
-  "name": "Hugo Porta",
+  "id": "tevez",
+  "name": "Tevez",
   "attrs": {
-   "disciplina": "rugby",
+   "disciplina": "fútbol",
    "pais": "Argentina",
-   "apodo": "el Maestro"
+   "apodo": "el Apache"
   },
   "triviaHints": [
-   "apertura histórico de los Pumas"
+   "que creció en Fuerte Apache"
   ],
   "visual": {
    "type": "icon",
-   "value": "rugby-football"
+   "value": "soccer-ball"
   }
  },
  {
-  "id": "jonah-lomu",
-  "name": "Jonah Lomu",
+  "id": "maidana",
+  "name": "Maidana",
   "attrs": {
-   "disciplina": "rugby",
-   "pais": "Nueva Zelanda",
-   "apodo": "el Gigante"
+   "disciplina": "boxeo",
+   "pais": "Argentina",
+   "apodo": "el Chino"
   },
   "triviaHints": [
-   "wing de los All Blacks en 1995"
+   "que peleó dos veces con Mayweather"
   ],
   "visual": {
    "type": "icon",
-   "value": "rugby-football"
+   "value": "boxing-glove"
   }
  },
  {
-  "id": "hugo-conte",
-  "name": "Hugo Conte",
+  "id": "aimar",
+  "name": "Aimar",
   "attrs": {
-   "disciplina": "vóley",
-   "pais": "Vicente López",
-   "apodo": "Huguito"
+   "disciplina": "fútbol",
+   "pais": "Argentina",
+   "apodo": "el Payaso"
   },
   "triviaHints": [
-   "figura del bronce de Seúl 88"
+   "enganche nacido en Río Cuarto"
   ],
   "visual": {
    "type": "icon",
-   "value": "volleyball"
+   "value": "soccer-ball"
   }
  },
  {
@@ -608,35 +608,35 @@
   }
  },
  {
-  "id": "santiago-lange",
-  "name": "Santiago Lange",
+  "id": "batistuta",
+  "name": "Batistuta",
   "attrs": {
-   "disciplina": "vela",
-   "pais": "San Isidro",
-   "apodo": "el Capitán"
+   "disciplina": "fútbol",
+   "pais": "Argentina",
+   "apodo": "Batigol"
   },
   "triviaHints": [
-   "oro en Río 2016 a los 54 años"
+   "ídolo de la Fiorentina"
   ],
   "visual": {
    "type": "icon",
-   "value": "sailboat"
+   "value": "soccer-ball"
   }
  },
  {
-  "id": "simone-biles",
-  "name": "Simone Biles",
+  "id": "di-maria",
+  "name": "Di María",
   "attrs": {
-   "disciplina": "gimnasia",
-   "pais": "Columbus",
-   "apodo": "la Reina del aire"
+   "disciplina": "fútbol",
+   "pais": "Argentina",
+   "apodo": "el Fideo"
   },
   "triviaHints": [
-   "que tiene saltos con su nombre"
+   "que hizo un gol en la final del Mundial 2022"
   ],
   "visual": {
    "type": "icon",
-   "value": "person-cartwheeling"
+   "value": "soccer-ball"
   }
  }
 ]

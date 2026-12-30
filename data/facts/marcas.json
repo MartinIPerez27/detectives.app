@@ -43,8 +43,8 @@
    "que creó Windows"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "M"
+   "type": "image",
+   "value": "assets/marcas/microsoft.svg"
   }
  },
  {
@@ -59,8 +59,8 @@
    "que empezó vendiendo libros por internet"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "A"
+   "type": "image",
+   "value": "assets/marcas/amazon.svg"
   }
  },
  {
@@ -203,8 +203,8 @@
    "de Mickey Mouse"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "D"
+   "type": "image",
+   "value": "assets/marcas/disney.svg"
   }
  },
  {
@@ -219,8 +219,8 @@
    "de Mario y Zelda"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "N"
+   "type": "image",
+   "value": "assets/marcas/nintendo.svg"
   }
  },
  {
@@ -539,8 +539,8 @@
    "de los ladrillitos encastrables"
   ],
   "visual": {
-   "type": "monogram",
-   "value": "L"
+   "type": "image",
+   "value": "assets/marcas/lego.svg"
   }
  },
  {
@@ -604,7 +604,8 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "M"
+   "value": "ML",
+   "color": "#ffe600"
   }
  },
  {

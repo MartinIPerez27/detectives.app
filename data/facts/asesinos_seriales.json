@@ -1,9 +1,9 @@
 [
  {
-  "id": "el-petiso-orejudo",
-  "name": "El Petiso Orejudo",
+  "id": "cayetano-santos-godino",
+  "name": "Cayetano Santos Godino",
   "attrs": {
-   "nombre": "C. Santos Godino",
+   "apodo": "El Petiso Orejudo",
    "pais": "Argentina",
    "decada": "1910"
   },
@@ -12,33 +12,33 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "C"
   },
   "year": 1912
  },
  {
-  "id": "el-angel-de-la-muerte",
-  "name": "El Ángel de la Muerte",
+  "id": "carlos-robledo-puch",
+  "name": "Carlos Robledo Puch",
   "attrs": {
-   "nombre": "Robledo Puch",
-   "pais": "Argentina de los 70",
+   "apodo": "El Ángel Negro",
+   "pais": "Argentina",
    "decada": "1970"
   },
   "triviaHints": [
-   "de rulos y cara angelical"
+   "de rulos y cara de chico"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "C"
   },
   "year": 1972
  },
  {
-  "id": "yiya-murano",
-  "name": "Yiya Murano",
+  "id": "maria-bolla-aponte",
+  "name": "María Bolla Aponte",
   "attrs": {
-   "nombre": "M. de las Mercedes",
-   "pais": "Monserrat",
+   "apodo": "Yiya Murano",
+   "pais": "Argentina",
    "decada": "1970"
   },
   "triviaHints": [
@@ -46,66 +46,15 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "Y"
+   "value": "M"
   },
   "year": 1979
- },
- {
-  "id": "el-loco-del-martillo",
-  "name": "El Loco del Martillo",
-  "attrs": {
-   "nombre": "Aníbal González",
-   "pais": "Lomas del Mirador",
-   "decada": "1960"
-  },
-  "triviaHints": [
-   "que atacaba de madrugada con una herramienta"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "E"
-  },
-  "year": 1963
- },
- {
-  "id": "jack-el-destripador",
-  "name": "Jack el Destripador",
-  "attrs": {
-   "nombre": "sin identificar",
-   "pais": "Londres victoriano",
-   "decada": "1880"
-  },
-  "triviaHints": [
-   "que nunca fue atrapado, en Whitechapel"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "J"
-  },
-  "year": 1888
- },
- {
-  "id": "zodiaco",
-  "name": "Zodíaco",
-  "attrs": {
-   "nombre": "sin confirmar",
-   "pais": "California",
-   "decada": "1960"
-  },
-  "triviaHints": [
-   "que enviaba criptogramas a los diarios"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "Z"
-  },
-  "year": 1969
  },
  {
   "id": "ted-bundy",
   "name": "Ted Bundy",
   "attrs": {
-   "nombre": "Theodore Bundy",
+   "apodo": "El Asesino del Campus",
    "pais": "Estados Unidos",
    "decada": "1970"
   },
@@ -122,12 +71,12 @@
   "id": "john-wayne-gacy",
   "name": "John Wayne Gacy",
   "attrs": {
-   "nombre": "J. W. Gacy",
-   "pais": "Chicago",
+   "apodo": "El Payaso Asesino",
+   "pais": "Estados Unidos",
    "decada": "1970"
   },
   "triviaHints": [
-   "que actuaba de payaso"
+   "que animaba fiestas disfrazado"
   ],
   "visual": {
    "type": "monogram",
@@ -139,12 +88,12 @@
   "id": "jeffrey-dahmer",
   "name": "Jeffrey Dahmer",
   "attrs": {
-   "nombre": "J. L. Dahmer",
-   "pais": "Milwaukee",
+   "apodo": "El Carnicero de Milwaukee",
+   "pais": "Estados Unidos",
    "decada": "1990"
   },
   "triviaHints": [
-   "arrestado en un departamento de Wisconsin"
+   "arrestado en su departamento de Wisconsin"
   ],
   "visual": {
    "type": "monogram",
@@ -153,11 +102,11 @@
   "year": 1991
  },
  {
-  "id": "btk",
-  "name": "BTK",
+  "id": "dennis-rader",
+  "name": "Dennis Rader",
   "attrs": {
-   "nombre": "Dennis Rader",
-   "pais": "Kansas",
+   "apodo": "BTK",
+   "pais": "Estados Unidos",
    "decada": "2000"
   },
   "triviaHints": [
@@ -165,16 +114,16 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "B"
+   "value": "D"
   },
   "year": 2005
  },
  {
-  "id": "el-hijo-de-sam",
-  "name": "El Hijo de Sam",
+  "id": "david-berkowitz",
+  "name": "David Berkowitz",
   "attrs": {
-   "nombre": "David Berkowitz",
-   "pais": "Nueva York",
+   "apodo": "El Hijo de Sam",
+   "pais": "Estados Unidos",
    "decada": "1970"
   },
   "triviaHints": [
@@ -182,20 +131,20 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "D"
   },
   "year": 1977
  },
  {
-  "id": "green-river",
-  "name": "Green River",
+  "id": "gary-ridgway",
+  "name": "Gary Ridgway",
   "attrs": {
-   "nombre": "Gary Ridgway",
-   "pais": "Washington",
+   "apodo": "El Asesino de Green River",
+   "pais": "Estados Unidos",
    "decada": "2000"
   },
   "triviaHints": [
-   "identificado por ADN veinte años después"
+   "identificado por ADN casi veinte años después"
   ],
   "visual": {
    "type": "monogram",
@@ -204,11 +153,11 @@
   "year": 2001
  },
  {
-  "id": "golden-state-killer",
-  "name": "Golden State Killer",
+  "id": "joseph-deangelo",
+  "name": "Joseph DeAngelo",
   "attrs": {
-   "nombre": "Joseph DeAngelo",
-   "pais": "Sacramento",
+   "apodo": "El Asesino de Golden State",
+   "pais": "Estados Unidos",
    "decada": "2010"
   },
   "triviaHints": [
@@ -216,16 +165,16 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "G"
+   "value": "J"
   },
   "year": 2018
  },
  {
-  "id": "el-acosador-nocturno",
-  "name": "El Acosador Nocturno",
+  "id": "richard-ramirez",
+  "name": "Richard Ramírez",
   "attrs": {
-   "nombre": "Richard Ramírez",
-   "pais": "Los Ángeles",
+   "apodo": "El Acosador Nocturno",
+   "pais": "Estados Unidos",
    "decada": "1980"
   },
   "triviaHints": [
@@ -233,37 +182,20 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "R"
   },
   "year": 1985
- },
- {
-  "id": "el-estrangulador-de-boston",
-  "name": "El Estrangulador de Boston",
-  "attrs": {
-   "nombre": "Albert DeSalvo",
-   "pais": "Massachusetts",
-   "decada": "1960"
-  },
-  "triviaHints": [
-   "que confesó y fue confirmado por ADN décadas después"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "E"
-  },
-  "year": 1964
  },
  {
   "id": "h-h-holmes",
   "name": "H. H. Holmes",
   "attrs": {
-   "nombre": "Herman Mudgett",
-   "pais": "Feria de Chicago",
+   "apodo": "El Doctor del Castillo",
+   "pais": "Estados Unidos",
    "decada": "1890"
   },
   "triviaHints": [
-   "del hotel con pasadizos"
+   "del hotel con pasadizos en Chicago"
   ],
   "visual": {
    "type": "monogram",
@@ -272,44 +204,95 @@
   "year": 1894
  },
  {
-  "id": "el-carnicero-de-plainfield",
-  "name": "El Carnicero de Plainfield",
+  "id": "aileen-wuornos",
+  "name": "Aileen Wuornos",
   "attrs": {
-   "nombre": "Ed Gein",
-   "pais": "Wisconsin",
-   "decada": "1950"
+   "apodo": "La Doncella de la Muerte",
+   "pais": "Estados Unidos",
+   "decada": "1990"
   },
   "triviaHints": [
-   "que inspiró varias películas de terror"
+   "cuya historia se filmó en Monster"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "A"
   },
-  "year": 1957
+  "year": 1991
  },
  {
-  "id": "la-viuda-negra-de-indiana",
-  "name": "La Viuda Negra de Indiana",
+  "id": "dorothea-puente",
+  "name": "Dorothea Puente",
   "attrs": {
-   "nombre": "Belle Gunness",
-   "pais": "La Porte",
-   "decada": "1900"
+   "apodo": "La Casera de la Muerte",
+   "pais": "Estados Unidos",
+   "decada": "1980"
   },
   "triviaHints": [
-   "que publicaba avisos buscando marido"
+   "que regenteaba una pensión en Sacramento"
   ],
   "visual": {
    "type": "monogram",
-   "value": "L"
+   "value": "D"
   },
-  "year": 1908
+  "year": 1988
  },
  {
-  "id": "barba-azul-frances",
-  "name": "Barba Azul francés",
+  "id": "albert-fish",
+  "name": "Albert Fish",
   "attrs": {
-   "nombre": "Henri Landru",
+   "apodo": "El Hombre Gris",
+   "pais": "Estados Unidos",
+   "decada": "1930"
+  },
+  "triviaHints": [
+   "anciano delatado por una carta"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  },
+  "year": 1934
+ },
+ {
+  "id": "arthur-shawcross",
+  "name": "Arthur Shawcross",
+  "attrs": {
+   "apodo": "El Asesino del río Genesee",
+   "pais": "Estados Unidos",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "detenido en Rochester"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  },
+  "year": 1990
+ },
+ {
+  "id": "rodney-alcala",
+  "name": "Rodney Alcala",
+  "attrs": {
+   "apodo": "El Asesino del Juego de Citas",
+   "pais": "Estados Unidos",
+   "decada": "1970"
+  },
+  "triviaHints": [
+   "que participó en un programa de televisión"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "R"
+  },
+  "year": 1979
+ },
+ {
+  "id": "henri-landru",
+  "name": "Henri Landru",
+  "attrs": {
+   "apodo": "El Barba Azul de Gambais",
    "pais": "Francia",
    "decada": "1910"
   },
@@ -318,16 +301,67 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "B"
+   "value": "H"
   },
   "year": 1919
  },
  {
-  "id": "el-vampiro-de-dusseldorf",
-  "name": "El Vampiro de Düsseldorf",
+  "id": "marcel-petiot",
+  "name": "Marcel Petiot",
   "attrs": {
-   "nombre": "Peter Kürten",
-   "pais": "Alemania de Weimar",
+   "apodo": "El Doctor Satán",
+   "pais": "Francia",
+   "decada": "1940"
+  },
+  "triviaHints": [
+   "que engañaba a quienes querían huir de la guerra"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "M"
+  },
+  "year": 1944
+ },
+ {
+  "id": "joseph-vacher",
+  "name": "Joseph Vacher",
+  "attrs": {
+   "apodo": "El Destripador del Sudeste",
+   "pais": "Francia",
+   "decada": "1890"
+  },
+  "triviaHints": [
+   "vagabundo que recorría los campos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "J"
+  },
+  "year": 1897
+ },
+ {
+  "id": "gilles-de-rais",
+  "name": "Gilles de Rais",
+  "attrs": {
+   "apodo": "El Mariscal de Rais",
+   "pais": "Francia",
+   "decada": "1440"
+  },
+  "triviaHints": [
+   "compañero de armas de Juana de Arco"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "G"
+  },
+  "year": 1440
+ },
+ {
+  "id": "peter-kurten",
+  "name": "Peter Kürten",
+  "attrs": {
+   "apodo": "El Vampiro de Düsseldorf",
+   "pais": "Alemania",
    "decada": "1930"
   },
   "triviaHints": [
@@ -335,32 +369,32 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "P"
   },
   "year": 1930
  },
  {
-  "id": "el-vampiro-de-hannover",
-  "name": "El Vampiro de Hannover",
+  "id": "fritz-haarmann",
+  "name": "Fritz Haarmann",
   "attrs": {
-   "nombre": "Fritz Haarmann",
-   "pais": "Hannover",
+   "apodo": "El Carnicero de Hannover",
+   "pais": "Alemania",
    "decada": "1920"
   },
   "triviaHints": [
-   "informante policial"
+   "que era informante de la policía"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "F"
   },
   "year": 1924
  },
  {
-  "id": "el-doctor-muerte",
-  "name": "El Doctor Muerte",
+  "id": "harold-shipman",
+  "name": "Harold Shipman",
   "attrs": {
-   "nombre": "Harold Shipman",
+   "apodo": "Doctor Muerte",
    "pais": "Inglaterra",
    "decada": "1990"
   },
@@ -369,49 +403,151 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "H"
   },
   "year": 1998
  },
  {
-  "id": "el-destripador-de-yorkshire",
-  "name": "El Destripador de Yorkshire",
+  "id": "peter-sutcliffe",
+  "name": "Peter Sutcliffe",
   "attrs": {
-   "nombre": "Peter Sutcliffe",
-   "pais": "Reino Unido",
+   "apodo": "El Destripador de Yorkshire",
+   "pais": "Inglaterra",
    "decada": "1980"
   },
   "triviaHints": [
-   "detenido en una revisión de patente"
+   "detenido en Sheffield"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "P"
   },
   "year": 1981
  },
  {
-  "id": "el-destripador-de-rostov",
-  "name": "El Destripador de Rostov",
+  "id": "john-christie",
+  "name": "John Christie",
   "attrs": {
-   "nombre": "Andréi Chikatilo",
-   "pais": "Unión Soviética",
-   "decada": "1990"
+   "apodo": "El Estrangulador de Rillington Place",
+   "pais": "Inglaterra",
+   "decada": "1950"
   },
   "triviaHints": [
-   "maestro condenado en Rusia"
+   "por cuyo crimen ahorcaron antes a un inocente"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "J"
+  },
+  "year": 1953
+ },
+ {
+  "id": "amelia-dyer",
+  "name": "Amelia Dyer",
+  "attrs": {
+   "apodo": "La Granjera de Bebés",
+   "pais": "Inglaterra",
+   "decada": "1890"
+  },
+  "triviaHints": [
+   "enfermera victoriana"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  },
+  "year": 1896
+ },
+ {
+  "id": "mary-ann-cotton",
+  "name": "Mary Ann Cotton",
+  "attrs": {
+   "apodo": "La Viuda Negra",
+   "pais": "Inglaterra",
+   "decada": "1870"
+  },
+  "triviaHints": [
+   "del té con arsénico"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "M"
+  },
+  "year": 1873
+ },
+ {
+  "id": "dennis-nilsen",
+  "name": "Dennis Nilsen",
+  "attrs": {
+   "apodo": "El Asesino de Muswell Hill",
+   "pais": "Escocia",
+   "decada": "1980"
+  },
+  "triviaHints": [
+   "descubierto por las cañerías tapadas"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "D"
+  },
+  "year": 1983
+ },
+ {
+  "id": "andrei-chikatilo",
+  "name": "Andréi Chikatilo",
+  "attrs": {
+   "apodo": "El Carnicero de Rostov",
+   "pais": "Rusia",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "maestro condenado en los años noventa"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
   },
   "year": 1990
  },
  {
-  "id": "la-bestia-colombiana",
-  "name": "La Bestia colombiana",
+  "id": "alexander-pichushkin",
+  "name": "Alexander Pichushkin",
   "attrs": {
-   "nombre": "Luis Garavito",
+   "apodo": "El Asesino del Ajedrez",
+   "pais": "Rusia",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "del parque Bitsa en Moscú"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  },
+  "year": 2006
+ },
+ {
+  "id": "anatoly-onoprienko",
+  "name": "Anatoly Onoprienko",
+  "attrs": {
+   "apodo": "La Bestia de Ucrania",
+   "pais": "Ucrania",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "detenido en la región de Leópolis"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "A"
+  },
+  "year": 1996
+ },
+ {
+  "id": "luis-garavito",
+  "name": "Luis Garavito",
+  "attrs": {
+   "apodo": "La Bestia",
    "pais": "Colombia",
    "decada": "1990"
   },
@@ -425,28 +561,28 @@
   "year": 1999
  },
  {
-  "id": "el-monstruo-de-los-andes",
-  "name": "El Monstruo de los Andes",
+  "id": "pedro-alonso-lopez",
+  "name": "Pedro Alonso López",
   "attrs": {
-   "nombre": "Pedro A. López",
-   "pais": "Ecuador",
+   "apodo": "El Monstruo de los Andes",
+   "pais": "Colombia",
    "decada": "1980"
   },
   "triviaHints": [
-   "detenido en Ambato"
+   "detenido en Ecuador"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "P"
   },
   "year": 1980
  },
  {
-  "id": "mataviejitas",
-  "name": "Mataviejitas",
+  "id": "juana-barraza",
+  "name": "Juana Barraza",
   "attrs": {
-   "nombre": "Juana Barraza",
-   "pais": "Ciudad de México",
+   "apodo": "La Mataviejitas",
+   "pais": "México",
    "decada": "2000"
   },
   "triviaHints": [
@@ -454,16 +590,16 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "M"
+   "value": "J"
   },
   "year": 2006
  },
  {
-  "id": "el-monstruo-de-machala",
-  "name": "El Monstruo de Machala",
+  "id": "gilberto-chamba",
+  "name": "Gilberto Chamba",
   "attrs": {
-   "nombre": "Gilberto Chamba",
-   "pais": "Loja",
+   "apodo": "El Monstruo de Machala",
+   "pais": "Ecuador",
    "decada": "1990"
   },
   "triviaHints": [
@@ -471,152 +607,50 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "G"
   },
   "year": 1993
  },
  {
-  "id": "el-doctor-petiot",
-  "name": "El Doctor Petiot",
+  "id": "jose-antonio-rodriguez-vega",
+  "name": "José Antonio Rodríguez Vega",
   "attrs": {
-   "nombre": "Marcel Petiot",
-   "pais": "Francia",
-   "decada": "1940"
-  },
-  "triviaHints": [
-   "médico que engañaba a quienes querían huir de la guerra"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "E"
-  },
-  "year": 1944
- },
- {
-  "id": "el-mataviejas-espanol",
-  "name": "El Mataviejas español",
-  "attrs": {
-   "nombre": "J. A. Rodríguez",
-   "pais": "Santander",
+   "apodo": "El Mataviejas",
+   "pais": "España",
    "decada": "1980"
   },
   "triviaHints": [
-   "que guardaba recuerdos en su pieza"
+   "que actuaba en Santander"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "J"
   },
   "year": 1988
  },
  {
-  "id": "el-arropiero",
-  "name": "El Arropiero",
+  "id": "manuel-blanco-romasanta",
+  "name": "Manuel Blanco Romasanta",
   "attrs": {
-   "nombre": "Delgado Villegas",
-   "pais": "El Puerto",
-   "decada": "1970"
-  },
-  "triviaHints": [
-   "que nunca llegó a juicio"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "E"
-  },
-  "year": 1971
- },
- {
-  "id": "la-envenenadora-de-valencia",
-  "name": "La Envenenadora de Valencia",
-  "attrs": {
-   "nombre": "Pilar Prades",
+   "apodo": "El Hombre Lobo de Allariz",
    "pais": "España",
-   "decada": "1950"
+   "decada": "1850"
   },
   "triviaHints": [
-   "última mujer ejecutada por la justicia española"
+   "que dijo sufrir una maldición"
   ],
   "visual": {
    "type": "monogram",
-   "value": "L"
+   "value": "M"
   },
-  "year": 1957
+  "year": 1852
  },
  {
-  "id": "el-monstruo-de-florencia",
-  "name": "El Monstruo de Florencia",
+  "id": "juan-diaz-de-garayo",
+  "name": "Juan Díaz de Garayo",
   "attrs": {
-   "nombre": "sin esclarecer",
-   "pais": "Toscana",
-   "decada": "1980"
-  },
-  "triviaHints": [
-   "que dio lugar a juicios muy discutidos"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "E"
-  },
-  "year": 1985
- },
- {
-  "id": "el-unabomber",
-  "name": "El Unabomber",
-  "attrs": {
-   "nombre": "Ted Kaczynski",
-   "pais": "Montana",
-   "decada": "1990"
-  },
-  "triviaHints": [
-   "matemático que enviaba paquetes"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "E"
-  },
-  "year": 1996
- },
- {
-  "id": "la-condesa-bathory",
-  "name": "La Condesa Báthory",
-  "attrs": {
-   "nombre": "Erzsébet Báthory",
-   "pais": "Hungría",
-   "decada": "1610"
-  },
-  "triviaHints": [
-   "recluida en su castillo"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "L"
-  },
-  "year": 1610
- },
- {
-  "id": "gilles-de-rais",
-  "name": "Gilles de Rais",
-  "attrs": {
-   "nombre": "barón de Rais",
-   "pais": "Bretaña",
-   "decada": "1440"
-  },
-  "triviaHints": [
-   "compañero de armas de Juana de Arco"
-  ],
-  "visual": {
-   "type": "monogram",
-   "value": "G"
-  },
-  "year": 1440
- },
- {
-  "id": "el-sacamantecas",
-  "name": "El Sacamantecas",
-  "attrs": {
-   "nombre": "Díaz de Garayo",
-   "pais": "Álava",
+   "apodo": "El Sacamantecas",
+   "pais": "España",
    "decada": "1880"
   },
   "triviaHints": [
@@ -624,59 +658,93 @@
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "J"
   },
   "year": 1880
  },
  {
-  "id": "el-estrangulador-de-rillington",
-  "name": "El Estrangulador de Rillington",
+  "id": "charles-sobhraj",
+  "name": "Charles Sobhraj",
   "attrs": {
-   "nombre": "John Christie",
-   "pais": "Notting Hill",
-   "decada": "1950"
+   "apodo": "La Serpiente",
+   "pais": "Vietnam",
+   "decada": "1970"
   },
   "triviaHints": [
-   "por cuyo crimen ahorcaron antes a un inocente"
+   "que acechaba a mochileros en Asia"
   ],
   "visual": {
    "type": "monogram",
-   "value": "E"
+   "value": "C"
   },
-  "year": 1953
+  "year": 1976
  },
  {
-  "id": "amelia-dyer",
-  "name": "Amelia Dyer",
+  "id": "robert-pickton",
+  "name": "Robert Pickton",
   "attrs": {
-   "nombre": "Amelia E. Dyer",
-   "pais": "Reading",
-   "decada": "1890"
+   "apodo": "El Granjero Asesino",
+   "pais": "Canadá",
+   "decada": "2000"
   },
   "triviaHints": [
-   "enfermera victoriana"
+   "que tenía una granja en Columbia Británica"
   ],
   "visual": {
    "type": "monogram",
-   "value": "A"
+   "value": "R"
   },
-  "year": 1896
+  "year": 2002
  },
  {
-  "id": "la-envenenadora-de-blackwell",
-  "name": "La Envenenadora de Blackwell",
+  "id": "yang-xinhai",
+  "name": "Yang Xinhai",
   "attrs": {
-   "nombre": "Mary Ann Cotton",
-   "pais": "Durham",
-   "decada": "1870"
+   "apodo": "El Monstruo Asesino",
+   "pais": "China",
+   "decada": "2000"
   },
   "triviaHints": [
-   "del té con arsénico"
+   "que recorría pueblos en bicicleta"
   ],
   "visual": {
    "type": "monogram",
-   "value": "L"
+   "value": "Y"
   },
-  "year": 1873
+  "year": 2003
+ },
+ {
+  "id": "ted-kaczynski",
+  "name": "Ted Kaczynski",
+  "attrs": {
+   "apodo": "Unabomber",
+   "pais": "Estados Unidos",
+   "decada": "1990"
+  },
+  "triviaHints": [
+   "matemático que enviaba paquetes explosivos"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "T"
+  },
+  "year": 1996
+ },
+ {
+  "id": "michel-fourniret",
+  "name": "Michel Fourniret",
+  "attrs": {
+   "apodo": "El Ogro de las Ardenas",
+   "pais": "Francia",
+   "decada": "2000"
+  },
+  "triviaHints": [
+   "que actuaba junto a su esposa"
+  ],
+  "visual": {
+   "type": "monogram",
+   "value": "M"
+  },
+  "year": 2008
  }
 ]

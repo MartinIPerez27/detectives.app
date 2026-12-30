@@ -117,7 +117,7 @@
   "attrs": {
    "poder": "cuerpo cibernético",
    "rival": "Deathstroke",
-   "base": "Detroit"
+   "base": "Torre Titán"
   },
   "triviaHints": [
    "que es Victor Stone"
@@ -149,7 +149,7 @@
   "attrs": {
    "poder": "visión de calor",
    "rival": "Reign",
-   "base": "National City"
+   "base": "Argo City"
   },
   "triviaHints": [
    "prima del Hombre de Acero"
@@ -245,7 +245,7 @@
   "attrs": {
    "poder": "armadura",
    "rival": "el Mandarín",
-   "base": "Malibú"
+   "base": "Torre Stark"
   },
   "triviaHints": [
    "que es Tony Stark"
@@ -293,7 +293,7 @@
   "attrs": {
    "poder": "furia gamma",
    "rival": "la Abominación",
-   "base": "Dayton"
+   "base": "Nuevo México"
   },
   "triviaHints": [
    "que se pone verde al enojarse"

@@ -2,9 +2,9 @@ import { useState } from 'react';
 import type { Value, Visual } from '../types';
 import { asset } from './Art';
 
-function Monogram({ text }: { text: string }) {
+function Monogram({ text, color }: { text: string; color?: string }) {
   return (
-    <span aria-hidden="true" className="grid aspect-square h-full place-items-center rounded-full border-2 border-white bg-red text-lg leading-none font-extrabold text-white">
+    <span aria-hidden="true" className={`grid aspect-square h-full place-items-center rounded-full border-2 border-white text-[0.8em] leading-none font-extrabold ${color ? 'text-ink' : 'bg-red text-white'}`} style={{ background: color }}>
       {text}
     </span>
   );
@@ -12,7 +12,7 @@ function Monogram({ text }: { text: string }) {
 
 export function Picture({ visual, label }: { visual: Visual; label: string }) {
   const [broken, setBroken] = useState(false);
-  if (visual.type === 'monogram' || broken) return <Monogram text={visual.type === 'monogram' ? visual.value : label[0]} />;
+  if (visual.type === 'monogram' || broken) return visual.type === 'monogram' ? <Monogram text={visual.value} color={visual.color} /> : <Monogram text={label[0]} />;
   const src =
     visual.type === 'face' ? asset(`people/${visual.value}.svg`)
     : visual.type === 'icon' ? asset(`items/${visual.value}.svg`)
@@ -20,7 +20,7 @@ export function Picture({ visual, label }: { visual: Visual; label: string }) {
     : visual.type === 'simple-icon' ? asset(`marcas/${visual.value}.svg`)
     : `${import.meta.env.BASE_URL}${visual.value}`;
   // Logos keep a white chip so dark marks stay visible.
-  const chip = visual.type === 'flag' ? 'rounded-[5px] border-2 border-white' : visual.type === 'simple-icon' ? 'rounded-lg bg-white p-1' : '';
+  const chip = visual.type === 'flag' ? 'rounded-[5px] border-2 border-white' : visual.type === 'simple-icon' || visual.type === 'image' ? 'rounded-lg bg-white p-1' : '';
   return <img src={src} alt="" draggable={false} onError={() => setBroken(true)} className={`max-h-full max-w-full object-contain ${chip}`} />;
 }
 

@@ -408,21 +408,21 @@
   "year": 1962
  },
  {
-  "id": "lord-lucan",
-  "name": "Lord Lucan",
+  "id": "dorothy-arnold",
+  "name": "Dorothy Arnold",
   "attrs": {
-   "pais": "Belgravia",
-   "decada": "1970",
-   "tipo": "aristócrata prófugo"
+   "pais": "Nueva York",
+   "decada": "1910",
+   "tipo": "heredera perdida"
   },
   "triviaHints": [
-   "del noble que se esfumó"
+   "que salió a comprar un libro y no volvió"
   ],
   "visual": {
    "type": "icon",
-   "value": "top-hat"
+   "value": "open-book"
   },
-  "year": 1974
+  "year": 1910
  },
  {
   "id": "agatha-christie",
@@ -459,21 +459,21 @@
   "year": 1948
  },
  {
-  "id": "cartas-de-circleville",
-  "name": "Cartas de Circleville",
+  "id": "luces-de-hessdalen",
+  "name": "Luces de Hessdalen",
   "attrs": {
-   "pais": "Ohio",
-   "decada": "1970",
-   "tipo": "anónimos"
+   "pais": "Noruega",
+   "decada": "1980",
+   "tipo": "luces inexplicadas"
   },
   "triviaHints": [
-   "de un pueblo acosado por correo"
+   "vistas en un valle"
   ],
   "visual": {
    "type": "icon",
-   "value": "envelope"
+   "value": "glowing-star"
   },
-  "year": 1976
+  "year": 1981
  },
  {
   "id": "cicada-3301",
@@ -646,21 +646,21 @@
   "year": 1922
  },
  {
-  "id": "codice-rohonc",
-  "name": "Códice Rohonc",
+  "id": "piedras-de-ica",
+  "name": "Piedras de Ica",
   "attrs": {
-   "pais": "Hungría",
-   "decada": "1830",
-   "tipo": "escritura desconocida"
+   "pais": "Perú",
+   "decada": "1960",
+   "tipo": "piezas discutidas"
   },
   "triviaHints": [
-   "de un libro donado a una academia"
+   "grabadas con supuestos dinosaurios"
   ],
   "visual": {
    "type": "icon",
-   "value": "books"
+   "value": "rock"
   },
-  "year": 1838
+  "year": 1966
  },
  {
   "id": "disco-de-festos",

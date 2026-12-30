@@ -48,4 +48,4 @@ npm run build           # chequeo de tipos y build
 
 - Personajes: [Open Peeps](https://www.openpeeps.com/) de Pablo Stanley (CC0), vía DiceBear.
 - Objetos: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) de Microsoft (MIT).
-- Tipografía: Baloo 2 (SIL OFL). Logos: Simple Icons. Banderas: flag-icons.
+- Tipografía: Baloo 2 (SIL OFL). Logos: Simple Icons y Wikimedia Commons (dominio público; las marcas son de sus dueños). Datos cotejados con Wikipedia en español. Banderas: flag-icons.
