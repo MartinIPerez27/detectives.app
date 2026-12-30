@@ -5,9 +5,9 @@ Lista acordada. Lo marcado ya está publicado.
 ## Mejoras
 - [x] Reescribir las pistas de ficha, con una frase propia por categoría
 - [x] Botón "Hay una versión nueva, actualizar"
-- [ ] Pantalla "Cómo se juega"
-- [ ] Elegir tu detective (avatar propio), a confirmar
-- [ ] Estadísticas
+- [x] Pantalla "Cómo se juega"
+- [x] Elegir tu detective (avatar propio), a confirmar
+- [x] Estadísticas
 
 ## Categorías
 - [x] Argentina
@@ -36,7 +36,7 @@ Lista acordada. Lo marcado ya está publicado.
 - [x] Fórmula 1
 
 ## Modos
-- [ ] Caso del día
+- [x] Caso del día
 - [ ] Culpable
 - [ ] Contrarreloj
 - [ ] Sin errores

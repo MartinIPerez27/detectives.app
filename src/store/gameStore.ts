@@ -25,6 +25,10 @@ export interface Save {
   bestStreak: number;
   current: Record<string, Progress>;
   last: string | null;
+  /** Solved daily cases by date. */
+  daily: Record<string, { seconds: number; perfect: boolean }>;
+  /** Face the player chose. */
+  avatar: string;
   extraLife: boolean;
   themes: string[];
   theme: string;
@@ -33,7 +37,7 @@ export interface Save {
 }
 
 const fresh = (): Save => ({
-  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null,
+  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null, daily: {}, avatar: '',
   extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, sound: true, vibration: true,
 });
 
@@ -94,7 +98,12 @@ export function spend(price: number): boolean {
 }
 
 export function saveProgress(key: string, p: Progress) {
-  update((s) => ({ current: { ...s.current, [key]: p }, last: key }));
+  // The daily case is not "the case to continue", and only today's half-played one is kept.
+  const daily = key.startsWith('diario:');
+  update((s) => ({
+    current: { ...Object.fromEntries(Object.entries(s.current).filter(([k]) => !daily || !k.startsWith('diario:'))), [key]: p },
+    last: daily ? s.last : key,
+  }));
 }
 
 /** Records a solved case; coins only the first time. */
@@ -121,6 +130,20 @@ export function finishCase(category: string, level: number, p: Progress) {
     },
   });
   return earned;
+}
+
+export const DAILY_COINS = 100;
+
+/** The daily case pays once per day and does not count towards the category. */
+export function finishDaily(day: string, p: Progress) {
+  const first = !state.daily[day];
+  const lines: [string, number][] = first ? [['Caso del día', DAILY_COINS]] : [];
+  update((s) => ({
+    current: Object.fromEntries(Object.entries(s.current).filter(([k]) => !k.startsWith('diario:'))),
+    daily: first ? { ...s.daily, [day]: { seconds: p.seconds, perfect: p.errors === 0 && !p.retried } } : s.daily,
+    coins: s.coins + (first ? DAILY_COINS : 0),
+  }));
+  return { lines, total: first ? DAILY_COINS : 0 };
 }
 
 export const resetSave = () => update(fresh());

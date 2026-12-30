@@ -11,12 +11,13 @@ import { primary, secondary } from '../components/ui';
 import { LEVELS, PRICES, blockOf } from '../engine/economy';
 import { loadLevel } from '../engine/levelLoader';
 import { colsOf } from '../engine/solver';
-import { finishCase, maxLives, newProgress, saveProgress, spend, useSave, getSave, type Progress } from '../store/gameStore';
+import { finishCase, finishDaily, maxLives, newProgress, saveProgress, spend, useSave, getSave, type Progress } from '../store/gameStore';
 import type { Category, Level } from '../types';
 
 const clock = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
-export default function PlayPage({ category, id }: { category: Category; id: number }) {
+/** `day` set = this is the daily case. */
+export default function PlayPage({ category, id, day }: { category: Category; id: number; day?: string }) {
   const [level, setLevel] = useState<Level | null>(null);
   const [error, setError] = useState(false);
   useEffect(() => {
@@ -27,19 +28,20 @@ export default function PlayPage({ category, id }: { category: Category; id: num
   if (error || !level)
     return (
       <main>
-        <Header title={`Caso #${id}`} back={`#/c/${category.id}`} />
+        <Header title={day ? 'Caso del día' : `Caso #${id}`} back={day ? '#/' : `#/c/${category.id}`} />
         <p className="p-4 text-mute">{error ? 'No se pudo cargar el caso. Conectate una vez para bajarlo y volvé a intentar.' : 'Abriendo expediente…'}</p>
       </main>
     );
-  return <Board category={category} level={level} />;
+  return <Board category={category} level={level} day={day} />;
 }
 
 const fingerprint = (level: Level) =>
   [...JSON.stringify([level.solution, level.rows.map((r) => r.values.map((v) => v.id))])].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0, 0);
 
-function Board({ category, level }: { category: Category; level: Level }) {
+function Board({ category, level, day }: { category: Category; level: Level; day?: string }) {
+  const home = day ? '#/' : `#/c/${category.id}`;
   // Tied to the board itself: if the data changes a case, its half-played state is not reused.
-  const key = `${category.id}:${level.id}:${fingerprint(level)}`;
+  const key = `${day ? `diario:${day}` : `${category.id}:${level.id}`}:${fingerprint(level)}`;
   const save = useSave();
   const [progress, setProgress] = useState<Progress>(() => getSave().current[key] ?? newProgress());
   const [picker, setPicker] = useState<{ row: number; col: number; anchor: DOMRect } | null>(null);
@@ -74,7 +76,7 @@ function Board({ category, level }: { category: Category; level: Level }) {
     setMarked(null);
     setHighlight(null);
     if (next.placed.length === total) {
-      setResult(finishCase(category.id, level.id, next));
+      setResult(day ? finishDaily(day, next) : finishCase(category.id, level.id, next));
       play('win');
     } else play('ok');
   }
@@ -159,13 +161,13 @@ function Board({ category, level }: { category: Category; level: Level }) {
   return (
     <div className="mx-auto flex h-dvh max-w-2xl flex-col overflow-hidden lg:max-w-6xl">
       <header className="flex items-center justify-between gap-2 px-2 pt-1.5 pb-0.5">
-        <div className="flex w-24"><Back href={`#/c/${category.id}`} /></div>
+        <div className="flex w-24"><Back href={home} /></div>
         <div className="text-center leading-none">
-          <h1 className="text-xl font-extrabold">Caso {level.id}</h1>
+          <h1 className="text-xl font-extrabold">{day ? 'Caso del día' : `Caso ${level.id}`}</h1>
           <span role="img" aria-label={`${progress.lives} vidas`} className="flex justify-center gap-0.5">
             {Array.from({ length: Math.max(maxLives(save), progress.lives) }, (_, i) => <Art key={i} name={i < progress.lives ? 'heart' : 'heart-empty'} size={20} />)}
           </span>
-          <span className="text-[11px] font-bold text-white/80 tabular-nums">{blockOf(level.id).name} · {clock(progress.seconds)}</span>
+          <span className="text-[11px] font-bold text-white/80 tabular-nums">{day ? category.name : blockOf(level.id).name} · {clock(progress.seconds)}</span>
         </div>
         <div className="flex w-24 justify-end"><Coins onClick={() => setShop(true)} /></div>
       </header>
@@ -203,13 +205,13 @@ function Board({ category, level }: { category: Category; level: Level }) {
           <div className="flex flex-col gap-3">
             <button type="button" disabled={save.coins < PRICES.life} onClick={() => spend(PRICES.life) && addLife()} className={primary}>Seguir con +1 vida ({PRICES.life})</button>
             <button type="button" onClick={() => { const p = newProgress(true); setProgress(p); saveProgress(key, p); setMessage(''); }} className={secondary}>Reiniciar gratis</button>
-            <a href={`#/c/${category.id}`} className="grid min-h-11 place-items-center font-bold">Salir</a>
+            <a href={home} className="grid min-h-11 place-items-center font-bold">Salir</a>
           </div>
         </Modal>
       )}
 
       {result && (
-        <Modal title="Caso resuelto" onClose={() => (location.hash = `#/c/${category.id}`)}>
+        <Modal title="Caso resuelto" onClose={() => (location.hash = home)}>
           {Array.from({ length: 24 }, (_, i) => (
             <span key={i} aria-hidden="true" className="confetti" style={{ left: `${(i * 37) % 100}%`, background: ['#ffd23f', '#ff8fc7', '#6cbf45', '#4a90d9'][i % 4], animationDelay: `${(i % 8) * 70}ms` }} />
           ))}
@@ -219,8 +221,8 @@ function Board({ category, level }: { category: Category; level: Level }) {
           ))}
           <p className="flex items-center justify-between py-2 text-lg font-extrabold"><span>Monedas ganadas</span><span className="flex items-center gap-1"><Art name="coin" size={20} />+{result.total}</span></p>
           <div className="flex flex-col gap-3">
-            {level.id < LEVELS && <a href={`#/jugar/${category.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
-            <a href={`#/c/${category.id}`} className={secondary}>Volver a {category.name}</a>
+            {!day && level.id < LEVELS && <a href={`#/jugar/${category.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
+            <a href={home} className={secondary}>{day ? 'Volver al inicio' : `Volver a ${category.name}`}</a>
           </div>
         </Modal>
       )}

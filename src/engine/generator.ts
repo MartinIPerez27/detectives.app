@@ -143,7 +143,7 @@ const SPECS: Record<string, Spec> = {
   },
 };
 
-const PEOPLE: [string, string][] = [['lucia', 'Lucía'], ['nacho', 'Nacho'], ['tomas', 'Tomás'], ['caro', 'Caro'], ['abril', 'Abril'], ['beto', 'Beto'], ['mora', 'Mora'], ['juli', 'Juli']];
+export const PEOPLE: [string, string][] = [['lucia', 'Lucía'], ['nacho', 'Nacho'], ['tomas', 'Tomás'], ['caro', 'Caro'], ['abril', 'Abril'], ['beto', 'Beto'], ['mora', 'Mora'], ['juli', 'Juli']];
 
 export function tier(level: number) {
   const block = BLOCKS.indexOf(blockOf(level));

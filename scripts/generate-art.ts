@@ -48,6 +48,8 @@ const set = JSON.parse(readFileSync('node_modules/@iconify-json/fluent-emoji-fla
 mkdirSync('public/assets/flags', { recursive: true });
 mkdirSync('public/assets/marcas', { recursive: true });
 // Category tiles and fact pictures use the set's own names.
+ITEMS.detective ??= 'detective';
+ITEMS.calendar ??= 'calendar';
 for (const c of CATEGORIES) {
   ITEMS[c.icon] ??= c.icon;
   for (const f of JSON.parse(readFileSync(`data/facts/${c.id}.json`, 'utf8')) as Fact[]) {

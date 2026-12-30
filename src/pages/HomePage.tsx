@@ -1,14 +1,16 @@
 import { useState } from 'react';
-import Art from '../components/Art';
+import Art, { asset } from '../components/Art';
 import Header from '../components/Header';
-import { chip, primary } from '../components/ui';
+import { chip, primary, secondary } from '../components/ui';
 import { CATEGORIES } from '../engine/categories';
+import { dailyCase, today } from '../engine/daily';
 import { LEVELS } from '../engine/economy';
 import { useSave } from '../store/gameStore';
 
 export default function HomePage() {
   const save = useSave();
   const [group, setGroup] = useState('Todas');
+  const day = today();
   const groups = ['Todas', ...new Set(CATEGORIES.map((c) => c.group))];
   const solved = (id: string) => Object.keys(save.done[id] ?? {}).length;
   const total = CATEGORIES.reduce((sum, c) => sum + solved(c.id), 0);
@@ -18,6 +20,9 @@ export default function HomePage() {
   return (
     <main className="mx-auto max-w-2xl pb-6">
       <Header title="Detectives">
+        <a href="#/perfil" aria-label="Tu detective y estadísticas" className="grid h-11 w-11 place-items-center overflow-hidden rounded-full bg-deep">
+          {save.avatar ? <img src={asset(`people/${save.avatar}.svg`)} alt="" className="h-full w-full" /> : <Art name="detective" size={26} />}
+        </a>
         <a href="#/ajustes" aria-label="Ajustes" className="grid h-11 w-11 place-items-center rounded-full bg-deep"><Art name="gear" size={24} /></a>
       </Header>
       <div className="mx-3 rounded-2xl bg-deep p-3">
@@ -26,6 +31,11 @@ export default function HomePage() {
           <span>{total} de {CATEGORIES.length * LEVELS} casos</span>
         </div>
         {last && <a href={`#/jugar/${last.id}/${lastLevel}`} className={`${primary} mt-3`}>Continuar caso #{lastLevel}, {last.name}</a>}
+        <a href="#/diario" className={`${secondary} mt-3`}>
+          <Art name="calendar" size={20} />
+          {save.daily[day] ? 'Caso del día resuelto' : `Caso del día: ${dailyCase(day).category.name}`}
+        </a>
+        <a href="#/ayuda" className="mt-1 grid min-h-11 place-items-center text-sm font-bold underline">Cómo se juega</a>
       </div>
       <div className="flex gap-2 overflow-x-auto px-3 py-3">
         {groups.map((g) => (

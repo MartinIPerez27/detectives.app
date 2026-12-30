@@ -22,6 +22,8 @@ npm run verify:levels   # falla si algún caso no tiene solución única
 npm run build           # chequeo de tipos y build
 ```
 
+Además: **Caso del día** (uno distinto por fecha, paga una vez), **Tu detective** (avatar y estadísticas) y **Cómo se juega**.
+
 ## Cómo funciona un caso
 
 - Las columnas son posiciones (A a F) y las filas son quién, qué eligió y datos independientes (cómo viajó, qué tomó, qué llevaba...). Todos los casos se pueden jugar en cualquier orden.
