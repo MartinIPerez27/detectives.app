@@ -1,30 +1,37 @@
 @import 'tailwindcss';
-@import '@fontsource/nunito/400.css';
-@import '@fontsource/nunito/700.css';
-@import '@fontsource/nunito/800.css';
-@import '@fontsource/kalam/700.css';
+@import '@fontsource/baloo-2/500.css';
+@import '@fontsource/baloo-2/600.css';
+@import '@fontsource/baloo-2/700.css';
+@import '@fontsource/baloo-2/800.css';
 
 @theme {
   --color-bg: var(--bg);
-  --color-paper: var(--paper);
-  --color-ink: var(--ink);
-  --color-mute: var(--mute);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-ok: #2f8a58;
-  --font-sans: 'Nunito', system-ui, sans-serif;
-  --font-hand: 'Kalam', cursive;
+  --color-ink: #2a2440;
+  --color-cream: #fff3dc;
+  --color-folder: #ffd695;
+  --color-tab: #f0a95a;
+  --color-card: #f3cfa3;
+  --color-card-edge: #c99367;
+  --color-drawer: #6e4a3c;
+  --color-wood: #a8643f;
+  --color-slot: #4a4d5e;
+  --color-filled: #4f7f6c;
+  --color-label: #6f678c;
+  --color-rule: #f4efe4;
+  --color-deep: #1c232c;
+  --color-go: #6cbf45;
+  --color-red: #d94544;
+  --font-sans: 'Baloo 2', system-ui, sans-serif;
 }
 
-:root { --bg: #f3efe7; --paper: #fffdf9; --ink: #2b2823; --mute: #6b655a; --line: #d6cebd; --accent: #c23b31; color-scheme: light; }
-:root[data-theme='dark'] { --bg: #191815; --paper: #24221e; --ink: #efeae0; --mute: #aba496; --line: #45413a; color-scheme: dark; }
-
-body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; overscroll-behavior-y: contain; }
-button { cursor: pointer; touch-action: manipulation; }
+:root { --bg: #2b3440; --dot: #364150; color-scheme: dark; }
+body { margin: 0; min-height: 100dvh; background: var(--bg) radial-gradient(var(--dot) 2px, transparent 2.5px) 0 0 / 22px 22px; color: #fff; font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; overscroll-behavior-y: contain; -webkit-text-size-adjust: 100%; }
+button { cursor: pointer; touch-action: manipulation; transition: transform 120ms cubic-bezier(0.23, 1, 0.32, 1); }
 button:disabled { cursor: default; }
-button:focus-visible, label:focus-within { outline: 2px solid var(--accent); outline-offset: -2px; }
-button:active:not(:disabled) { transform: scale(0.97); }
-button { transition: transform 120ms cubic-bezier(0.23, 1, 0.32, 1); }
-.pop { transition: opacity 150ms ease-out, transform 150ms cubic-bezier(0.23, 1, 0.32, 1); transform-origin: top center; }
+button:active:not(:disabled), a:active { transform: scale(0.96); }
+button:focus-visible, a:focus-visible, label:focus-within { outline: 3px solid #fff; outline-offset: -3px; }
+.pop { transition: opacity 160ms ease-out, transform 160ms cubic-bezier(0.23, 1, 0.32, 1); }
 @starting-style { .pop { opacity: 0; transform: scale(0.95); } }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.confetti { position: absolute; top: -12px; width: 8px; height: 13px; border-radius: 2px; animation: fall 1.8s cubic-bezier(0.23, 1, 0.32, 1) both; pointer-events: none; }
+@keyframes fall { to { transform: translateY(70vh) rotate(540deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .confetti { display: none; } }

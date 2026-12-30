@@ -1,12 +1,13 @@
-import { Eraser, Heart, Lightbulb, Pencil, Store } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
+import Art from '../components/Art';
 import CellPickerModal from '../components/CellPickerModal';
 import CluePanel from '../components/CluePanel';
-import Header from '../components/Header';
+import Header, { Back, Coins } from '../components/Header';
 import Modal from '../components/Modal';
 import PuzzleGrid from '../components/PuzzleGrid';
 import ShopModal, { type ShopItem } from '../components/ShopModal';
 import { play } from '../components/SoundManager';
+import { primary, secondary } from '../components/ui';
 import { PRICES, blockOf } from '../engine/economy';
 import { loadLevels } from '../engine/levelLoader';
 import { colsOf } from '../engine/solver';
@@ -105,17 +106,18 @@ function Board({ category, level }: { category: Category; level: Level }) {
   /** First value still missing, preferring the ones a pending clue talks about. */
   function missing(): [number, number] | undefined {
     const free = ([r, v]: [number, number]) => !placed.has(`${r}:${v}`);
-    return level.clues.flatMap((c, i) => (solved[i] ? [] : c.refs)).find(free)
+    return level.clues.flatMap((c, i) => (solved[i] || c.hidden ? [] : c.refs)).find(free)
       ?? level.rows.flatMap((row, r) => row.values.map((_, v): [number, number] => [r, v])).find(free);
   }
 
+  const keyClue = level.clues.findIndex((c, i) => !solved[i] && !c.hidden);
   const addLife = () => setProgress((p) => ({ ...p, lives: p.lives + 1 }));
   const items: ShopItem[] = [
     { label: 'Revelar una celda', price: PRICES.cell, disabled: !!result || lost, buy: () => { const m = missing(); if (m) place(...m); setShop(false); } },
     { label: 'Recargar 1 vida', price: PRICES.life, disabled: !!result || progress.lives >= maxLives(save), buy: () => { addLife(); setShop(false); } },
     {
-      label: 'Marcar la pista clave', price: PRICES.clue, disabled: !!result || lost || solved.every(Boolean), buy: () => {
-        const i = solved.indexOf(false);
+      label: 'Marcar la pista clave', price: PRICES.clue, disabled: !!result || lost || keyClue < 0, buy: () => {
+        const i = keyClue;
         const [r, v] = level.clues[i].refs.find(([r, v]) => !placed.has(`${r}:${v}`))!;
         setMarked(i);
         setHighlight(`${r}:${colsOf(level.solution[r][v])[0]}`);
@@ -133,35 +135,55 @@ function Board({ category, level }: { category: Category; level: Level }) {
     place(...m);
   };
 
+  const revealClue = () => {
+    if (!spend(PRICES.clue)) return setMessage(`Te faltan monedas: cuesta ${PRICES.clue}.`);
+    play('hint');
+    const next = { ...progress, revealed: true };
+    setProgress(next);
+    saveProgress(key, next);
+  };
+  const shown = level.clues.map((c) => !c.hidden || !!progress.revealed);
+  const done = solved.filter((x, i) => x && shown[i]).length;
+  const count = shown.filter(Boolean).length;
+
   const row = picker && level.rows[picker.row];
   const usedIds = new Set(row ? row.values.filter((_, v) => placed.has(`${picker!.row}:${v}`)).map((v) => v.id) : []);
-  const tool = 'flex h-14 flex-1 flex-col items-center justify-center gap-0.5 text-xs';
+  const round = 'relative grid h-[52px] w-[52px] shrink-0 place-items-center rounded-full border-[3px] border-folder shadow-[0_4px_0_#8c2d35] disabled:opacity-50';
+  const badge = 'absolute -top-1.5 -right-1.5 rounded-full bg-white px-1.5 text-xs font-extrabold text-ink';
 
   return (
-    <div className="mx-auto flex h-dvh max-w-2xl flex-col lg:max-w-6xl">
-      <Header title={`Caso #${level.id}`} subtitle={`${category.name}, ${blockOf(level.id).name}`} back={`#/c/${category.id}`}>
-        <div className="flex flex-col items-end">
-          <span role="img" aria-label={`${progress.lives} vidas`} className="flex gap-0.5 text-accent">
-            {Array.from({ length: Math.max(maxLives(save), progress.lives) }, (_, i) => <Heart key={i} size={15} className={i < progress.lives ? 'fill-current' : ''} />)}
+    <div className="mx-auto flex h-dvh max-w-2xl flex-col overflow-hidden lg:max-w-6xl">
+      <header className="flex items-center justify-between gap-2 px-2 pt-1.5 pb-0.5">
+        <div className="flex w-24"><Back href={`#/c/${category.id}`} /></div>
+        <div className="text-center leading-none">
+          <h1 className="text-xl font-extrabold">Caso {level.id}</h1>
+          <span role="img" aria-label={`${progress.lives} vidas`} className="flex justify-center gap-0.5">
+            {Array.from({ length: Math.max(maxLives(save), progress.lives) }, (_, i) => <Art key={i} name={i < progress.lives ? 'heart' : 'heart-empty'} size={20} />)}
           </span>
-          <span className="text-xs text-mute tabular-nums">{clock(progress.seconds)}</span>
+          <span className="text-[11px] font-bold text-white/80 tabular-nums">{blockOf(level.id).name} · {clock(progress.seconds)}</span>
         </div>
-      </Header>
+        <div className="flex w-24 justify-end"><Coins onClick={() => setShop(true)} /></div>
+      </header>
 
+      {/* Phone: grid on top, clues scroll below. Wide screens: side by side. */}
       <div className="flex min-h-0 flex-1 flex-col landscape:md:flex-row">
-        {/* Phone: grid on top, clues scroll below. Wide screens: side by side. */}
-        <div className="max-h-[62%] shrink-0 overflow-y-auto px-2 landscape:md:max-h-none landscape:md:flex-1 landscape:md:self-center">
+        <div className="shrink-0 px-2 landscape:md:flex-1 landscape:md:self-center landscape:md:overflow-y-auto">
           <PuzzleGrid level={level} progress={progress} highlight={highlight} onCell={onCell} />
-          <p role="status" className="min-h-5 text-center text-sm font-bold text-accent">{message}</p>
         </div>
-        <div className="flex min-h-0 flex-1 flex-col px-2 landscape:md:w-96 landscape:md:flex-none">
-          <div className="min-h-0 flex-1 overflow-y-auto"><CluePanel clues={level.clues} solved={solved} marked={marked} /></div>
-          <nav aria-label="Herramientas" className="flex border-t border-line bg-paper pb-[env(safe-area-inset-bottom)]">
-            <button type="button" aria-pressed={mode === 'notes'} onClick={() => setMode(mode === 'notes' ? 'play' : 'notes')} className={`${tool} ${mode === 'notes' ? 'bg-accent/15 font-bold' : ''}`}><Pencil size={21} />Notas</button>
-            <button type="button" onClick={revealCell} disabled={!!result || lost} className={tool}><Lightbulb size={21} />Pista ({PRICES.cell})</button>
-            <button type="button" aria-pressed={mode === 'erase'} onClick={() => setMode(mode === 'erase' ? 'play' : 'erase')} className={`${tool} ${mode === 'erase' ? 'bg-accent/15 font-bold' : ''}`}><Eraser size={21} />Borrar</button>
-            <button type="button" onClick={() => setShop(true)} className={tool}><Store size={21} />Tienda</button>
-          </nav>
+        <div className="flex min-h-0 flex-1 flex-col landscape:md:w-[420px] landscape:md:flex-none">
+          <p role="status" className="h-5 shrink-0 text-center text-sm font-extrabold text-folder">{message || (mode === 'notes' ? 'Modo notas: tocá una celda' : mode === 'erase' ? 'Tocá una celda para borrar sus notas' : '')}</p>
+          <div className="flex shrink-0 items-center gap-2.5 px-3 pb-2.5">
+            <div className="relative grid h-7 flex-1 place-items-center overflow-hidden rounded-full bg-deep text-sm font-extrabold">
+              <span className="absolute inset-y-0 left-0 bg-filled" style={{ width: `${(done / count) * 100}%` }} />
+              <span className="relative">Pistas: {done}/{count}</span>
+            </div>
+            <button type="button" aria-label="Notas" aria-pressed={mode === 'notes'} onClick={() => setMode(mode === 'notes' ? 'play' : 'notes')} className={`${round} ${mode === 'notes' ? 'bg-go' : 'bg-red'}`}><Art name="pencil" size={26} /></button>
+            <button type="button" aria-label={`Revelar una celda por ${PRICES.cell} monedas`} onClick={revealCell} disabled={!!result || lost} className={`${round} bg-red`}><Art name="bulb" size={28} /><span aria-hidden="true" className={badge}>{PRICES.cell}</span></button>
+            <button type="button" aria-label="Borrar notas" aria-pressed={mode === 'erase'} onClick={() => setMode(mode === 'erase' ? 'play' : 'erase')} className={`${round} ${mode === 'erase' ? 'bg-go' : 'bg-red'}`}><Art name="sponge" size={28} /></button>
+          </div>
+          <div className="min-h-0 flex-1 overflow-y-auto rounded-t-[20px] border-t-4 border-[#a8745a] bg-drawer pb-[env(safe-area-inset-bottom)]">
+            <CluePanel level={level} solved={solved} marked={marked} revealed={!!progress.revealed} canPay={save.coins >= PRICES.clue} onReveal={revealClue} />
+          </div>
         </div>
       </div>
 
@@ -172,25 +194,28 @@ function Board({ category, level }: { category: Category; level: Level }) {
 
       {lost && !shop && (
         <Modal title="Caso fallido" onClose={() => {}}>
-          <p className="mb-3 text-mute">Te quedaste sin vidas.</p>
-          <div className="flex flex-col gap-2">
-            <button type="button" disabled={save.coins < PRICES.life} onClick={() => spend(PRICES.life) && addLife()} className="min-h-12 rounded-xl bg-ink font-bold text-bg disabled:opacity-40">Seguir con +1 vida ({PRICES.life} monedas)</button>
-            <button type="button" onClick={() => { const p = newProgress(true); setProgress(p); saveProgress(key, p); setMessage(''); }} className="min-h-12 rounded-xl border border-line font-bold">Reiniciar gratis</button>
-            <a href={`#/c/${category.id}`} className="grid min-h-11 place-items-center text-mute">Salir</a>
+          <p className="mb-3 text-center font-bold">Te quedaste sin vidas.</p>
+          <div className="flex flex-col gap-3">
+            <button type="button" disabled={save.coins < PRICES.life} onClick={() => spend(PRICES.life) && addLife()} className={primary}>Seguir con +1 vida ({PRICES.life})</button>
+            <button type="button" onClick={() => { const p = newProgress(true); setProgress(p); saveProgress(key, p); setMessage(''); }} className={secondary}>Reiniciar gratis</button>
+            <a href={`#/c/${category.id}`} className="grid min-h-11 place-items-center font-bold">Salir</a>
           </div>
         </Modal>
       )}
 
       {result && (
         <Modal title="Caso resuelto" onClose={() => (location.hash = `#/c/${category.id}`)}>
-          <p className="mb-2 text-sm text-mute">En {clock(progress.seconds)}, {progress.errors === 0 ? 'sin errores' : `con ${progress.errors} error(es)`}.</p>
-          {result.lines.map(([label, value]) => (
-            <p key={label} className="flex justify-between border-b border-line py-1.5 text-sm"><span>{label}</span><span>+{value}</span></p>
+          {Array.from({ length: 24 }, (_, i) => (
+            <span key={i} aria-hidden="true" className="confetti" style={{ left: `${(i * 37) % 100}%`, background: ['#ffd23f', '#ff8fc7', '#6cbf45', '#4a90d9'][i % 4], animationDelay: `${(i % 8) * 70}ms` }} />
           ))}
-          <p className="flex justify-between py-2 font-bold"><span>Monedas ganadas</span><span>+{result.total}</span></p>
-          <div className="flex flex-col gap-2">
-            {level.id < 200 && <a href={`#/jugar/${category.id}/${level.id + 1}`} className="grid min-h-12 place-items-center rounded-xl bg-ink font-bold text-bg">Siguiente caso</a>}
-            <a href={`#/c/${category.id}`} className="grid min-h-11 place-items-center rounded-xl border border-line font-bold">Volver a {category.name}</a>
+          <p className="mb-2 text-center font-bold">En {clock(progress.seconds)}, {progress.errors === 0 ? 'sin errores' : `con ${progress.errors} error(es)`}.</p>
+          {result.lines.map(([label, value]) => (
+            <p key={label} className="flex justify-between border-b-2 border-card py-1 font-semibold"><span>{label}</span><span>+{value}</span></p>
+          ))}
+          <p className="flex items-center justify-between py-2 text-lg font-extrabold"><span>Monedas ganadas</span><span className="flex items-center gap-1"><Art name="coin" size={20} />+{result.total}</span></p>
+          <div className="flex flex-col gap-3">
+            {level.id < 200 && <a href={`#/jugar/${category.id}/${level.id + 1}`} className={primary}>Siguiente caso</a>}
+            <a href={`#/c/${category.id}`} className={secondary}>Volver a {category.name}</a>
           </div>
         </Modal>
       )}

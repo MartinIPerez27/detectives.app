@@ -216,6 +216,13 @@ export function buildLevel(categoryId: string, facts: Fact[], id: number, attemp
     }
   }
 
+  // One extra true clue, bought from the "Revelar" card.
+  if (n > 2) {
+    const used = new Set(clues.map((c) => c.text));
+    const extra = shuffle(candidates.filter((c) => (c.type === 'same' || c.type === 'next') && !used.has(c.text)), rand)[0];
+    if (extra) clues.push({ ...extra, hidden: true });
+  }
+
   const locks = [];
   const used = new Set<string>();
   while (locks.length < t.locks) {

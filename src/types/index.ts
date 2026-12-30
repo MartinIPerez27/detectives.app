@@ -26,6 +26,8 @@ export interface Clue {
   /** **bold** marks the named values. */
   text: string;
   know?: boolean;
+  /** Extra clue the player can pay to see. */
+  hidden?: boolean;
 }
 
 export interface Lock { row: number; col: number; after: number }

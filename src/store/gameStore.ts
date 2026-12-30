@@ -13,6 +13,8 @@ export interface Progress {
   seconds: number;
   /** Restarted after losing: no perfect bonus. */
   retried: boolean;
+  /** Paid to see the hidden clue. */
+  revealed?: boolean;
 }
 
 export interface Save {
@@ -26,14 +28,13 @@ export interface Save {
   extraLife: boolean;
   themes: string[];
   theme: string;
-  dark: boolean;
   sound: boolean;
   vibration: boolean;
 }
 
 const fresh = (): Save => ({
   v: 1, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null,
-  extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, dark: false, sound: true, vibration: true,
+  extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, sound: true, vibration: true,
 });
 
 const isObject = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);

@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "generate:art": "tsx scripts/generate-art.ts",
     "generate:levels": "tsx scripts/generate-levels.ts",
     "verify:levels": "tsx scripts/verify-levels.ts",
     "test": "tsx --test src/engine/*.test.ts",
@@ -11,13 +12,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "lucide-react": "^1.97.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@fontsource/kalam": "^6.0.0",
-    "@fontsource/nunito": "^6.0.1",
+    "@dicebear/collection": "^9.4.3",
+    "@dicebear/core": "^9.4.3",
+    "@fontsource/baloo-2": "^6.0.1",
+    "@iconify-json/fluent-emoji-flat": "^1.2.6",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

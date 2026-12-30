@@ -1,32 +1,66 @@
-import { BookOpen, Check } from 'lucide-react';
-import type { Clue } from '../types';
+import type { ReactNode } from 'react';
+import { PRICES } from '../engine/economy';
+import type { Clue, Level, Value } from '../types';
+import Art from './Art';
+import { Picture } from './EntityBadge';
 
-const rich = (text: string) => text.split('**').map((part, i) => (i % 2 ? <b key={i}>{part}</b> : part));
+const COLORS = ['#2450b0', '#0f6b4c', '#5b2f9e', '#9c2670'];
 
-export default function CluePanel({ clues, solved, marked }: { clues: Clue[]; solved: boolean[]; marked: number | null }) {
+/** **named** values get their picture and their row's colour. */
+function rich(clue: Clue, level: Level): ReactNode[] {
+  return clue.text.split('**').map((part, i) => {
+    if (!(i % 2)) return part;
+    let found: Value | undefined;
+    const row = level.rows.findIndex((r) => (found = r.values.find((v) => v.label === part)));
+    return (
+      <b key={i} style={{ color: row < 0 ? undefined : COLORS[row] }}>
+        {found?.visual && (
+          <span className="mr-0.5 inline-flex h-[18px] w-[18px] items-center justify-center align-[-4px]">
+            <Picture visual={found.visual} label={found.label} />
+          </span>
+        )}
+        {part}
+      </b>
+    );
+  });
+}
+
+interface Props {
+  level: Level;
+  solved: boolean[];
+  marked: number | null;
+  revealed: boolean;
+  canPay: boolean;
+  onReveal: () => void;
+}
+
+export default function CluePanel({ level, solved, marked, revealed, canPay, onReveal }: Props) {
+  const clues = level.clues;
   // Pending clues first, resolved ones sink to the bottom.
-  const order = clues.map((_, i) => i).sort((a, b) => Number(solved[a]) - Number(solved[b]));
+  const order = clues.map((_, i) => i).filter((i) => revealed || !clues[i].hidden).sort((a, b) => Number(solved[a]) - Number(solved[b]));
+  const hidden = !revealed && clues.some((c) => c.hidden);
+  const card = 'relative flex min-h-[76px] items-center justify-center rounded-xl border-2 px-1.5 py-2 text-center text-[13px] leading-[1.15] font-semibold text-ink shadow-[0_3px_0_rgba(0,0,0,.25)]';
   return (
-    <section aria-label="Pistas" className="rounded-t-2xl bg-paper px-4 pb-2">
-      <div className="flex items-baseline justify-between pt-2.5">
-        <h2 className="font-hand text-lg">Pistas</h2>
-        <span className="text-xs text-mute">{solved.filter(Boolean).length} de {clues.length}</span>
-      </div>
-      <ul>
-        {order.map((i) => (
-          <li key={i} className={`flex min-h-11 items-center gap-2.5 border-b border-line py-2 last:border-0 ${marked === i ? 'bg-accent/15' : ''}`}>
-            <span className="grid w-4 shrink-0 place-items-center">
-              {solved[i] ? <Check size={16} strokeWidth={3} className="text-ok" aria-label="Resuelta" /> : <span className="h-[7px] w-[7px] rounded-full bg-accent" />}
-            </span>
-            <span className={`text-sm leading-snug ${solved[i] ? 'text-mute line-through' : ''}`}>
-              {rich(clues[i].text)}
-              {clues[i].know && (
-                <span className="ml-1.5 inline-flex items-center gap-1 text-xs text-accent"><BookOpen size={12} aria-hidden="true" />Saber del tema</span>
-              )}
-            </span>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <ul aria-label="Pistas" className="grid grid-cols-3 gap-x-2 gap-y-2.5 px-2.5 pt-3 pb-4">
+      {order.map((i) => (
+        <li key={i} className={`${card} ${solved[i] ? 'border-[#8fc46a] bg-[#cdebb0]' : marked === i ? 'border-red bg-[#ffe27a]' : 'border-card-edge bg-card'}`}>
+          <span className={`absolute -top-1.5 -left-1 grid h-[18px] w-[18px] place-items-center rounded-[5px] border-2 border-cream text-xs font-extrabold ${solved[i] ? 'bg-[#1f9d57] text-white' : 'bg-drawer'}`}>
+            {solved[i] && <span aria-label="Resuelta">✓</span>}
+          </span>
+          <span className={solved[i] ? 'opacity-70' : ''}>
+            {rich(clues[i], level)}
+            {clues[i].know && <span className="mt-0.5 block text-[11px] font-extrabold text-[#a3312f]">Saber del tema</span>}
+          </span>
+        </li>
+      ))}
+      {hidden && (
+        <li>
+          <button type="button" onClick={onReveal} aria-disabled={!canPay} className={`${card} h-full w-full flex-col border-[#7fa8e0] bg-[#cfe4ff] font-extrabold text-[#2b55a0] ${canPay ? '' : 'opacity-60'}`}>
+            <Art name="question" size={26} />
+            Revelar · {PRICES.clue}
+          </button>
+        </li>
+      )}
+    </ul>
   );
 }

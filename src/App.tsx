@@ -14,14 +14,14 @@ const subscribe = (l: () => void) => {
 
 export default function App() {
   const hash = useSyncExternalStore(subscribe, () => location.hash);
-  const { dark, theme } = useSave();
+  const { theme } = useSave();
 
   useEffect(() => {
-    const root = document.documentElement;
-    root.dataset.theme = dark ? 'dark' : 'light';
-    root.style.setProperty('--accent', (THEMES.find((t) => t.id === theme) ?? THEMES[0]).color);
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#191815' : '#f3efe7');
-  }, [dark, theme]);
+    const t = THEMES.find((x) => x.id === theme) ?? THEMES[0];
+    document.documentElement.style.setProperty('--bg', t.bg);
+    document.documentElement.style.setProperty('--dot', t.dot);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t.bg);
+  }, [theme]);
 
   const [, page, categoryId, level] = hash.split('/');
   if (page === 'ajustes') return <SettingsPage />;

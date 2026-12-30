@@ -37,10 +37,10 @@ export default function CellPickerModal({ row, anchor, used, crossed, notesMode,
       aria-label={`${notesMode ? 'Tachar' : 'Elegir'}: ${row.label}`}
       onClose={onClose}
       onClick={(e) => e.target === e.currentTarget && onClose()}
-      className="pop m-0 max-h-[70vh] w-max max-w-[calc(100vw-16px)] rounded-2xl border-[1.5px] border-accent bg-paper p-2 text-ink shadow-xl backdrop:bg-black/20"
+      className="pop m-0 max-h-[70dvh] w-max max-w-[calc(100vw-16px)] rounded-2xl border-4 border-[#4a90d9] bg-[#8cc2f2] p-2 text-ink shadow-xl backdrop:bg-black/30"
       style={{ position: 'fixed', ...pos }}
     >
-      {notesMode && <p className="mb-1 text-center text-xs text-mute">Tocá para tachar</p>}
+      {notesMode && <p className="mb-1 text-center text-sm font-bold">Tocá para tachar</p>}
       <div className="grid gap-1.5" style={{ gridTemplateColumns: `repeat(${Math.min(4, row.values.length)}, 74px)` }}>
         {row.values.map((value, i) => {
           const done = used.has(value.id);
@@ -52,10 +52,10 @@ export default function CellPickerModal({ row, anchor, used, crossed, notesMode,
               disabled={done}
               aria-pressed={notesMode ? out : undefined}
               onClick={() => onPick(i)}
-              className={`flex min-h-[72px] flex-col items-center justify-center rounded-xl border border-line p-1 ${done ? 'opacity-35' : ''} ${out ? 'line-through opacity-50' : ''}`}
+              className={`flex min-h-[78px] flex-col items-center justify-center rounded-xl border-2 border-ink bg-cream p-1 ${done ? 'opacity-40' : ''} ${out ? 'line-through opacity-50' : ''}`}
             >
-              <EntityBadge value={value} size={34} />
-              {done && <span className="text-[9px] text-mute">ya usada</span>}
+              <EntityBadge value={value} size={40} text="text-xs" />
+              {done && <span className="text-[10px] leading-none font-bold">ya usada</span>}
             </button>
           );
         })}

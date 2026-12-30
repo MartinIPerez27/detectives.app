@@ -12,7 +12,7 @@ for (const { id } of CATEGORIES) {
   for (const level of levels) {
     total++;
     const truthful = level.clues.every((c) => holds(c, c.refs.map(([r, v]) => level.solution[r][v])));
-    const count = countSolutions(boardOf(level.cols, level.solution), level.clues.filter((c) => !c.know));
+    const count = countSolutions(boardOf(level.cols, level.solution), level.clues.filter((c) => !c.know && !c.hidden));
     if (!truthful || count !== 1) { console.error(`${id} #${level.id}: solutions=${count} truthful=${truthful}`); bad++; }
   }
 }

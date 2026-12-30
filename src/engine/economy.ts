@@ -1,11 +1,12 @@
 export const PRICES = { cell: 40, life: 60, clue: 25, extraLife: 500, theme: 1000 };
 export const START_COINS = 150;
 
+/** Visual themes recolour the backdrop. */
 export const THEMES = [
-  { id: 'carmesi', name: 'Carmesí Archivo', color: '#c23b31' },
-  { id: 'ambar', name: 'Ámbar Clásico', color: '#b57414' },
-  { id: 'cian', name: 'Cian Forense', color: '#127f93' },
-  { id: 'verde', name: 'Verde Táctico', color: '#4d7c2f' },
+  { id: 'carmesi', name: 'Carmesí Archivo', bg: '#2b3440', dot: '#364150' },
+  { id: 'ambar', name: 'Ámbar Clásico', bg: '#46382a', dot: '#564634' },
+  { id: 'cian', name: 'Cian Forense', bg: '#163c48', dot: '#1f4c5a' },
+  { id: 'verde', name: 'Verde Táctico', bg: '#23402f', dot: '#2d503b' },
 ];
 
 export const BLOCKS = [

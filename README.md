@@ -17,6 +17,7 @@ Primera versión jugable: Geografía, Mitología y Marcas, 200 casos cada una.
 npm ci
 npm run dev             # servidor local
 npm test                # solver y economía
+npm run generate:art    # personajes e íconos
 npm run generate:levels # regenera los casos desde data/facts
 npm run verify:levels   # falla si algún caso no tiene solución única
 npm run build           # chequeo de tipos y build
@@ -25,7 +26,7 @@ npm run build           # chequeo de tipos y build
 ## Cómo funciona un caso
 
 - Las columnas son posiciones (A a F) y las filas son quién, qué eligió y sus datos.
-- Celda con diagonal: lleva dos personas. Hilo rojo: dos columnas comparten la opción.
+- Celda con diagonal: lleva dos personas. Marco y esquina de color: dos columnas comparten la opción.
 - Las pistas "Saber del tema" son un atajo: todo caso se resuelve sin ellas.
 
 | Casos | Columnas × filas | Se suma |
@@ -42,3 +43,9 @@ npm run build           # chequeo de tipos y build
 2. Registrarla en `src/engine/categories.ts`.
 3. Definir sus filas y frases en `SPECS` (`scripts/generate-levels.ts`).
 4. `npm run generate:levels && npm run verify:levels`.
+
+## Créditos de arte
+
+- Personajes: [Open Peeps](https://www.openpeeps.com/) de Pablo Stanley (CC0), vía DiceBear.
+- Objetos: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) de Microsoft (MIT).
+- Tipografía: Baloo 2 (SIL OFL). Logos: Simple Icons. Banderas: flag-icons.

@@ -1,7 +1,8 @@
-import { Coins } from 'lucide-react';
 import { PRICES, THEMES } from '../engine/economy';
 import { spend, update, useSave } from '../store/gameStore';
+import Art from './Art';
 import Modal from './Modal';
+import { secondary } from './ui';
 
 export interface ShopItem { label: string; price: number; disabled?: boolean; buy: () => void }
 
@@ -22,18 +23,18 @@ export default function ShopModal({ items = [], onClose }: { items?: ShopItem[];
   ];
   return (
     <Modal title="Tienda de expediente" onClose={onClose}>
-      <p className="mb-2 flex items-center gap-1.5 text-sm text-mute"><Coins size={15} aria-hidden="true" />Tenés {save.coins} monedas</p>
-      <ul className="max-h-[55vh] overflow-auto">
+      <p className="mb-2 flex items-center justify-center gap-1 font-bold"><Art name="coin" size={18} />Tenés {save.coins} monedas</p>
+      <ul className="mb-3 flex max-h-[52dvh] flex-col gap-2 overflow-auto">
         {[...items, ...permanent].map((item) => (
-          <li key={item.label} className="border-b border-line">
-            <button type="button" disabled={item.disabled || save.coins < item.price} onClick={() => { if (spend(item.price)) item.buy(); }} className="flex min-h-12 w-full items-center justify-between gap-2 py-2 text-left disabled:opacity-45">
+          <li key={item.label}>
+            <button type="button" disabled={item.disabled || save.coins < item.price} onClick={() => { if (spend(item.price)) item.buy(); }} className="flex min-h-12 w-full items-center justify-between gap-2 rounded-xl border-2 border-card-edge bg-card px-3 py-1.5 text-left leading-tight font-bold disabled:opacity-45">
               <span>{item.label}</span>
-              <span className="shrink-0 font-bold">{item.price || 'Usar'}</span>
+              <span className="flex shrink-0 items-center gap-1 font-extrabold">{item.price ? <><Art name="coin" size={16} />{item.price}</> : 'Usar'}</span>
             </button>
           </li>
         ))}
       </ul>
-      <button type="button" onClick={onClose} className="mt-3 min-h-11 w-full rounded-xl border border-line font-bold">Cerrar</button>
+      <button type="button" onClick={onClose} className={secondary}>Cerrar</button>
     </Modal>
   );
 }
