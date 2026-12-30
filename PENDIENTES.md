@@ -1,10 +1,10 @@
 # Pendientes
 
-Lista acordada. Todavía no está implementada.
+Lista acordada. Lo marcado ya está publicado.
 
 ## Mejoras
-- [ ] Reescribir las pistas de ficha, con una frase propia por categoría
-- [ ] Botón "Hay una versión nueva, actualizar"
+- [x] Reescribir las pistas de ficha, con una frase propia por categoría
+- [x] Botón "Hay una versión nueva, actualizar"
 - [ ] Pantalla "Cómo se juega"
 - [ ] Elegir tu detective (avatar propio), a confirmar
 - [ ] Estadísticas
@@ -41,14 +41,12 @@ Lista acordada. Todavía no está implementada.
 
 ## Niveles
 - [x] 200 casos por dificultad (1000 por categoría), generados en el celular al abrirlos
-- [x] Fútbol, Básquet, Tenis y Fórmula 1, con escudos reales
-- [x] Pistas de ficha reescritas y botón "Actualizar"
 
 ## Deportes (categorías propias, pedidas por separado)
-- [ ] Fútbol: las 5 grandes ligas, Champions, Europa League, Libertadores, Sudamericana y Mundiales
-- [ ] Básquet: NBA y algo de Juegos Olímpicos
-- [ ] Tenis
-- [ ] Fórmula 1
+- [x] Fútbol: las 5 grandes ligas, Champions, Europa League, Libertadores, Sudamericana y Mundiales
+- [x] Básquet: NBA y algo de Juegos Olímpicos
+- [x] Tenis
+- [x] Fórmula 1
 
 ## Modos
 - [ ] Caso del día
