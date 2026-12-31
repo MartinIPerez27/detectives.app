@@ -41,6 +41,6 @@ Lista acordada. Lo marcado ya está publicado.
 - [x] Contrarreloj
 
 ## Juegos relacionados
-- [ ] El sospechoso
-- [ ] Línea de tiempo
-- [ ] El intruso
+- [x] El sospechoso
+- [x] Línea de tiempo
+- [x] El intruso

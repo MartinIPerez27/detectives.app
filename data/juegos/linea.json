@@ -1,0 +1,338 @@
+[
+ {
+  "year": -2560,
+  "text": "Se termina la Gran Pirámide de Guiza"
+ },
+ {
+  "year": -776,
+  "text": "Primeros Juegos Olímpicos antiguos"
+ },
+ {
+  "year": -753,
+  "text": "Fundación de Roma según la leyenda"
+ },
+ {
+  "year": -490,
+  "text": "Batalla de Maratón"
+ },
+ {
+  "year": -399,
+  "text": "Muerte de Sócrates"
+ },
+ {
+  "year": -331,
+  "text": "Alejandro Magno funda su imperio al vencer en Gaugamela"
+ },
+ {
+  "year": -218,
+  "text": "Aníbal cruza los Alpes"
+ },
+ {
+  "year": -44,
+  "text": "Asesinato de Julio César"
+ },
+ {
+  "year": 79,
+  "text": "El Vesubio sepulta Pompeya"
+ },
+ {
+  "year": 313,
+  "text": "Constantino tolera el cristianismo"
+ },
+ {
+  "year": 476,
+  "text": "Cae el Imperio romano de Occidente"
+ },
+ {
+  "year": 622,
+  "text": "La Hégira de Mahoma"
+ },
+ {
+  "year": 800,
+  "text": "Coronación de Carlomagno"
+ },
+ {
+  "year": 1066,
+  "text": "Batalla de Hastings"
+ },
+ {
+  "year": 1215,
+  "text": "Firma de la Carta Magna"
+ },
+ {
+  "year": 1271,
+  "text": "Marco Polo parte hacia China"
+ },
+ {
+  "year": 1348,
+  "text": "La peste negra arrasa Europa"
+ },
+ {
+  "year": 1431,
+  "text": "Muere Juana de Arco en la hoguera"
+ },
+ {
+  "year": 1450,
+  "text": "Gutenberg desarrolla la imprenta"
+ },
+ {
+  "year": 1453,
+  "text": "Caída de Constantinopla"
+ },
+ {
+  "year": 1492,
+  "text": "Colón llega a América"
+ },
+ {
+  "year": 1503,
+  "text": "Leonardo empieza La Gioconda"
+ },
+ {
+  "year": 1519,
+  "text": "Magallanes parte a dar la vuelta al mundo"
+ },
+ {
+  "year": 1521,
+  "text": "Cae Tenochtitlan"
+ },
+ {
+  "year": 1532,
+  "text": "Pizarro captura a Atahualpa"
+ },
+ {
+  "year": 1580,
+  "text": "Segunda fundación de Buenos Aires"
+ },
+ {
+  "year": 1605,
+  "text": "Se publica Don Quijote"
+ },
+ {
+  "year": 1610,
+  "text": "Galileo observa las lunas de Júpiter"
+ },
+ {
+  "year": 1687,
+  "text": "Newton publica sus Principia"
+ },
+ {
+  "year": 1769,
+  "text": "Watt patenta su máquina de vapor"
+ },
+ {
+  "year": 1776,
+  "text": "Independencia de Estados Unidos"
+ },
+ {
+  "year": 1789,
+  "text": "Revolución Francesa"
+ },
+ {
+  "year": 1796,
+  "text": "Jenner prueba la primera vacuna"
+ },
+ {
+  "year": 1800,
+  "text": "Volta presenta la pila eléctrica"
+ },
+ {
+  "year": 1806,
+  "text": "Primera invasión inglesa a Buenos Aires"
+ },
+ {
+  "year": 1810,
+  "text": "Revolución de Mayo"
+ },
+ {
+  "year": 1816,
+  "text": "Independencia argentina en Tucumán"
+ },
+ {
+  "year": 1817,
+  "text": "San Martín cruza los Andes"
+ },
+ {
+  "year": 1826,
+  "text": "Niépce toma la primera fotografía conservada"
+ },
+ {
+  "year": 1837,
+  "text": "Morse patenta el telégrafo en Estados Unidos"
+ },
+ {
+  "year": 1859,
+  "text": "Darwin publica El origen de las especies"
+ },
+ {
+  "year": 1863,
+  "text": "Abre el metro de Londres"
+ },
+ {
+  "year": 1869,
+  "text": "Mendeléyev arma la tabla periódica"
+ },
+ {
+  "year": 1872,
+  "text": "Se publica El gaucho Martín Fierro"
+ },
+ {
+  "year": 1876,
+  "text": "Bell patenta el teléfono"
+ },
+ {
+  "year": 1879,
+  "text": "Edison logra una lámpara eléctrica duradera"
+ },
+ {
+  "year": 1886,
+  "text": "Benz patenta su automóvil"
+ },
+ {
+  "year": 1889,
+  "text": "Se inaugura la Torre Eiffel"
+ },
+ {
+  "year": 1895,
+  "text": "Primera función de cine de los Lumière"
+ },
+ {
+  "year": 1903,
+  "text": "Vuelan los hermanos Wright"
+ },
+ {
+  "year": 1912,
+  "text": "Se hunde el Titanic"
+ },
+ {
+  "year": 1914,
+  "text": "Empieza la Primera Guerra Mundial"
+ },
+ {
+  "year": 1917,
+  "text": "Revolución Rusa"
+ },
+ {
+  "year": 1928,
+  "text": "Fleming descubre la penicilina"
+ },
+ {
+  "year": 1930,
+  "text": "Primer Mundial de fútbol en Uruguay"
+ },
+ {
+  "year": 1936,
+  "text": "Se inaugura el Obelisco de Buenos Aires"
+ },
+ {
+  "year": 1939,
+  "text": "Empieza la Segunda Guerra Mundial"
+ },
+ {
+  "year": 1945,
+  "text": "Termina la Segunda Guerra Mundial"
+ },
+ {
+  "year": 1953,
+  "text": "Se describe la doble hélice del ADN"
+ },
+ {
+  "year": 1957,
+  "text": "La URSS lanza el Sputnik"
+ },
+ {
+  "year": 1961,
+  "text": "Gagarin llega al espacio"
+ },
+ {
+  "year": 1964,
+  "text": "Aparece la tira Mafalda"
+ },
+ {
+  "year": 1969,
+  "text": "El ser humano pisa la Luna"
+ },
+ {
+  "year": 1973,
+  "text": "Primera llamada desde un celular"
+ },
+ {
+  "year": 1978,
+  "text": "Argentina gana su primer Mundial"
+ },
+ {
+  "year": 1981,
+  "text": "Sale la primera PC de IBM"
+ },
+ {
+  "year": 1983,
+  "text": "Vuelve la democracia a la Argentina"
+ },
+ {
+  "year": 1986,
+  "text": "Maradona gana el Mundial en México"
+ },
+ {
+  "year": 1989,
+  "text": "Cae el Muro de Berlín"
+ },
+ {
+  "year": 1991,
+  "text": "Se disuelve la Unión Soviética"
+ },
+ {
+  "year": 1994,
+  "text": "Sale la primera PlayStation"
+ },
+ {
+  "year": 1997,
+  "text": "Se publica el primer libro de Harry Potter"
+ },
+ {
+  "year": 1998,
+  "text": "Nace Google"
+ },
+ {
+  "year": 2001,
+  "text": "Nace Wikipedia"
+ },
+ {
+  "year": 2004,
+  "text": "Nace Facebook"
+ },
+ {
+  "year": 2005,
+  "text": "Aparece YouTube"
+ },
+ {
+  "year": 2007,
+  "text": "Sale el primer iPhone"
+ },
+ {
+  "year": 2009,
+  "text": "Sale WhatsApp"
+ },
+ {
+  "year": 2012,
+  "text": "El rover Curiosity aterriza en Marte"
+ },
+ {
+  "year": 2013,
+  "text": "Eligen Papa a Francisco"
+ },
+ {
+  "year": 2016,
+  "text": "Argentina gana su primera Copa Davis"
+ },
+ {
+  "year": 2020,
+  "text": "Empieza la pandemia de COVID-19"
+ },
+ {
+  "year": 2021,
+  "text": "Lanzan el telescopio James Webb"
+ },
+ {
+  "year": 2022,
+  "text": "Argentina gana el Mundial de Qatar"
+ }
+]

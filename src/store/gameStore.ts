@@ -28,6 +28,8 @@ export interface Save {
   last: string | null;
   /** Solved daily cases by date. */
   daily: Record<string, { seconds: number; perfect: boolean }>;
+  /** Consecutive rounds won in each side game. */
+  games: Record<string, { streak: number; best: number }>;
   /** Most cases solved in one race against the clock. */
   raceBest: number;
   /** Face the player chose. */
@@ -40,7 +42,7 @@ export interface Save {
 }
 
 const fresh = (): Save => ({
-  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null, daily: {}, raceBest: 0, avatar: '',
+  v: 2, coins: START_COINS, done: {}, streak: 0, bestStreak: 0, current: {}, last: null, daily: {}, raceBest: 0, games: {}, avatar: '',
   extraLife: false, themes: [THEMES[0].id], theme: THEMES[0].id, sound: true, vibration: true,
 });
 
@@ -139,6 +141,14 @@ export function finishRace(solved: number) {
   const record = solved > state.raceBest;
   update((s) => ({ raceBest: Math.max(s.raceBest, solved), coins: s.coins + solved * RACE_COINS }));
   return { record, best: state.raceBest };
+}
+
+/** 0 coins = the round was lost. */
+export function finishGame(id: string, coins: number) {
+  update((s) => {
+    const streak = coins ? (s.games[id]?.streak ?? 0) + 1 : 0;
+    return { coins: s.coins + coins, games: { ...s.games, [id]: { streak, best: Math.max(streak, s.games[id]?.best ?? 0) } } };
+  });
 }
 
 export const DAILY_COINS = 100;

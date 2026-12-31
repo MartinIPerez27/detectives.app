@@ -5,6 +5,7 @@ import { chip, primary, secondary } from '../components/ui';
 import { CATEGORIES } from '../engine/categories';
 import { CULPRIT } from '../engine/culprit';
 import { dailyCase, today } from '../engine/daily';
+import { GAMES } from '../engine/gameList';
 import { LEVELS } from '../engine/economy';
 import { useSave } from '../store/gameStore';
 
@@ -46,6 +47,16 @@ export default function HomePage() {
             Contrarreloj
           </a>
         </div>
+        <ul aria-label="Otros juegos" className="mt-2 grid grid-cols-3 gap-2">
+          {GAMES.map((g) => (
+            <li key={g.id}>
+              <a href={`#/juego/${g.id}`} className="flex h-full min-h-14 flex-col items-center justify-center rounded-2xl border-2 border-card-edge bg-card px-1 py-1 text-center text-xs leading-tight font-extrabold text-ink">
+                <Art name={g.icon} size={22} />
+                {g.name}
+              </a>
+            </li>
+          ))}
+        </ul>
         <a href="#/ayuda" className="mt-1 grid min-h-11 place-items-center text-sm font-bold underline">Cómo se juega</a>
       </div>
       <div className="flex gap-2 overflow-x-auto px-3 py-3">

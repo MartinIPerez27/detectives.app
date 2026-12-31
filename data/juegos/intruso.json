@@ -1,0 +1,972 @@
+[
+ {
+  "why": "son mamíferos",
+  "members": [
+   "Delfín",
+   "Ballena",
+   "Murciélago",
+   "Ornitorrinco",
+   "Foca",
+   "Elefante"
+  ],
+  "others": [
+   {
+    "name": "Pingüino",
+    "why": "es un ave"
+   },
+   {
+    "name": "Tiburón",
+    "why": "es un pez"
+   },
+   {
+    "name": "Cocodrilo",
+    "why": "es un reptil"
+   }
+  ]
+ },
+ {
+  "why": "son aves",
+  "members": [
+   "Pingüino",
+   "Avestruz",
+   "Cóndor",
+   "Colibrí",
+   "Flamenco",
+   "Búho"
+  ],
+  "others": [
+   {
+    "name": "Murciélago",
+    "why": "es un mamífero"
+   },
+   {
+    "name": "Mariposa",
+    "why": "es un insecto"
+   }
+  ]
+ },
+ {
+  "why": "son reptiles",
+  "members": [
+   "Cocodrilo",
+   "Iguana",
+   "Tortuga",
+   "Boa",
+   "Yacaré",
+   "Camaleón"
+  ],
+  "others": [
+   {
+    "name": "Rana",
+    "why": "es un anfibio"
+   },
+   {
+    "name": "Salamandra",
+    "why": "es un anfibio"
+   }
+  ]
+ },
+ {
+  "why": "son insectos",
+  "members": [
+   "Abeja",
+   "Hormiga",
+   "Mariposa",
+   "Mosquito",
+   "Grillo"
+  ],
+  "others": [
+   {
+    "name": "Araña",
+    "why": "es un arácnido"
+   },
+   {
+    "name": "Ciempiés",
+    "why": "es un miriápodo"
+   },
+   {
+    "name": "Escorpión",
+    "why": "es un arácnido"
+   }
+  ]
+ },
+ {
+  "why": "son planetas",
+  "members": [
+   "Marte",
+   "Venus",
+   "Júpiter",
+   "Saturno",
+   "Neptuno",
+   "Mercurio"
+  ],
+  "others": [
+   {
+    "name": "Plutón",
+    "why": "es un planeta enano"
+   },
+   {
+    "name": "Luna",
+    "why": "es un satélite"
+   },
+   {
+    "name": "Sol",
+    "why": "es una estrella"
+   }
+  ]
+ },
+ {
+  "why": "son capitales",
+  "members": [
+   "París",
+   "Roma",
+   "Lima",
+   "Tokio",
+   "El Cairo",
+   "Ottawa"
+  ],
+  "others": [
+   {
+    "name": "Sídney",
+    "why": "no es la capital de Australia"
+   },
+   {
+    "name": "Nueva York",
+    "why": "no es la capital de Estados Unidos"
+   },
+   {
+    "name": "Estambul",
+    "why": "no es la capital de Turquía"
+   }
+  ]
+ },
+ {
+  "why": "son países de Sudamérica",
+  "members": [
+   "Perú",
+   "Chile",
+   "Uruguay",
+   "Bolivia",
+   "Paraguay",
+   "Ecuador"
+  ],
+  "others": [
+   {
+    "name": "México",
+    "why": "está en América del Norte"
+   },
+   {
+    "name": "Panamá",
+    "why": "está en América Central"
+   },
+   {
+    "name": "España",
+    "why": "está en Europa"
+   }
+  ]
+ },
+ {
+  "why": "son países de Europa",
+  "members": [
+   "Francia",
+   "Grecia",
+   "Polonia",
+   "Noruega",
+   "Austria"
+  ],
+  "others": [
+   {
+    "name": "Marruecos",
+    "why": "está en África"
+   },
+   {
+    "name": "Japón",
+    "why": "está en Asia"
+   },
+   {
+    "name": "Canadá",
+    "why": "está en América"
+   }
+  ]
+ },
+ {
+  "why": "son países de África",
+  "members": [
+   "Kenia",
+   "Nigeria",
+   "Senegal",
+   "Egipto",
+   "Ghana"
+  ],
+  "others": [
+   {
+    "name": "India",
+    "why": "está en Asia"
+   },
+   {
+    "name": "Jamaica",
+    "why": "está en el Caribe"
+   }
+  ]
+ },
+ {
+  "why": "son provincias argentinas",
+  "members": [
+   "Salta",
+   "Chubut",
+   "Formosa",
+   "San Luis",
+   "La Pampa",
+   "Catamarca"
+  ],
+  "others": [
+   {
+    "name": "Rosario",
+    "why": "es una ciudad"
+   },
+   {
+    "name": "Bariloche",
+    "why": "es una ciudad"
+   },
+   {
+    "name": "Mar del Plata",
+    "why": "es una ciudad"
+   }
+  ]
+ },
+ {
+  "why": "son ríos",
+  "members": [
+   "Nilo",
+   "Amazonas",
+   "Paraná",
+   "Danubio",
+   "Sena",
+   "Misisipi"
+  ],
+  "others": [
+   {
+    "name": "Aconcagua",
+    "why": "es una montaña"
+   },
+   {
+    "name": "Titicaca",
+    "why": "es un lago"
+   },
+   {
+    "name": "Sahara",
+    "why": "es un desierto"
+   }
+  ]
+ },
+ {
+  "why": "son clubes argentinos",
+  "members": [
+   "Boca Juniors",
+   "River Plate",
+   "Racing",
+   "Vélez",
+   "San Lorenzo"
+  ],
+  "others": [
+   {
+    "name": "Peñarol",
+    "why": "es uruguayo"
+   },
+   {
+    "name": "Flamengo",
+    "why": "es brasileño"
+   },
+   {
+    "name": "Colo-Colo",
+    "why": "es chileno"
+   }
+  ]
+ },
+ {
+  "why": "juegan al tenis",
+  "members": [
+   "Federer",
+   "Nadal",
+   "Djokovic",
+   "Sabatini",
+   "Del Potro"
+  ],
+  "others": [
+   {
+    "name": "Ginóbili",
+    "why": "es basquetbolista"
+   },
+   {
+    "name": "Fangio",
+    "why": "fue piloto"
+   },
+   {
+    "name": "Pareto",
+    "why": "es yudoca"
+   }
+  ]
+ },
+ {
+  "why": "son pilotos de Fórmula 1",
+  "members": [
+   "Senna",
+   "Fangio",
+   "Hamilton",
+   "Verstappen",
+   "Schumacher",
+   "Prost"
+  ],
+  "others": [
+   {
+    "name": "Rossi",
+    "why": "corre en motos"
+   },
+   {
+    "name": "Nadal",
+    "why": "es tenista"
+   },
+   {
+    "name": "Bolt",
+    "why": "es atleta"
+   }
+  ]
+ },
+ {
+  "why": "son basquetbolistas",
+  "members": [
+   "Jordan",
+   "Ginóbili",
+   "Scola",
+   "Curry",
+   "Magic Johnson"
+  ],
+  "others": [
+   {
+    "name": "Messi",
+    "why": "es futbolista"
+   },
+   {
+    "name": "Vilas",
+    "why": "fue tenista"
+   }
+  ]
+ },
+ {
+  "why": "ganaron un Mundial de fútbol con Argentina",
+  "members": [
+   "Maradona",
+   "Kempes",
+   "Passarella",
+   "Di María",
+   "Julián Álvarez"
+  ],
+  "others": [
+   {
+    "name": "Riquelme",
+    "why": "no fue campeón mundial"
+   },
+   {
+    "name": "Batistuta",
+    "why": "no fue campeón mundial"
+   },
+   {
+    "name": "Crespo",
+    "why": "no fue campeón mundial"
+   }
+  ]
+ },
+ {
+  "why": "son instrumentos de cuerda",
+  "members": [
+   "Violín",
+   "Guitarra",
+   "Arpa",
+   "Violonchelo",
+   "Charango"
+  ],
+  "others": [
+   {
+    "name": "Flauta",
+    "why": "es de viento"
+   },
+   {
+    "name": "Bombo",
+    "why": "es de percusión"
+   },
+   {
+    "name": "Trompeta",
+    "why": "es de viento"
+   }
+  ]
+ },
+ {
+  "why": "son instrumentos de viento",
+  "members": [
+   "Flauta",
+   "Trompeta",
+   "Saxo",
+   "Clarinete",
+   "Quena"
+  ],
+  "others": [
+   {
+    "name": "Piano",
+    "why": "es de teclado y cuerdas"
+   },
+   {
+    "name": "Violín",
+    "why": "es de cuerda"
+   },
+   {
+    "name": "Tambor",
+    "why": "es de percusión"
+   }
+  ]
+ },
+ {
+  "why": "son bandas argentinas",
+  "members": [
+   "Soda Stereo",
+   "Los Redondos",
+   "Sumo",
+   "Babasónicos",
+   "Divididos"
+  ],
+  "others": [
+   {
+    "name": "Queen",
+    "why": "es británica"
+   },
+   {
+    "name": "Nirvana",
+    "why": "es de Estados Unidos"
+   },
+   {
+    "name": "Calle 13",
+    "why": "es de Puerto Rico"
+   }
+  ]
+ },
+ {
+  "why": "son de la mitología griega",
+  "members": [
+   "Zeus",
+   "Hades",
+   "Atenea",
+   "Apolo",
+   "Hermes"
+  ],
+  "others": [
+   {
+    "name": "Thor",
+    "why": "es nórdico"
+   },
+   {
+    "name": "Anubis",
+    "why": "es egipcio"
+   },
+   {
+    "name": "Neptuno",
+    "why": "es romano"
+   }
+  ]
+ },
+ {
+  "why": "son de la mitología nórdica",
+  "members": [
+   "Thor",
+   "Odín",
+   "Loki",
+   "Freya",
+   "Tyr"
+  ],
+  "others": [
+   {
+    "name": "Ra",
+    "why": "es egipcio"
+   },
+   {
+    "name": "Ares",
+    "why": "es griego"
+   },
+   {
+    "name": "Quetzalcóatl",
+    "why": "es mexica"
+   }
+  ]
+ },
+ {
+  "why": "son dioses egipcios",
+  "members": [
+   "Ra",
+   "Anubis",
+   "Osiris",
+   "Isis",
+   "Horus"
+  ],
+  "others": [
+   {
+    "name": "Poseidón",
+    "why": "es griego"
+   },
+   {
+    "name": "Odín",
+    "why": "es nórdico"
+   }
+  ]
+ },
+ {
+  "why": "son héroes de DC",
+  "members": [
+   "Superman",
+   "Batman",
+   "Flash",
+   "Aquaman",
+   "Mujer Maravilla"
+  ],
+  "others": [
+   {
+    "name": "Iron Man",
+    "why": "es de Marvel"
+   },
+   {
+    "name": "Hulk",
+    "why": "es de Marvel"
+   },
+   {
+    "name": "Thor",
+    "why": "es de Marvel"
+   }
+  ]
+ },
+ {
+  "why": "son héroes de Marvel",
+  "members": [
+   "Iron Man",
+   "Hulk",
+   "Spider-Man",
+   "Wolverine",
+   "Capitán América"
+  ],
+  "others": [
+   {
+    "name": "Batman",
+    "why": "es de DC"
+   },
+   {
+    "name": "Superman",
+    "why": "es de DC"
+   },
+   {
+    "name": "Flash",
+    "why": "es de DC"
+   }
+  ]
+ },
+ {
+  "why": "son pintores",
+  "members": [
+   "Van Gogh",
+   "Picasso",
+   "Dalí",
+   "Monet",
+   "Goya"
+  ],
+  "others": [
+   {
+    "name": "Mozart",
+    "why": "fue músico"
+   },
+   {
+    "name": "Rodin",
+    "why": "fue escultor"
+   },
+   {
+    "name": "Cervantes",
+    "why": "fue escritor"
+   }
+  ]
+ },
+ {
+  "why": "son escritores",
+  "members": [
+   "Borges",
+   "Cortázar",
+   "Neruda",
+   "Kafka",
+   "Tolstói"
+  ],
+  "others": [
+   {
+    "name": "Picasso",
+    "why": "fue pintor"
+   },
+   {
+    "name": "Einstein",
+    "why": "fue físico"
+   },
+   {
+    "name": "Beethoven",
+    "why": "fue músico"
+   }
+  ]
+ },
+ {
+  "why": "son científicos",
+  "members": [
+   "Newton",
+   "Darwin",
+   "Curie",
+   "Galileo",
+   "Hawking"
+  ],
+  "others": [
+   {
+    "name": "Napoleón",
+    "why": "fue militar"
+   },
+   {
+    "name": "Shakespeare",
+    "why": "fue escritor"
+   },
+   {
+    "name": "Goya",
+    "why": "fue pintor"
+   }
+  ]
+ },
+ {
+  "why": "son próceres argentinos",
+  "members": [
+   "San Martín",
+   "Belgrano",
+   "Güemes",
+   "Moreno",
+   "Saavedra"
+  ],
+  "others": [
+   {
+    "name": "Bolívar",
+    "why": "nació en Venezuela"
+   },
+   {
+    "name": "Artigas",
+    "why": "es el prócer uruguayo"
+   },
+   {
+    "name": "O'Higgins",
+    "why": "es el prócer chileno"
+   }
+  ]
+ },
+ {
+  "why": "son huesos",
+  "members": [
+   "Fémur",
+   "Tibia",
+   "Húmero",
+   "Clavícula",
+   "Rótula"
+  ],
+  "others": [
+   {
+    "name": "Bíceps",
+    "why": "es un músculo"
+   },
+   {
+    "name": "Hígado",
+    "why": "es un órgano"
+   },
+   {
+    "name": "Tendón",
+    "why": "no es un hueso"
+   }
+  ]
+ },
+ {
+  "why": "son órganos",
+  "members": [
+   "Hígado",
+   "Riñón",
+   "Páncreas",
+   "Bazo",
+   "Pulmón"
+  ],
+  "others": [
+   {
+    "name": "Fémur",
+    "why": "es un hueso"
+   },
+   {
+    "name": "Bíceps",
+    "why": "es un músculo"
+   }
+  ]
+ },
+ {
+  "why": "son frutas",
+  "members": [
+   "Manzana",
+   "Banana",
+   "Frutilla",
+   "Durazno",
+   "Kiwi"
+  ],
+  "others": [
+   {
+    "name": "Zanahoria",
+    "why": "es una raíz"
+   },
+   {
+    "name": "Lechuga",
+    "why": "es una hoja"
+   },
+   {
+    "name": "Papa",
+    "why": "es un tubérculo"
+   }
+  ]
+ },
+ {
+  "why": "son comidas italianas",
+  "members": [
+   "Pizza",
+   "Lasaña",
+   "Risotto",
+   "Ñoquis",
+   "Tiramisú"
+  ],
+  "others": [
+   {
+    "name": "Sushi",
+    "why": "es japonés"
+   },
+   {
+    "name": "Tacos",
+    "why": "son mexicanos"
+   },
+   {
+    "name": "Paella",
+    "why": "es española"
+   }
+  ]
+ },
+ {
+  "why": "son bebidas con alcohol",
+  "members": [
+   "Vino",
+   "Cerveza",
+   "Sidra",
+   "Sake",
+   "Whisky"
+  ],
+  "others": [
+   {
+    "name": "Limonada",
+    "why": "no lleva alcohol"
+   },
+   {
+    "name": "Horchata",
+    "why": "no lleva alcohol"
+   },
+   {
+    "name": "Licuado",
+    "why": "no lleva alcohol"
+   }
+  ]
+ },
+ {
+  "why": "son películas animadas",
+  "members": [
+   "Toy Story",
+   "Shrek",
+   "Coco",
+   "Frozen",
+   "Wall-E"
+  ],
+  "others": [
+   {
+    "name": "Titanic",
+    "why": "es con actores"
+   },
+   {
+    "name": "Rocky",
+    "why": "es con actores"
+   },
+   {
+    "name": "Psicosis",
+    "why": "es con actores"
+   }
+  ]
+ },
+ {
+  "why": "son consolas de videojuegos",
+  "members": [
+   "PlayStation",
+   "Game Boy",
+   "Wii",
+   "Xbox",
+   "Sega Genesis"
+  ],
+  "others": [
+   {
+    "name": "Tetris",
+    "why": "es un juego"
+   },
+   {
+    "name": "Pac-Man",
+    "why": "es un juego"
+   },
+   {
+    "name": "Walkman",
+    "why": "reproduce música"
+   }
+  ]
+ },
+ {
+  "why": "son marcas de autos",
+  "members": [
+   "Toyota",
+   "Peugeot",
+   "Fiat",
+   "Volvo",
+   "Renault"
+  ],
+  "others": [
+   {
+    "name": "Adidas",
+    "why": "hace ropa deportiva"
+   },
+   {
+    "name": "Nokia",
+    "why": "hace teléfonos"
+   },
+   {
+    "name": "Arcor",
+    "why": "hace golosinas"
+   }
+  ]
+ },
+ {
+  "why": "son marcas argentinas",
+  "members": [
+   "Arcor",
+   "Havanna",
+   "Topper",
+   "Quilmes",
+   "Freddo"
+  ],
+  "others": [
+   {
+    "name": "Nike",
+    "why": "es de Estados Unidos"
+   },
+   {
+    "name": "Lego",
+    "why": "es de Dinamarca"
+   },
+   {
+    "name": "Sony",
+    "why": "es japonesa"
+   }
+  ]
+ },
+ {
+  "why": "están en la Argentina",
+  "members": [
+   "Obelisco",
+   "Perito Moreno",
+   "Cueva de las Manos",
+   "Cabildo",
+   "La Bombonera"
+  ],
+  "others": [
+   {
+    "name": "Machu Picchu",
+    "why": "está en Perú"
+   },
+   {
+    "name": "Cristo Redentor",
+    "why": "está en Brasil"
+   },
+   {
+    "name": "Coliseo",
+    "why": "está en Italia"
+   }
+  ]
+ },
+ {
+  "why": "son libros de la literatura argentina",
+  "members": [
+   "Martín Fierro",
+   "Rayuela",
+   "El Aleph",
+   "El túnel",
+   "Facundo"
+  ],
+  "others": [
+   {
+    "name": "Don Quijote",
+    "why": "es español"
+   },
+   {
+    "name": "Hamlet",
+    "why": "es inglés"
+   },
+   {
+    "name": "La Odisea",
+    "why": "es griega"
+   }
+  ]
+ },
+ {
+  "why": "son inventos anteriores al siglo XX",
+  "members": [
+   "Imprenta",
+   "Teléfono",
+   "Telégrafo",
+   "Pila",
+   "Brújula"
+  ],
+  "others": [
+   {
+    "name": "Internet",
+    "why": "es del siglo XX"
+   },
+   {
+    "name": "Transistor",
+    "why": "es del siglo XX"
+   },
+   {
+    "name": "Microondas",
+    "why": "es del siglo XX"
+   }
+  ]
+ },
+ {
+  "why": "son números primos",
+  "members": [
+   "2",
+   "3",
+   "7",
+   "11",
+   "13",
+   "17"
+  ],
+  "others": [
+   {
+    "name": "9",
+    "why": "se divide por 3"
+   },
+   {
+    "name": "15",
+    "why": "se divide por 5"
+   },
+   {
+    "name": "21",
+    "why": "se divide por 7"
+   }
+  ]
+ }
+]

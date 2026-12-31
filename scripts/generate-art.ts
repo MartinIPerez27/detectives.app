@@ -1,5 +1,6 @@
 // Writes the illustrations the app ships: npm run generate:art
 // Characters: Open Peeps by Pablo Stanley (CC0). Objects: Fluent Emoji by Microsoft (MIT).
+import { GAMES } from '../src/engine/gameList';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createAvatar } from '@dicebear/core';
 import { openPeeps } from '@dicebear/collection';
@@ -51,6 +52,7 @@ mkdirSync('public/assets/marcas', { recursive: true });
 ITEMS.detective ??= 'detective';
 ITEMS.calendar ??= 'calendar';
 ITEMS.stopwatch ??= 'stopwatch';
+for (const g of GAMES) ITEMS[g.icon] ??= g.icon;
 for (const c of CATEGORIES) {
   ITEMS[c.icon] ??= c.icon;
   for (const f of JSON.parse(readFileSync(`data/facts/${c.id}.json`, 'utf8')) as Fact[]) {

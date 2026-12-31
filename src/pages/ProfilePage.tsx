@@ -3,6 +3,7 @@ import Header from '../components/Header';
 import { CATEGORIES } from '../engine/categories';
 import { CULPRIT } from '../engine/culprit';
 import { dailyStreak, today } from '../engine/daily';
+import { GAMES } from '../engine/gameList';
 import { BLOCKS, LEVELS, blockOf } from '../engine/economy';
 import { PEOPLE } from '../engine/generator';
 import { update, useSave } from '../store/gameStore';
@@ -21,6 +22,7 @@ export default function ProfilePage() {
     ['Tiempo resolviendo', duration(seconds)],
     ['Promedio por caso', duration(solved.length ? Math.round(seconds / solved.length) : 0)],
     ['Récord contrarreloj', save.raceBest],
+    ...GAMES.map((g): [string, number] => [`Mejor racha: ${g.name}`, save.games[g.id]?.best ?? 0]),
     ['Casos del día', Object.keys(save.daily).length],
     ['Días seguidos', dailyStreak(Object.keys(save.daily), today())],
   ];
