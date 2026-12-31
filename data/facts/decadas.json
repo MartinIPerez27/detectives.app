@@ -1,0 +1,842 @@
+[
+ {
+  "id": "walkman",
+  "name": "Walkman",
+  "attrs": {},
+  "triviaHints": [
+   "de música portátil en casete",
+   "que creó Sony"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "headphone"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "videocasetera",
+  "name": "Videocasetera",
+  "attrs": {},
+  "triviaHints": [
+   "que grababa la tele en cinta",
+   "de la VHS"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "film-projector"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "cubo-rubik",
+  "name": "Cubo Rubik",
+  "attrs": {},
+  "triviaHints": [
+   "de seis caras de colores",
+   "que inventó un húngaro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "puzzle-piece"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "tamagotchi",
+  "name": "Tamagotchi",
+  "attrs": {},
+  "triviaHints": [
+   "de la mascota virtual que había que alimentar",
+   "que venía de Japón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hatching-chick"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "game-boy",
+  "name": "Game Boy",
+  "attrs": {},
+  "triviaHints": [
+   "de la consola de bolsillo gris",
+   "que traía el Tetris"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "video-game"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "disquete",
+  "name": "Disquete",
+  "attrs": {},
+  "triviaHints": [
+   "que guardaba apenas un mega y medio",
+   "que hoy es el ícono de guardar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "floppy-disk"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "casete",
+  "name": "Casete",
+  "attrs": {},
+  "triviaHints": [
+   "que se rebobinaba con una birome",
+   "de cinta con dos lados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "videocassette"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "discman",
+  "name": "Discman",
+  "attrs": {},
+  "triviaHints": [
+   "que reproducía compactos caminando",
+   "que saltaba con los golpes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "optical-disk"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "beeper",
+  "name": "Beeper",
+  "attrs": {},
+  "triviaHints": [
+   "que avisaba con un pitido",
+   "de mensajes antes del celular"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pager"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "family-game",
+  "name": "Family Game",
+  "attrs": {},
+  "triviaHints": [
+   "de la consola clon de cartuchos amarillos",
+   "que se enchufaba al televisor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clapper-board"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "telefono-con-disco",
+  "name": "Teléfono con disco",
+  "attrs": {},
+  "triviaHints": [
+   "donde se marcaba girando el dedo",
+   "de línea y cable enrulado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "telephone"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "polaroid",
+  "name": "Polaroid",
+  "attrs": {},
+  "triviaHints": [
+   "que sacaba la foto revelada al instante",
+   "de fotos con marco blanco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camera-with-flash"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "yo-yo",
+  "name": "Yo-yo",
+  "attrs": {},
+  "triviaHints": [
+   "que sube y baja por un hilo",
+   "de los campeonatos en la escuela"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yo-yo"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "tazos",
+  "name": "Tazos",
+  "attrs": {},
+  "triviaHints": [
+   "de fichas redondas que venían en las papas fritas",
+   "que se ganaban en el recreo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yellow-circle"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "figuritas",
+  "name": "Figuritas",
+  "attrs": {},
+  "triviaHints": [
+   "que se pegaban en el álbum",
+   "que se cambiaban en el patio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flower-playing-cards"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "rollers",
+  "name": "Rollers",
+  "attrs": {},
+  "triviaHints": [
+   "de patines con ruedas en línea",
+   "que se pusieron de moda en los noventa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "roller-skate"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "maquina-de-escribir",
+  "name": "Máquina de escribir",
+  "attrs": {},
+  "triviaHints": [
+   "que sonaba al final de cada renglón",
+   "de cinta entintada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "keyboard"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "televisor-de-tubo",
+  "name": "Televisor de tubo",
+  "attrs": {},
+  "triviaHints": [
+   "que era gordo y pesado",
+   "de antena con perchita"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "television"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "modem-telefonico",
+  "name": "Modem telefónico",
+  "attrs": {},
+  "triviaHints": [
+   "que hacía ruidos al conectarse",
+   "que ocupaba la línea de la casa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "satellite-antenna"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "fichines",
+  "name": "Fichines",
+  "attrs": {},
+  "triviaHints": [
+   "de los salones de videojuegos",
+   "que se jugaban con fichas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "joystick"
+  },
+  "kind": "objeto"
+ },
+ {
+  "id": "thriller",
+  "name": "Thriller",
+  "attrs": {},
+  "triviaHints": [
+   "del disco de Michael Jackson con zombis",
+   "que es de los más vendidos de la historia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-zombie"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "mtv",
+  "name": "MTV",
+  "attrs": {},
+  "triviaHints": [
+   "del canal de videoclips",
+   "que arrancó en 1981"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "television"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "madonna",
+  "name": "Madonna",
+  "attrs": {},
+  "triviaHints": [
+   "a quien llaman la reina del pop",
+   "de Like a Virgin"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microphone"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "volver-al-futuro",
+  "name": "Volver al futuro",
+  "attrs": {},
+  "triviaHints": [
+   "de Marty McFly y el Doc",
+   "que viaja a 1955"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alarm-clock"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "titanic",
+  "name": "Titanic",
+  "attrs": {},
+  "triviaHints": [
+   "de Jack y Rose",
+   "que arrasó en los Oscar de 1998"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ship"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "jurassic-park",
+  "name": "Jurassic Park",
+  "attrs": {},
+  "triviaHints": [
+   "de dinosaurios clonados",
+   "que dirigió Spielberg en 1993"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "t-rex"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "friends",
+  "name": "Friends",
+  "attrs": {},
+  "triviaHints": [
+   "de seis amigos en Nueva York",
+   "que se juntan en el Central Perk"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "couch-and-lamp"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "soda-stereo",
+  "name": "Soda Stereo",
+  "attrs": {},
+  "triviaHints": [
+   "de Cerati, Zeta y Charly Alberti",
+   "que cantó De música ligera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "guitar"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "los-redondos",
+  "name": "Los Redondos",
+  "attrs": {},
+  "triviaHints": [
+   "de Ricota y el Indio Solari",
+   "que llenaba estadios sin publicidad"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cheese-wedge"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "nirvana",
+  "name": "Nirvana",
+  "attrs": {},
+  "triviaHints": [
+   "de Kurt Cobain y el grunge",
+   "que cantó Smells Like Teen Spirit"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "skull"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "queen",
+  "name": "Queen",
+  "attrs": {},
+  "triviaHints": [
+   "de Freddie Mercury",
+   "que brilló en Live Aid"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "britney",
+  "name": "Britney",
+  "attrs": {},
+  "triviaHints": [
+   "de Baby One More Time",
+   "a quien llaman la princesa del pop"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "school"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "spice-girls",
+  "name": "Spice Girls",
+  "attrs": {},
+  "triviaHints": [
+   "de cinco chicas británicas",
+   "que gritaban girl power"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-dancing"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "backstreet-boys",
+  "name": "Backstreet Boys",
+  "attrs": {},
+  "triviaHints": [
+   "de la boy band de Everybody",
+   "que rivalizaba con NSYNC"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-dancing"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "top-gun",
+  "name": "Top Gun",
+  "attrs": {},
+  "triviaHints": [
+   "de pilotos de combate con Tom Cruise",
+   "que puso de moda la campera de aviador"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "airplane"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "e-t",
+  "name": "E.T.",
+  "attrs": {},
+  "triviaHints": [
+   "del extraterrestre que quiere llamar a casa",
+   "que volaba en bicicleta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alien"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "rodrigo",
+  "name": "Rodrigo",
+  "attrs": {},
+  "triviaHints": [
+   "de El Potro cordobés",
+   "que cantó La mano de Dios"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "gilda",
+  "name": "Gilda",
+  "attrs": {},
+  "triviaHints": [
+   "que cantó No me arrepiento de este amor",
+   "de la cumbia y santuario en la ruta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cherry-blossom"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "xuxa",
+  "name": "Xuxa",
+  "attrs": {},
+  "triviaHints": [
+   "de la animadora brasileña rubia",
+   "que bajaba de una nave"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "mambru",
+  "name": "Mambrú",
+  "attrs": {},
+  "triviaHints": [
+   "de la banda salida de Popstars",
+   "que fue la versión masculina de Bandana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-note"
+  },
+  "kind": "cultura"
+ },
+ {
+  "id": "guerra-de-malvinas",
+  "name": "Guerra de Malvinas",
+  "attrs": {},
+  "triviaHints": [
+   "que enfrentó a Argentina y el Reino Unido en 1982",
+   "de las islas del Atlántico Sur"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fk"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "vuelta-democratica",
+  "name": "Vuelta democrática",
+  "attrs": {},
+  "triviaHints": [
+   "de Alfonsín en 1983",
+   "que terminó con la dictadura"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ballot-box-with-ballot"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "mundial-86",
+  "name": "Mundial 86",
+  "attrs": {},
+  "triviaHints": [
+   "de México y la mano de Dios",
+   "que consagró a Maradona"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "caida-del-muro",
+  "name": "Caída del Muro",
+  "attrs": {},
+  "triviaHints": [
+   "de Berlín en 1989",
+   "que anunció el fin de la Guerra Fría"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brick"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "chernobil",
+  "name": "Chernóbil",
+  "attrs": {},
+  "triviaHints": [
+   "del accidente nuclear de 1986",
+   "de una planta en Ucrania soviética"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "radioactive"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "challenger",
+  "name": "Challenger",
+  "attrs": {},
+  "triviaHints": [
+   "del transbordador que explotó en 1986",
+   "que llevaba a una maestra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rocket"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "la-hiper",
+  "name": "La híper",
+  "attrs": {},
+  "triviaHints": [
+   "donde los precios cambiaban varias veces por día",
+   "que golpeó a Argentina en 1989"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "money-with-wings"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "el-uno-a-uno",
+  "name": "El uno a uno",
+  "attrs": {},
+  "triviaHints": [
+   "de la Convertibilidad",
+   "que igualó peso y dólar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dollar-banknote"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "mandela-libre",
+  "name": "Mandela libre",
+  "attrs": {},
+  "triviaHints": [
+   "que salió de prisión en 1990",
+   "de Sudáfrica y el fin del apartheid"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-fist"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "fin-de-la-urss",
+  "name": "Fin de la URSS",
+  "attrs": {},
+  "triviaHints": [
+   "que ocurrió en 1991",
+   "de la disolución soviética"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "ru"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "internet",
+  "name": "Internet",
+  "attrs": {},
+  "triviaHints": [
+   "de la web que llegó a las casas",
+   "que creció con Tim Berners-Lee"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-with-meridians"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "oveja-dolly",
+  "name": "Oveja Dolly",
+  "attrs": {},
+  "triviaHints": [
+   "del primer mamífero clonado",
+   "que nació en Escocia en 1996"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ewe"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "efecto-2000",
+  "name": "Efecto 2000",
+  "attrs": {},
+  "triviaHints": [
+   "del temor a que fallaran las computadoras",
+   "que llegó con el cambio de milenio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "warning"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "mundial-90",
+  "name": "Mundial 90",
+  "attrs": {},
+  "triviaHints": [
+   "de Italia y Goycochea atajando penales",
+   "que dejó a Argentina subcampeona"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "goal-net"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "indultos",
+  "name": "Indultos",
+  "attrs": {},
+  "triviaHints": [
+   "de Menem a los militares condenados",
+   "que se firmaron en 1989 y 1990"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "atentado-a-la-amia",
+  "name": "Atentado a la AMIA",
+  "attrs": {},
+  "triviaHints": [
+   "de 1994 en Buenos Aires",
+   "que sigue impune"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "candle"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "privatizacion",
+  "name": "Privatización",
+  "attrs": {},
+  "triviaHints": [
+   "que vendieron empresas del Estado en los noventa",
+   "de ENTel y Aerolíneas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "factory"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "juicio-a-las-juntas",
+  "name": "Juicio a las Juntas",
+  "attrs": {},
+  "triviaHints": [
+   "que condenó a los comandantes en 1985",
+   "del fiscal Strassera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "guerra-del-golfo",
+  "name": "Guerra del Golfo",
+  "attrs": {},
+  "triviaHints": [
+   "de la invasión de Kuwait",
+   "que se vio en vivo por televisión"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "oil-drum"
+  },
+  "kind": "hecho"
+ },
+ {
+  "id": "hubble",
+  "name": "Hubble",
+  "attrs": {},
+  "triviaHints": [
+   "del telescopio puesto en órbita en 1990",
+   "que sacó fotos del universo profundo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "telescope"
+  },
+  "kind": "hecho"
+ }
+]

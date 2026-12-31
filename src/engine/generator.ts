@@ -20,6 +20,58 @@ const CARRY: Spec['flavor'] = { label: 'Llevaba', icon: '', verb: 'llevaba {x}',
 const PET: Spec['flavor'] = { label: 'Mascota', icon: '', verb: 'tiene {x}', values: [['dog', 'un perro', 'dog-face'], ['cat', 'un gato', 'cat-face'], ['parrot', 'un loro', 'parrot'], ['fish', 'un pez', 'tropical-fish'], ['rabbit', 'un conejo', 'rabbit-face'], ['turtle', 'una tortuga', 'turtle']] };
 
 const SPECS: Record<string, Spec> = {
+  tv: {
+    entity: { label: 'Tele', icon: '', verb: 'miró: {x}', know: 'miró algo de la tele {x}' },
+    kinds: {
+      programa: { label: 'Programa', icon: '', verb: 'miró: {x}', know: 'miró un programa {x}' },
+      ficcion: { label: 'Ficción', icon: '', verb: 'siguió: {x}', know: 'siguió una ficción {x}' },
+      figura: { label: 'Figura', icon: '', verb: 'imitó a {x}', know: 'imitó a alguien {x}' },
+    },
+    flavor: DRINK,
+  },
+  animacion: {
+    entity: { label: 'Dibujo', icon: '', verb: 'vio: {x}', know: 'vio un dibujo {x}' },
+    kinds: {
+      dibujo: { label: 'Serie', icon: '', verb: 'vio: {x}', know: 'vio una serie {x}' },
+      pelicula: { label: 'Película', icon: '', verb: 'eligió la película {x}', know: 'eligió una película {x}' },
+      personaje: { label: 'Personaje', icon: '', verb: 'se disfrazó de {x}', know: 'se disfrazó de un personaje {x}' },
+    },
+    flavor: CARRY,
+  },
+  libros: {
+    entity: { label: 'Libro', icon: '', verb: 'leyó: {x}', know: 'leyó algo {x}' },
+    kinds: {
+      libro: { label: 'Libro', icon: '', verb: 'leyó: {x}', know: 'leyó un libro {x}' },
+      autor: { label: 'Autor', icon: '', verb: 'recomendó a {x}', know: 'recomendó a alguien {x}' },
+    },
+    flavor: NOTES,
+  },
+  arte: {
+    entity: { label: 'Obra', icon: '', verb: 'admiró: {x}', know: 'admiró algo {x}' },
+    kinds: {
+      obra: { label: 'Obra', icon: '', verb: 'admiró: {x}', know: 'admiró una obra {x}' },
+      artista: { label: 'Artista', icon: '', verb: 'estudió a {x}', know: 'estudió a un artista {x}' },
+    },
+    flavor: TRAVEL,
+  },
+  autos: {
+    entity: { label: 'Vehículo', icon: '', verb: 'manejó: {x}', know: 'manejó un vehículo {x}' },
+    kinds: {
+      marca: { label: 'Marca', icon: '', verb: 'eligió la marca {x}', know: 'eligió una marca {x}' },
+      modelo: { label: 'Modelo', icon: '', verb: 'manejó: {x}', know: 'manejó un modelo {x}' },
+      moto: { label: 'Moto', icon: '', verb: 'anduvo en moto: {x}', know: 'anduvo en una moto {x}' },
+    },
+    flavor: PAY,
+  },
+  decadas: {
+    entity: { label: 'Recuerdo', icon: '', verb: 'recordó: {x}', know: 'recordó algo {x}' },
+    kinds: {
+      objeto: { label: 'Objeto', icon: '', verb: 'guardó: {x}', know: 'guardó un objeto {x}' },
+      cultura: { label: 'Ícono', icon: '', verb: 'era fan de {x}', know: 'era fan de un ícono {x}' },
+      hecho: { label: 'Hecho', icon: '', verb: 'recordó: {x}', know: 'recordó un hecho {x}' },
+    },
+    flavor: DRINK,
+  },
   comidas: {
     entity: { label: 'Comida', icon: '', verb: 'pidió {x}', know: 'pidió algo {x}' },
     kinds: {
@@ -32,7 +84,7 @@ const SPECS: Record<string, Spec> = {
   monumentos: {
     entity: { label: 'Lugar', icon: '', verb: 'fotografió: {x}', know: 'fotografió un lugar {x}' },
     kinds: {
-      monumento: { label: 'Monumento', icon: '', verb: 'fotografió: {x}', know: 'fotografió un monumento {x}' },
+      monumento: { label: 'Sitio', icon: '', verb: 'fotografió: {x}', know: 'fotografió un monumento {x}' },
       maravilla: { label: 'Maravilla', icon: '', verb: 'recorrió: {x}', know: 'recorrió una maravilla {x}' },
     },
     flavor: TRAVEL,

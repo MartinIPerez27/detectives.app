@@ -2,7 +2,7 @@
 
 Puzles de deducción por grillas, en español argentino. PWA sin backend que funciona sin conexión.
 
-24 categorías con 1000 casos cada una (24.000 en total). Cada caso se genera en el dispositivo al abrirlo: el mismo número sale siempre igual.
+30 categorías con 1000 casos cada una (30.000 en total). Cada caso se genera en el dispositivo al abrirlo: el mismo número sale siempre igual.
 
 ## Publicar en GitHub Pages
 

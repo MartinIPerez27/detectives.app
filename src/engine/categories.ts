@@ -25,5 +25,11 @@ export const CATEGORIES: Category[] = [
   { id: 'comidas', name: 'Comidas del Mundo', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'shallow-pan-of-food', columnNoun: 'Comensal' },
   { id: 'monumentos', name: 'Monumentos y Maravillas', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'statue-of-liberty', columnNoun: 'Turista' },
   { id: 'cuerpo', name: 'Cuerpo Humano', group: 'Ciencia y Tecnología', color: '#3B8EA5', icon: 'anatomical-heart', columnNoun: 'Doctor' },
+  { id: 'tv', name: 'Televisión Argentina', group: 'Cultura Pop', color: '#3B8EA5', icon: 'television', columnNoun: 'Televidente' },
+  { id: 'animacion', name: 'Animación y Dibujitos', group: 'Cultura Pop', color: '#3B8EA5', icon: 'teddy-bear', columnNoun: 'Fanático' },
+  { id: 'libros', name: 'Libros y Autores', group: 'Cultura Pop', color: '#3B8EA5', icon: 'books', columnNoun: 'Lector' },
+  { id: 'arte', name: 'Arte', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'artist-palette', columnNoun: 'Visitante' },
+  { id: 'autos', name: 'Autos y Motos', group: 'Deportes y Marcas', color: '#3B8EA5', icon: 'oncoming-automobile', columnNoun: 'Conductor' },
+  { id: 'decadas', name: 'Años 80 y 90', group: 'Cultura Pop', color: '#3B8EA5', icon: 'videocassette', columnNoun: 'Nostálgico' },
   { id: 'marcas', name: 'Marcas y Logos', group: 'Deportes y Marcas', color: '#C2703D', icon: 'bags', columnNoun: 'Cliente' },
 ];

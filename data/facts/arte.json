@@ -1,0 +1,842 @@
+[
+ {
+  "id": "la-gioconda",
+  "name": "La Gioconda",
+  "attrs": {},
+  "triviaHints": [
+   "de la sonrisa más famosa del Louvre",
+   "que pintó Leonardo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-ultima-cena",
+  "name": "La última cena",
+  "attrs": {},
+  "triviaHints": [
+   "que muestra a los apóstoles en la mesa",
+   "de un mural en Milán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bread"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-noche-estrellada",
+  "name": "La noche estrellada",
+  "attrs": {},
+  "triviaHints": [
+   "de un cielo en remolinos",
+   "que Van Gogh pintó en un sanatorio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "milky-way"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "guernica",
+  "name": "Guernica",
+  "attrs": {},
+  "triviaHints": [
+   "de un bombardeo en blanco y negro",
+   "que pintó Picasso en 1937"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cow-face"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-grito",
+  "name": "El grito",
+  "attrs": {},
+  "triviaHints": [
+   "de una figura que se agarra la cara",
+   "que pintó Munch"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "face-screaming-in-fear"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "las-meninas",
+  "name": "Las meninas",
+  "attrs": {},
+  "triviaHints": [
+   "de la infanta Margarita y su corte",
+   "donde el pintor se retrata trabajando"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-joven-de-la-perla",
+  "name": "La joven de la perla",
+  "attrs": {},
+  "triviaHints": [
+   "con un turbante azul y amarillo",
+   "que pintó Vermeer"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gem-stone"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-nacimiento-de-venus",
+  "name": "El nacimiento de Venus",
+  "attrs": {},
+  "triviaHints": [
+   "de una diosa sobre una concha",
+   "que pintó Botticelli"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spiral-shell"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-creacion-de-adan",
+  "name": "La creación de Adán",
+  "attrs": {},
+  "triviaHints": [
+   "de dos dedos que casi se tocan",
+   "que está en la Capilla Sixtina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pinching-hand"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-david",
+  "name": "El David",
+  "attrs": {},
+  "triviaHints": [
+   "de mármol en Florencia",
+   "que esculpió Miguel Ángel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-standing"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-pensador",
+  "name": "El pensador",
+  "attrs": {},
+  "triviaHints": [
+   "de un hombre sentado con el mentón en la mano",
+   "que esculpió Rodin"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "thinking-face"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "los-girasoles",
+  "name": "Los girasoles",
+  "attrs": {},
+  "triviaHints": [
+   "de flores amarillas en un jarrón",
+   "que Van Gogh repitió varias veces"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunflower"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-libertad",
+  "name": "La libertad",
+  "attrs": {},
+  "triviaHints": [
+   "que guía al pueblo con una bandera",
+   "que pintó Delacroix"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "fr"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "los-relojes-blandos",
+  "name": "Los relojes blandos",
+  "attrs": {},
+  "triviaHints": [
+   "de La persistencia de la memoria",
+   "que pintó Dalí"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mantelpiece-clock"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "impresion",
+  "name": "Impresión",
+  "attrs": {},
+  "triviaHints": [
+   "que dio nombre al impresionismo",
+   "de un amanecer pintado por Monet"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunrise"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-beso",
+  "name": "El beso",
+  "attrs": {},
+  "triviaHints": [
+   "de un abrazo cubierto de dorado",
+   "que pintó Klimt"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kiss-mark"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-gran-ola",
+  "name": "La gran ola",
+  "attrs": {},
+  "triviaHints": [
+   "de una estampa japonesa",
+   "que hizo Hokusai"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "manifestacion",
+  "name": "Manifestación",
+  "attrs": {},
+  "triviaHints": [
+   "de rostros obreros que pintó Berni",
+   "que es un cuadro argentino de 1934"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "megaphone"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "sin-pan-y-sin-trabajo",
+  "name": "Sin pan y sin trabajo",
+  "attrs": {},
+  "triviaHints": [
+   "de una familia obrera ante la ventana",
+   "que pintó De la Cárcova"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baguette-bread"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-piedad",
+  "name": "La Piedad",
+  "attrs": {},
+  "triviaHints": [
+   "de la madre con su hijo en brazos",
+   "que está en la basílica de San Pedro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "folded-hands"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "venus-de-milo",
+  "name": "Venus de Milo",
+  "attrs": {},
+  "triviaHints": [
+   "a la que le faltan los brazos",
+   "de mármol griego en el Louvre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "gotico-americano",
+  "name": "Gótico americano",
+  "attrs": {},
+  "triviaHints": [
+   "de un granjero con su horquilla",
+   "que pintó Grant Wood"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-hijo-del-hombre",
+  "name": "El hijo del hombre",
+  "attrs": {},
+  "triviaHints": [
+   "con una manzana tapando la cara",
+   "que pintó Magritte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "green-apple"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "la-balsa-de-la-medusa",
+  "name": "La balsa de la Medusa",
+  "attrs": {},
+  "triviaHints": [
+   "de náufragos pidiendo auxilio",
+   "que pintó Géricault"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "abaporu",
+  "name": "Abaporu",
+  "attrs": {},
+  "triviaHints": [
+   "de un pie gigante junto a un cactus",
+   "que pintó Tarsila do Amaral"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cactus"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-perro",
+  "name": "El perro",
+  "attrs": {},
+  "triviaHints": [
+   "que asoma la cabeza en las Pinturas Negras",
+   "que pintó Goya"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog-face"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "campbell",
+  "name": "Campbell",
+  "attrs": {},
+  "triviaHints": [
+   "de latas de sopa repetidas",
+   "que hizo Andy Warhol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "canned-food"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "el-jardin-de-las-delicias",
+  "name": "El jardín de las delicias",
+  "attrs": {},
+  "triviaHints": [
+   "de un tríptico lleno de criaturas",
+   "que pintó el Bosco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "strawberry"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "nenufares",
+  "name": "Nenúfares",
+  "attrs": {},
+  "triviaHints": [
+   "de flores flotando en Giverny",
+   "que Monet pintó cientos de veces"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lotus"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "juanito-laguna",
+  "name": "Juanito Laguna",
+  "attrs": {},
+  "triviaHints": [
+   "de un chico de villa hecho con desechos",
+   "que creó Berni"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kite"
+  },
+  "kind": "obra"
+ },
+ {
+  "id": "leonardo",
+  "name": "Leonardo",
+  "attrs": {},
+  "triviaHints": [
+   "que dibujó máquinas voladoras",
+   "que era pintor e inventor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "artist-palette"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "miguel-angel",
+  "name": "Miguel Ángel",
+  "attrs": {},
+  "triviaHints": [
+   "que pintó la Capilla Sixtina",
+   "de la cúpula de San Pedro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "van-gogh",
+  "name": "Van Gogh",
+  "attrs": {},
+  "triviaHints": [
+   "que se cortó una oreja",
+   "que casi no vendió cuadros en vida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "picasso",
+  "name": "Picasso",
+  "attrs": {},
+  "triviaHints": [
+   "de Málaga, padre del cubismo",
+   "que tuvo épocas azul y rosa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "puzzle-piece"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "dali",
+  "name": "Dalí",
+  "attrs": {},
+  "triviaHints": [
+   "de bigotes finos y en punta",
+   "que fue surrealista y catalán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-mage"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "frida-kahlo",
+  "name": "Frida Kahlo",
+  "attrs": {},
+  "triviaHints": [
+   "que se pintó con cejas unidas",
+   "de México y la Casa Azul"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cherry-blossom"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "monet",
+  "name": "Monet",
+  "attrs": {},
+  "triviaHints": [
+   "que amaba su jardín de Giverny",
+   "que es padre del impresionismo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camera-with-flash"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "rembrandt",
+  "name": "Rembrandt",
+  "attrs": {},
+  "triviaHints": [
+   "de La ronda de noche",
+   "que era maestro holandés de la luz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "candle"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "velazquez",
+  "name": "Velázquez",
+  "attrs": {},
+  "triviaHints": [
+   "que fue pintor de Felipe IV",
+   "de Sevilla y la corte española"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "paintbrush"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "goya",
+  "name": "Goya",
+  "attrs": {},
+  "triviaHints": [
+   "de La maja desnuda",
+   "que retrató los fusilamientos de mayo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "rafael",
+  "name": "Rafael",
+  "attrs": {},
+  "triviaHints": [
+   "de La escuela de Atenas",
+   "que murió a los 37 años"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baby-angel"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "caravaggio",
+  "name": "Caravaggio",
+  "attrs": {},
+  "triviaHints": [
+   "de violentos claroscuros",
+   "que huyó de Roma tras una muerte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kitchen-knife"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "warhol",
+  "name": "Warhol",
+  "attrs": {},
+  "triviaHints": [
+   "del pop art y los quince minutos de fama",
+   "que retrató a Marilyn"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunglasses"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "rodin",
+  "name": "Rodin",
+  "attrs": {},
+  "triviaHints": [
+   "que esculpió Los burgueses de Calais",
+   "de Francia y el bronce"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rock"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "gaudi",
+  "name": "Gaudí",
+  "attrs": {},
+  "triviaHints": [
+   "de la Sagrada Familia",
+   "que llenó Barcelona de curvas y mosaicos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lizard"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "kandinsky",
+  "name": "Kandinsky",
+  "attrs": {},
+  "triviaHints": [
+   "que es pionero de la abstracción",
+   "que veía colores en la música"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-score"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "matisse",
+  "name": "Matisse",
+  "attrs": {},
+  "triviaHints": [
+   "que recortaba papeles de colores",
+   "de los fauvistas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scissors"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "klimt",
+  "name": "Klimt",
+  "attrs": {},
+  "triviaHints": [
+   "de Viena y el pan de oro",
+   "que amaba a los gatos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sparkles"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "berni",
+  "name": "Berni",
+  "attrs": {},
+  "triviaHints": [
+   "de Rosario que creó a Juanito Laguna",
+   "que inventó también a Ramona Montiel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yarn"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "quinquela-martin",
+  "name": "Quinquela Martín",
+  "attrs": {},
+  "triviaHints": [
+   "de los barcos del puerto de La Boca",
+   "que coloreó Caminito"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ship"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "xul-solar",
+  "name": "Xul Solar",
+  "attrs": {},
+  "triviaHints": [
+   "que inventó idiomas y un ajedrez propio",
+   "que fue amigo de Borges"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "diego-rivera",
+  "name": "Diego Rivera",
+  "attrs": {},
+  "triviaHints": [
+   "de los grandes murales mexicanos",
+   "que se casó con Frida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brick"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "marta-minujin",
+  "name": "Marta Minujín",
+  "attrs": {},
+  "triviaHints": [
+   "del Partenón de libros",
+   "de La Menesunda"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "botero",
+  "name": "Botero",
+  "attrs": {},
+  "triviaHints": [
+   "de figuras voluminosas",
+   "que era colombiano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pig-face"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "pollock",
+  "name": "Pollock",
+  "attrs": {},
+  "triviaHints": [
+   "que chorreaba pintura sobre el piso",
+   "de la pintura de acción"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "droplet"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "banksy",
+  "name": "Banksy",
+  "attrs": {},
+  "triviaHints": [
+   "que es un grafitero de identidad secreta",
+   "de ratas pintadas en las paredes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rat"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "mondrian",
+  "name": "Mondrian",
+  "attrs": {},
+  "triviaHints": [
+   "de líneas negras y colores primarios",
+   "que era holandés y geométrico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-square"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "munch",
+  "name": "Munch",
+  "attrs": {},
+  "triviaHints": [
+   "de Noruega y la angustia",
+   "que pintó La niña enferma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cyclone"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "lola-mora",
+  "name": "Lola Mora",
+  "attrs": {},
+  "triviaHints": [
+   "que esculpió la Fuente de las Nereidas",
+   "que fue una escultora argentina pionera"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fountain"
+  },
+  "kind": "artista"
+ },
+ {
+  "id": "magritte",
+  "name": "Magritte",
+  "attrs": {},
+  "triviaHints": [
+   "de hombres con bombín",
+   "que pintó Esto no es una pipa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "kind": "artista"
+ }
+]

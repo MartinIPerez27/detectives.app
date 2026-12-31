@@ -1,0 +1,842 @@
+[
+ {
+  "id": "don-quijote",
+  "name": "Don Quijote",
+  "attrs": {},
+  "triviaHints": [
+   "de un hidalgo que pelea con molinos",
+   "que escribió Cervantes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "martin-fierro",
+  "name": "Martín Fierro",
+  "attrs": {},
+  "triviaHints": [
+   "del gaucho de José Hernández",
+   "que aconseja que los hermanos sean unidos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cowboy-hat-face"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "rayuela",
+  "name": "Rayuela",
+  "attrs": {},
+  "triviaHints": [
+   "que se puede leer saltando capítulos",
+   "de Horacio y la Maga"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hollow-red-circle"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "el-aleph",
+  "name": "El Aleph",
+  "attrs": {},
+  "triviaHints": [
+   "de un punto que contiene todo el universo",
+   "que escribió Borges"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sparkles"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "ficciones",
+  "name": "Ficciones",
+  "attrs": {},
+  "triviaHints": [
+   "de la Biblioteca de Babel",
+   "que reúne cuentos de Borges"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "puzzle-piece"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "el-tunel",
+  "name": "El túnel",
+  "attrs": {},
+  "triviaHints": [
+   "de Juan Pablo Castel",
+   "que escribió Sabato"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hole"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "cien-anos-de-soledad",
+  "name": "Cien años de soledad",
+  "attrs": {},
+  "triviaHints": [
+   "de la familia Buendía en Macondo",
+   "que escribió García Márquez"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "butterfly"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "el-principito",
+  "name": "El Principito",
+  "attrs": {},
+  "triviaHints": [
+   "del niño que vive en un asteroide",
+   "que dice que lo esencial es invisible"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "romeo-y-julieta",
+  "name": "Romeo y Julieta",
+  "attrs": {},
+  "triviaHints": [
+   "de dos amantes de Verona",
+   "que enfrenta a Montescos y Capuletos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-heart"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "hamlet",
+  "name": "Hamlet",
+  "attrs": {},
+  "triviaHints": [
+   "del príncipe de Dinamarca",
+   "donde se pregunta ser o no ser"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "skull"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "la-odisea",
+  "name": "La Odisea",
+  "attrs": {},
+  "triviaHints": [
+   "del regreso de Ulises a Ítaca",
+   "que se atribuye a Homero"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "la-iliada",
+  "name": "La Ilíada",
+  "attrs": {},
+  "triviaHints": [
+   "de la cólera de Aquiles",
+   "que narra la guerra de Troya"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "moby-dick",
+  "name": "Moby Dick",
+  "attrs": {},
+  "triviaHints": [
+   "de una ballena blanca",
+   "que persigue el capitán Ahab"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spouting-whale"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "frankenstein",
+  "name": "Frankenstein",
+  "attrs": {},
+  "triviaHints": [
+   "de un monstruo armado en un laboratorio",
+   "que escribió Mary Shelley"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-zombie"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "dracula",
+  "name": "Drácula",
+  "attrs": {},
+  "triviaHints": [
+   "del conde de Transilvania",
+   "que escribió Bram Stoker"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bat"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "1984",
+  "name": "1984",
+  "attrs": {},
+  "triviaHints": [
+   "del Gran Hermano que todo lo ve",
+   "que escribió Orwell"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eye"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "attrs": {},
+  "triviaHints": [
+   "del chico con una cicatriz",
+   "que escribió J. K. Rowling"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magic-wand"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "el-hobbit",
+  "name": "El Hobbit",
+  "attrs": {},
+  "triviaHints": [
+   "de Bilbo y el dragón Smaug",
+   "que escribió Tolkien"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "sherlock-holmes",
+  "name": "Sherlock Holmes",
+  "attrs": {},
+  "triviaHints": [
+   "del detective de Baker Street",
+   "que tiene de compañero a Watson"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magnifying-glass-tilted-left"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "alicia",
+  "name": "Alicia",
+  "attrs": {},
+  "triviaHints": [
+   "de la nena que cae en una madriguera",
+   "que escribió Lewis Carroll"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rabbit-face"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "crimen-y-castigo",
+  "name": "Crimen y castigo",
+  "attrs": {},
+  "triviaHints": [
+   "de Raskólnikov y la culpa",
+   "que escribió Dostoievski"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balance-scale"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "orgullo-y-prejuicio",
+  "name": "Orgullo y prejuicio",
+  "attrs": {},
+  "triviaHints": [
+   "de Elizabeth Bennet y el señor Darcy",
+   "que escribió Jane Austen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "el-eternauta",
+  "name": "El Eternauta",
+  "attrs": {},
+  "triviaHints": [
+   "de la historieta de Oesterheld",
+   "que dibujó Solano López"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snowflake"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "robinson-crusoe",
+  "name": "Robinson Crusoe",
+  "attrs": {},
+  "triviaHints": [
+   "del náufrago que encuentra a Viernes",
+   "que escribió Defoe"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert-island"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "los-miserables",
+  "name": "Los miserables",
+  "attrs": {},
+  "triviaHints": [
+   "de Jean Valjean",
+   "que escribió Victor Hugo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baguette-bread"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "la-metamorfosis",
+  "name": "La metamorfosis",
+  "attrs": {},
+  "triviaHints": [
+   "de un hombre que amanece insecto",
+   "que escribió Kafka"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beetle"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "peter-pan",
+  "name": "Peter Pan",
+  "attrs": {},
+  "triviaHints": [
+   "del niño que no quiere crecer",
+   "que vive en Nunca Jamás"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-fairy"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "el-matadero",
+  "name": "El Matadero",
+  "attrs": {},
+  "triviaHints": [
+   "de un relato de Echeverría",
+   "que ocurre en tiempos de Rosas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cow-face"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "facundo",
+  "name": "Facundo",
+  "attrs": {},
+  "triviaHints": [
+   "de Sarmiento sobre un caudillo riojano",
+   "que plantea civilización o barbarie"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "leopard"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "operacion-masacre",
+  "name": "Operación Masacre",
+  "attrs": {},
+  "triviaHints": [
+   "de la investigación de Rodolfo Walsh",
+   "que denuncia fusilamientos de 1956"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "newspaper"
+  },
+  "kind": "libro"
+ },
+ {
+  "id": "borges",
+  "name": "Borges",
+  "attrs": {},
+  "triviaHints": [
+   "que fue director de la Biblioteca Nacional",
+   "que se quedó ciego"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "books"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "cortazar",
+  "name": "Cortázar",
+  "attrs": {},
+  "triviaHints": [
+   "de Rayuela y Bestiario",
+   "que vivió muchos años en París"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cat"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "sabato",
+  "name": "Sabato",
+  "attrs": {},
+  "triviaHints": [
+   "que dejó la física por la literatura",
+   "de Sobre héroes y tumbas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microscope"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "bioy-casares",
+  "name": "Bioy Casares",
+  "attrs": {},
+  "triviaHints": [
+   "de La invención de Morel",
+   "que fue gran amigo de Borges"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "framed-picture"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "silvina-ocampo",
+  "name": "Silvina Ocampo",
+  "attrs": {},
+  "triviaHints": [
+   "de cuentos inquietantes como La furia",
+   "que se casó con Bioy Casares"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "alfonsina-storni",
+  "name": "Alfonsina Storni",
+  "attrs": {},
+  "triviaHints": [
+   "de la poeta que se recuerda junto al mar",
+   "que inspiró una zamba"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "arlt",
+  "name": "Arlt",
+  "attrs": {},
+  "triviaHints": [
+   "de Los siete locos",
+   "que escribía las Aguafuertes porteñas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "newspaper"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "walsh",
+  "name": "Walsh",
+  "attrs": {},
+  "triviaHints": [
+   "de Operación Masacre",
+   "que escribió una carta a la Junta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "detective"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "maria-elena-walsh",
+  "name": "María Elena Walsh",
+  "attrs": {},
+  "triviaHints": [
+   "de Manuelita y el Reino del Revés",
+   "que escribía para chicos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-note"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "quiroga",
+  "name": "Quiroga",
+  "attrs": {},
+  "triviaHints": [
+   "de Cuentos de la selva",
+   "que vivió en Misiones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crocodile"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "puig",
+  "name": "Puig",
+  "attrs": {},
+  "triviaHints": [
+   "de Boquitas pintadas",
+   "que amaba el cine"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "film-frames"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "soriano",
+  "name": "Soriano",
+  "attrs": {},
+  "triviaHints": [
+   "de No habrá más penas ni olvido",
+   "que escribía sobre fútbol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "fontanarrosa",
+  "name": "Fontanarrosa",
+  "attrs": {},
+  "triviaHints": [
+   "de Inodoro Pereyra",
+   "que fue un rosarino canalla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "grinning-squinting-face"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "cervantes",
+  "name": "Cervantes",
+  "attrs": {},
+  "triviaHints": [
+   "a quien llaman el manco de Lepanto",
+   "que creó a Sancho Panza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-hand"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "shakespeare",
+  "name": "Shakespeare",
+  "attrs": {},
+  "triviaHints": [
+   "de Stratford-upon-Avon",
+   "que escribió Macbeth"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "performing-arts"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "garcia-marquez",
+  "name": "García Márquez",
+  "attrs": {},
+  "triviaHints": [
+   "que ganó el Nobel en 1982",
+   "de Aracataca, Colombia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "butterfly"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "neruda",
+  "name": "Neruda",
+  "attrs": {},
+  "triviaHints": [
+   "de Veinte poemas de amor",
+   "que era chileno y ganó el Nobel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "love-letter"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "vargas-llosa",
+  "name": "Vargas Llosa",
+  "attrs": {},
+  "triviaHints": [
+   "de La ciudad y los perros",
+   "que era peruano y ganó el Nobel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cityscape-at-dusk"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "gabriela-mistral",
+  "name": "Gabriela Mistral",
+  "attrs": {},
+  "triviaHints": [
+   "que fue la primera latinoamericana Nobel",
+   "de Chile y maestra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "school"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "agatha-christie",
+  "name": "Agatha Christie",
+  "attrs": {},
+  "triviaHints": [
+   "de Poirot y Miss Marple",
+   "a quien llaman la reina del crimen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kitchen-knife"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "julio-verne",
+  "name": "Julio Verne",
+  "attrs": {},
+  "triviaHints": [
+   "de Veinte mil leguas de viaje submarino",
+   "que imaginó el viaje a la Luna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "anchor"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "poe",
+  "name": "Poe",
+  "attrs": {},
+  "triviaHints": [
+   "del poema El cuervo",
+   "que inventó el cuento policial moderno"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "stephen-king",
+  "name": "Stephen King",
+  "attrs": {},
+  "triviaHints": [
+   "de It y El resplandor",
+   "que vive en Maine"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clown-face"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "tolstoi",
+  "name": "Tolstói",
+  "attrs": {},
+  "triviaHints": [
+   "de Guerra y paz",
+   "que era un conde ruso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "mark-twain",
+  "name": "Mark Twain",
+  "attrs": {},
+  "triviaHints": [
+   "de Tom Sawyer",
+   "que navegó el Misisipi"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "motor-boat"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "dickens",
+  "name": "Dickens",
+  "attrs": {},
+  "triviaHints": [
+   "de Oliver Twist",
+   "que escribió un Cuento de Navidad"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "christmas-tree"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "kafka",
+  "name": "Kafka",
+  "attrs": {},
+  "triviaHints": [
+   "que nació en Praga",
+   "de El proceso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bug"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "virginia-woolf",
+  "name": "Virginia Woolf",
+  "attrs": {},
+  "triviaHints": [
+   "de Al faro",
+   "que pidió un cuarto propio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "isabel-allende",
+  "name": "Isabel Allende",
+  "attrs": {},
+  "triviaHints": [
+   "de La casa de los espíritus",
+   "que es la chilena más leída"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "kind": "autor"
+ },
+ {
+  "id": "galeano",
+  "name": "Galeano",
+  "attrs": {},
+  "triviaHints": [
+   "de Las venas abiertas",
+   "que era uruguayo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-showing-americas"
+  },
+  "kind": "autor"
+ }
+]

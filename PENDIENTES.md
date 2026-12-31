@@ -13,14 +13,14 @@ Lista acordada. Lo marcado ya está publicado.
 - [x] Argentina
 - [x] Animales
 - [x] Comidas del mundo
-- [ ] Televisión argentina
-- [ ] Animación y dibujitos
-- [ ] Libros y autores
-- [ ] Arte
+- [x] Televisión argentina
+- [x] Animación y dibujitos
+- [x] Libros y autores
+- [x] Arte
 - [x] Cuerpo humano
-- [ ] Autos y motos
+- [x] Autos y motos
 - [x] Monumentos y maravillas
-- [ ] Años 80 y 90
+- [x] Años 80 y 90
 
 ## Contenido
 - [x] Unos 60 elementos por categoría y más contenido argentino

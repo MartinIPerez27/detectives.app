@@ -1,0 +1,842 @@
+[
+ {
+  "id": "los-simpson",
+  "name": "Los Simpson",
+  "attrs": {},
+  "triviaHints": [
+   "de una familia amarilla de Springfield",
+   "que creó Matt Groening"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "doughnut"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "tom-y-jerry",
+  "name": "Tom y Jerry",
+  "attrs": {},
+  "triviaHints": [
+   "de un gato que persigue a un ratón",
+   "que casi no hablan"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cat"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "bugs-bunny",
+  "name": "Bugs Bunny",
+  "attrs": {},
+  "triviaHints": [
+   "de un conejo que dice qué hay de nuevo",
+   "que come zanahorias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rabbit-face"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "pato-lucas",
+  "name": "Pato Lucas",
+  "attrs": {},
+  "triviaHints": [
+   "de plumas negras y mal genio",
+   "que rivaliza con un conejo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "scooby-doo",
+  "name": "Scooby-Doo",
+  "attrs": {},
+  "triviaHints": [
+   "de un perro grandote que resuelve misterios",
+   "que viaja en una camioneta colorida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog-face"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "dragon-ball",
+  "name": "Dragon Ball",
+  "attrs": {},
+  "triviaHints": [
+   "de esferas que cumplen deseos",
+   "que creó Akira Toriyama"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dragon-face"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "pokemon",
+  "name": "Pokémon",
+  "attrs": {},
+  "triviaHints": [
+   "de criaturas que se atrapan en bolas",
+   "que tiene a Ash y su ratón eléctrico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "naruto",
+  "name": "Naruto",
+  "attrs": {},
+  "triviaHints": [
+   "de un ninja rubio con un zorro adentro",
+   "que quiere ser Hokage"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fox"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "one-piece",
+  "name": "One Piece",
+  "attrs": {},
+  "triviaHints": [
+   "de piratas que buscan un tesoro",
+   "que protagoniza un chico de goma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "sailor-moon",
+  "name": "Sailor Moon",
+  "attrs": {},
+  "triviaHints": [
+   "de chicas guerreras con uniforme marinero",
+   "que castiga en nombre de la luna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crescent-moon"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "los-supersonicos",
+  "name": "Los Supersónicos",
+  "attrs": {},
+  "triviaHints": [
+   "de una familia del futuro",
+   "que viaja en autos voladores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flying-saucer"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "los-picapiedra",
+  "name": "Los Picapiedra",
+  "attrs": {},
+  "triviaHints": [
+   "de una familia de la Edad de Piedra",
+   "que grita Yabba dabba doo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bone"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "el-chavo-animado",
+  "name": "El Chavo animado",
+  "attrs": {},
+  "triviaHints": [
+   "de la vecindad en versión dibujo",
+   "que sale de un barril"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hut"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "bob-esponja",
+  "name": "Bob Esponja",
+  "attrs": {},
+  "triviaHints": [
+   "que vive en una piña bajo el mar",
+   "que cocina cangreburgers"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sponge"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "phineas-y-ferb",
+  "name": "Phineas y Ferb",
+  "attrs": {},
+  "triviaHints": [
+   "de dos hermanos que inventan en vacaciones",
+   "que tienen un ornitorrinco agente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "hora-de-aventura",
+  "name": "Hora de aventura",
+  "attrs": {},
+  "triviaHints": [
+   "de Finn y su perro elástico",
+   "que ocurre en la tierra de Ooo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "gravity-falls",
+  "name": "Gravity Falls",
+  "attrs": {},
+  "triviaHints": [
+   "de dos mellizos en un pueblo raro",
+   "que tiene un diario misterioso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "evergreen-tree"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "peppa-pig",
+  "name": "Peppa Pig",
+  "attrs": {},
+  "triviaHints": [
+   "de una chanchita que salta en charcos",
+   "que es británica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pig-face"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "hijitus",
+  "name": "Hijitus",
+  "attrs": {},
+  "triviaHints": [
+   "de un superhéroe argentino con sombrerete",
+   "que creó García Ferré"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "la-pantera-rosa",
+  "name": "La Pantera Rosa",
+  "attrs": {},
+  "triviaHints": [
+   "de un felino rosado y silencioso",
+   "que tiene una melodía de jazz inconfundible"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "paw-prints"
+  },
+  "kind": "dibujo"
+ },
+ {
+  "id": "toy-story",
+  "name": "Toy Story",
+  "attrs": {},
+  "triviaHints": [
+   "de juguetes que viven cuando nadie mira",
+   "que fue el primer largo de Pixar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "teddy-bear"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "el-rey-leon",
+  "name": "El rey león",
+  "attrs": {},
+  "triviaHints": [
+   "de Simba y su tío Scar",
+   "donde se canta Hakuna matata"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lion"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "buscando-a-nemo",
+  "name": "Buscando a Nemo",
+  "attrs": {},
+  "triviaHints": [
+   "de un pez payaso perdido",
+   "que tiene a la olvidadiza Dory"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tropical-fish"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "shrek",
+  "name": "Shrek",
+  "attrs": {},
+  "triviaHints": [
+   "de un ogro verde que vive en un pantano",
+   "que viaja con un burro charlatán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "troll"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "frozen",
+  "name": "Frozen",
+  "attrs": {},
+  "triviaHints": [
+   "de una reina que congela todo",
+   "donde suena Libre soy"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snowflake"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "coco",
+  "name": "Coco",
+  "attrs": {},
+  "triviaHints": [
+   "de un chico que visita el mundo de los muertos",
+   "que celebra el Día de Muertos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "skull"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "up",
+  "name": "Up",
+  "attrs": {},
+  "triviaHints": [
+   "de una casa que vuela con globos",
+   "de un viudo y un boy scout"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balloon"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "ratatouille",
+  "name": "Ratatouille",
+  "attrs": {},
+  "triviaHints": [
+   "de una rata que quiere ser chef",
+   "que ocurre en París"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rat"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "monsters-inc",
+  "name": "Monsters Inc",
+  "attrs": {},
+  "triviaHints": [
+   "de monstruos que asustan para generar energía",
+   "que tiene a Sullivan y Mike"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ogre"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "los-increibles",
+  "name": "Los Increíbles",
+  "attrs": {},
+  "triviaHints": [
+   "de una familia con superpoderes",
+   "donde Edna prohíbe las capas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-superhero"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "wall-e",
+  "name": "Wall-E",
+  "attrs": {},
+  "triviaHints": [
+   "de un robot que compacta basura",
+   "que se enamora de Eva"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "robot"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "cars",
+  "name": "Cars",
+  "attrs": {},
+  "triviaHints": [
+   "de un auto de carreras llamado Rayo",
+   "que pasa por Radiador Springs"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "aladdin",
+  "name": "Aladdín",
+  "attrs": {},
+  "triviaHints": [
+   "de una lámpara con un genio",
+   "que vuela en alfombra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magic-wand"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "la-cenicienta",
+  "name": "La Cenicienta",
+  "attrs": {},
+  "triviaHints": [
+   "del zapato de cristal",
+   "donde el hechizo termina a medianoche"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-heeled-shoe"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "blancanieves",
+  "name": "Blancanieves",
+  "attrs": {},
+  "triviaHints": [
+   "de siete enanos",
+   "que muerde una fruta envenenada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "pinocho",
+  "name": "Pinocho",
+  "attrs": {},
+  "triviaHints": [
+   "del muñeco al que le crece la nariz",
+   "que talló Geppetto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wood"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "moana",
+  "name": "Moana",
+  "attrs": {},
+  "triviaHints": [
+   "de una joven navegante de la Polinesia",
+   "que viaja con el semidiós Maui"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "encanto",
+  "name": "Encanto",
+  "attrs": {},
+  "triviaHints": [
+   "de la familia Madrigal en Colombia",
+   "donde no se habla de Bruno"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "metegol",
+  "name": "Metegol",
+  "attrs": {},
+  "triviaHints": [
+   "de jugadores de un juego de mesa que cobran vida",
+   "que dirigió Campanella"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "mi-villano-favorito",
+  "name": "Mi villano favorito",
+  "attrs": {},
+  "triviaHints": [
+   "de Gru y sus ayudantes amarillos",
+   "que roba la luna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "banana"
+  },
+  "kind": "pelicula"
+ },
+ {
+  "id": "mickey-mouse",
+  "name": "Mickey Mouse",
+  "attrs": {},
+  "triviaHints": [
+   "de orejas redondas y guantes blancos",
+   "que es el emblema de Disney"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mouse-face"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "pato-donald",
+  "name": "Pato Donald",
+  "attrs": {},
+  "triviaHints": [
+   "de traje de marinero y voz rara",
+   "que tiene tres sobrinos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "duck"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "goofy",
+  "name": "Goofy",
+  "attrs": {},
+  "triviaHints": [
+   "de un perro torpe y alto",
+   "que es amigo de Mickey"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "popeye",
+  "name": "Popeye",
+  "attrs": {},
+  "triviaHints": [
+   "de un marinero que come espinaca",
+   "que está enamorado de Olivia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "anchor"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "garfield",
+  "name": "Garfield",
+  "attrs": {},
+  "triviaHints": [
+   "de un gato naranja que ama la lasaña",
+   "que odia los lunes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cat-face"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "snoopy",
+  "name": "Snoopy",
+  "attrs": {},
+  "triviaHints": [
+   "de un beagle que duerme sobre su casilla",
+   "de la tira Peanuts"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dog-face"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "mafalda",
+  "name": "Mafalda",
+  "attrs": {},
+  "triviaHints": [
+   "de la nena que odia la sopa",
+   "que creó Quino"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "girl"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "larguirucho",
+  "name": "Larguirucho",
+  "attrs": {},
+  "triviaHints": [
+   "del compañero flaco de Hijitus",
+   "que habla enredando las palabras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "giraffe"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "anteojito",
+  "name": "Anteojito",
+  "attrs": {},
+  "triviaHints": [
+   "del chico de gafas de la revista argentina",
+   "que dio nombre a una publicación infantil"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glasses"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "manuelita",
+  "name": "Manuelita",
+  "attrs": {},
+  "triviaHints": [
+   "de la tortuga de Pehuajó",
+   "que viajó a París para embellecerse"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "turtle"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "patoruzu",
+  "name": "Patoruzú",
+  "attrs": {},
+  "triviaHints": [
+   "del cacique de la Patagonia",
+   "que creó Dante Quinterno"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "feather"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "homero-simpson",
+  "name": "Homero Simpson",
+  "attrs": {},
+  "triviaHints": [
+   "que trabaja en la planta nuclear",
+   "que dice doh"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beer-mug"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "pikachu",
+  "name": "Pikachu",
+  "attrs": {},
+  "triviaHints": [
+   "de cachetes rojos y cola de rayo",
+   "que acompaña a Ash"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cloud-with-lightning"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "goku",
+  "name": "Goku",
+  "attrs": {},
+  "triviaHints": [
+   "de un guerrero saiyajin",
+   "que grita Kame Hame Ha"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flexed-biceps"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "elsa",
+  "name": "Elsa",
+  "attrs": {},
+  "triviaHints": [
+   "de la reina de Arendelle",
+   "que es hermana de Anna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ice"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "woody",
+  "name": "Woody",
+  "attrs": {},
+  "triviaHints": [
+   "del vaquero de Andy",
+   "que tiene una cuerda en la espalda"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cowboy-hat-face"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "buzz-lightyear",
+  "name": "Buzz Lightyear",
+  "attrs": {},
+  "triviaHints": [
+   "del guardián espacial de juguete",
+   "que dice al infinito y más allá"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "rocket"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "winnie-pooh",
+  "name": "Winnie Pooh",
+  "attrs": {},
+  "triviaHints": [
+   "de un oso que ama la miel",
+   "que vive en el bosque de los Cien Acres"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "honey-pot"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "stitch",
+  "name": "Stitch",
+  "attrs": {},
+  "triviaHints": [
+   "del experimento extraterrestre azul",
+   "que aprende lo que es ohana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alien"
+  },
+  "kind": "personaje"
+ },
+ {
+  "id": "kung-fu-panda",
+  "name": "Kung Fu Panda",
+  "attrs": {},
+  "triviaHints": [
+   "de un oso que ama los fideos",
+   "que se llama Po"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "panda"
+  },
+  "kind": "personaje"
+ }
+]

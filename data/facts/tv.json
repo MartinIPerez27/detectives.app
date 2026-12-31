@@ -1,0 +1,842 @@
+[
+ {
+  "id": "hola-susana",
+  "name": "Hola Susana",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo famoso el llamado telefónico",
+   "de la conductora rubia más famosa del país"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "telephone-receiver"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "almorzando",
+  "name": "Almorzando",
+  "attrs": {},
+  "triviaHints": [
+   "de la mesa de Mirtha Legrand",
+   "que lleva décadas de almuerzos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fork-and-knife"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "sabados-circulares",
+  "name": "Sábados Circulares",
+  "attrs": {},
+  "triviaHints": [
+   "del conductor Nicolás Mancera",
+   "que marcó los sábados de los años sesenta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunglasses"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "feliz-domingo",
+  "name": "Feliz domingo",
+  "attrs": {},
+  "triviaHints": [
+   "de colegios compitiendo por el viaje de egresados",
+   "que conducía Silvio Soldán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "videomatch",
+  "name": "Videomatch",
+  "attrs": {},
+  "triviaHints": [
+   "de las cámaras ocultas de Tinelli",
+   "que empezó como programa deportivo de medianoche"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "clapper-board"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "caiga-quien-caiga",
+  "name": "Caiga quien caiga",
+  "attrs": {},
+  "triviaHints": [
+   "de notas con anteojos y traje negro",
+   "que condujo Mario Pergolini"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "necktie"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "los-8-escalones",
+  "name": "Los 8 escalones",
+  "attrs": {},
+  "triviaHints": [
+   "de preguntas y respuestas con Guido Kaczka",
+   "donde se sube peldaño a peldaño"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ladder"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "la-noche-del-10",
+  "name": "La noche del 10",
+  "attrs": {},
+  "triviaHints": [
+   "que condujo Diego Maradona",
+   "que tuvo un saludo con Fidel Castro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "polemica-en-el-bar",
+  "name": "Polémica en el bar",
+  "attrs": {},
+  "triviaHints": [
+   "de la charla en una mesa de café",
+   "que crearon los hermanos Sofovich"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-beverage"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "la-peluqueria",
+  "name": "La peluquería",
+  "attrs": {},
+  "triviaHints": [
+   "de don Mateo y sus clientes",
+   "que fue un clásico humorístico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "scissors"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "cqc",
+  "name": "CQC",
+  "attrs": {},
+  "triviaHints": [
+   "de cronistas que incomodaban políticos",
+   "de sigla de tres letras"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microphone"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "gran-hermano",
+  "name": "Gran Hermano",
+  "attrs": {},
+  "triviaHints": [
+   "de participantes encerrados en una casa",
+   "que vigilan las cámaras todo el día"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eye"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "masterchef",
+  "name": "MasterChef",
+  "attrs": {},
+  "triviaHints": [
+   "de aficionados que cocinan ante un jurado",
+   "que hizo famoso a los delantales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cooking"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "la-voz",
+  "name": "La Voz",
+  "attrs": {},
+  "triviaHints": [
+   "de jurados que giran la silla",
+   "que busca cantantes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "musical-score"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "pasapalabra",
+  "name": "Pasapalabra",
+  "attrs": {},
+  "triviaHints": [
+   "de la rueda de letras",
+   "que se define en el rosco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "input-latin-letters"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "bendita",
+  "name": "Bendita",
+  "attrs": {},
+  "triviaHints": [
+   "de resumen de la tele con Beto Casella",
+   "que tiene un panel con humor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star-struck"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "intrusos",
+  "name": "Intrusos",
+  "attrs": {},
+  "triviaHints": [
+   "de chimentos de la farándula",
+   "que condujo Jorge Rial"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "magnifying-glass-tilted-left"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "pnp",
+  "name": "PNP",
+  "attrs": {},
+  "triviaHints": [
+   "de archivos y bloopers televisivos",
+   "que se llama Perdona nuestros pecados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "television"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "siglo-xx-cambalache",
+  "name": "Siglo XX Cambalache",
+  "attrs": {},
+  "triviaHints": [
+   "de repaso histórico con archivos",
+   "de título tomado de un tango"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "globe-showing-europe-africa"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "el-zorro",
+  "name": "El zorro",
+  "attrs": {},
+  "triviaHints": [
+   "de la capa negra que la tele repite sin parar",
+   "que marca una zeta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  },
+  "kind": "programa"
+ },
+ {
+  "id": "los-simuladores",
+  "name": "Los Simuladores",
+  "attrs": {},
+  "triviaHints": [
+   "de cuatro socios que arman operativos",
+   "que creó Damián Szifron"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "detective"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "okupas",
+  "name": "Okupas",
+  "attrs": {},
+  "triviaHints": [
+   "de cuatro jóvenes en una casa tomada",
+   "que dirigió Bruno Stagnaro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hut"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "el-marginal",
+  "name": "El marginal",
+  "attrs": {},
+  "triviaHints": [
+   "de la cárcel de San Onofre",
+   "que se vio por Netflix"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "police-car-light"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "casados-con-hijos",
+  "name": "Casados con hijos",
+  "attrs": {},
+  "triviaHints": [
+   "de Pepe y Moni Argento",
+   "que adaptó una comedia estadounidense"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "couch-and-lamp"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "chiquititas",
+  "name": "Chiquititas",
+  "attrs": {},
+  "triviaHints": [
+   "de chicas en un hogar",
+   "que creó Cris Morena"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "girl"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "rebelde-way",
+  "name": "Rebelde Way",
+  "attrs": {},
+  "triviaHints": [
+   "de alumnos que formaron la banda Erreway",
+   "de un colegio de élite"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "school"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "floricienta",
+  "name": "Floricienta",
+  "attrs": {},
+  "triviaHints": [
+   "de una niñera con vestido y borcegos",
+   "que interpretó Florencia Bertotti"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "blossom"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "verano-del-98",
+  "name": "Verano del 98",
+  "attrs": {},
+  "triviaHints": [
+   "de adolescentes en un pueblo de la costa",
+   "que se emitió por Telefe"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "umbrella-on-ground"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "graduados",
+  "name": "Graduados",
+  "attrs": {},
+  "triviaHints": [
+   "de ex compañeros de secundaria de los ochenta",
+   "que protagonizó Nancy Dupláa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "graduation-cap"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "resistire",
+  "name": "Resistiré",
+  "attrs": {},
+  "triviaHints": [
+   "de la telenovela con Pablo Echarri",
+   "que tenía un villano obsesionado con la sangre"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flexed-biceps"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "montecristo",
+  "name": "Montecristo",
+  "attrs": {},
+  "triviaHints": [
+   "de una venganza inspirada en Dumas",
+   "que trataba sobre hijos de desaparecidos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ring"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "son-amores",
+  "name": "Son amores",
+  "attrs": {},
+  "triviaHints": [
+   "de un árbitro y sus sobrinos",
+   "que protagonizó Miguel Ángel Rodríguez"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sports-medal"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "gasoleros",
+  "name": "Gasoleros",
+  "attrs": {},
+  "triviaHints": [
+   "de gente de barrio que la peleaba",
+   "que protagonizó Juan Leyrado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "taxi"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "campeones",
+  "name": "Campeones",
+  "attrs": {},
+  "triviaHints": [
+   "de la ficción sobre boxeo",
+   "que protagonizó Osvaldo Laport"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "boxing-glove"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "vulnerables",
+  "name": "Vulnerables",
+  "attrs": {},
+  "triviaHints": [
+   "de un grupo de terapia",
+   "que emitió Canal 13"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yarn"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "el-elegido",
+  "name": "El elegido",
+  "attrs": {},
+  "triviaHints": [
+   "de un bufete de abogados con secretos",
+   "que protagonizó Pablo Echarri en 2011"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chess-pawn"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "la-banda-del-golden-rocket",
+  "name": "La banda del Golden Rocket",
+  "attrs": {},
+  "triviaHints": [
+   "de chicos que forman un grupo de música",
+   "que salió a principios de los noventa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bus"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "margarita",
+  "name": "Margarita",
+  "attrs": {},
+  "triviaHints": [
+   "que continúa la historia de Floricienta",
+   "que creó Cris Morena en 2024"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunflower"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "el-encargado",
+  "name": "El encargado",
+  "attrs": {},
+  "triviaHints": [
+   "de Eliseo, un portero manipulador",
+   "que protagoniza Guillermo Francella"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "key"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "el-eternauta",
+  "name": "El Eternauta",
+  "attrs": {},
+  "triviaHints": [
+   "de la nevada mortal sobre Buenos Aires",
+   "que protagoniza Ricardo Darín"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snowflake"
+  },
+  "kind": "ficcion"
+ },
+ {
+  "id": "mirtha-legrand",
+  "name": "Mirtha Legrand",
+  "attrs": {},
+  "triviaHints": [
+   "que invita a almorzar",
+   "a quien llaman la Chiqui"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-office-worker"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "susana",
+  "name": "Susana",
+  "attrs": {},
+  "triviaHints": [
+   "que arrancó con el shock de un jabón",
+   "a quien llaman la diva de los teléfonos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "marcelo-tinelli",
+  "name": "Marcelo Tinelli",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo bailar al país por un sueño",
+   "de Bolívar, provincia de Buenos Aires"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-dancing"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "mario-pergolini",
+  "name": "Mario Pergolini",
+  "attrs": {},
+  "triviaHints": [
+   "que condujo CQC y la radio Vorterix",
+   "de la mítica CQC y el rock"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "headphone"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "guido-kaczka",
+  "name": "Guido Kaczka",
+  "attrs": {},
+  "triviaHints": [
+   "que empezó en la tele siendo chico",
+   "que conduce juegos de preguntas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "alarm-clock"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "santiago-del-moro",
+  "name": "Santiago del Moro",
+  "attrs": {},
+  "triviaHints": [
+   "que conduce Gran Hermano",
+   "de la radio y la tele de Telefe"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "megaphone"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "lizy-tagliani",
+  "name": "Lizy Tagliani",
+  "attrs": {},
+  "triviaHints": [
+   "que pasó de peluquera a conductora",
+   "de humor y pelucas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "nail-polish"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "alberto-olmedo",
+  "name": "Alberto Olmedo",
+  "attrs": {},
+  "triviaHints": [
+   "de personajes como el Manosanta",
+   "que hizo reír con No toca botón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "top-hat"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "tato-bores",
+  "name": "Tato Bores",
+  "attrs": {},
+  "triviaHints": [
+   "de los monólogos políticos a toda velocidad",
+   "que usaba peluca y habano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glasses"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "juana-molina",
+  "name": "Juana Molina",
+  "attrs": {},
+  "triviaHints": [
+   "que hizo humor antes de ser cantante",
+   "del programa Juana y sus hermanas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "guitar"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "antonio-gasalla",
+  "name": "Antonio Gasalla",
+  "attrs": {},
+  "triviaHints": [
+   "que creó a la abuela y a la empleada pública",
+   "de humor con mil pelucas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "old-woman"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "guillermo-francella",
+  "name": "Guillermo Francella",
+  "attrs": {},
+  "triviaHints": [
+   "de Poné a Francella",
+   "que fue Pepe Argento"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-office-worker"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "adrian-suar",
+  "name": "Adrián Suar",
+  "attrs": {},
+  "triviaHints": [
+   "que fundó la productora Pol-ka",
+   "que actuó en La banda del Golden Rocket"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "briefcase"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "cris-morena",
+  "name": "Cris Morena",
+  "attrs": {},
+  "triviaHints": [
+   "que creó Chiquititas",
+   "de las tiras juveniles"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sparkles"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "florencia-pena",
+  "name": "Florencia Peña",
+  "attrs": {},
+  "triviaHints": [
+   "que fue Moni Argento",
+   "de la comedia y el musical"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "woman-dancing"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "natalia-oreiro",
+  "name": "Natalia Oreiro",
+  "attrs": {},
+  "triviaHints": [
+   "que fue la Cholito en Muñeca brava",
+   "de Uruguay y adorada en Rusia"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "uy"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "pablo-echarri",
+  "name": "Pablo Echarri",
+  "attrs": {},
+  "triviaHints": [
+   "de Resistiré",
+   "que es galán de telenovelas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "carlitos-bala",
+  "name": "Carlitos Balá",
+  "attrs": {},
+  "triviaHints": [
+   "de Qué gusto tiene la sal",
+   "que juntaba chupetes de los chicos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balloon"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "julian-weich",
+  "name": "Julián Weich",
+  "attrs": {},
+  "triviaHints": [
+   "de Sorpresa y media",
+   "que cumplía sueños en la tele"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wilted-flower"
+  },
+  "kind": "figura"
+ },
+ {
+  "id": "andy-kusnetzoff",
+  "name": "Andy Kusnetzoff",
+  "attrs": {},
+  "triviaHints": [
+   "que conduce PH",
+   "de Podemos hablar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wine-glass"
+  },
+  "kind": "figura"
+ }
+]

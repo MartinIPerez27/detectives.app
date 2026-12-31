@@ -1,0 +1,842 @@
+[
+ {
+  "id": "toyota",
+  "name": "Toyota",
+  "attrs": {},
+  "triviaHints": [
+   "que es la japonesa del Corolla",
+   "de los tres óvalos"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "toyota"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "ford",
+  "name": "Ford",
+  "attrs": {},
+  "triviaHints": [
+   "que inventó la línea de montaje",
+   "del óvalo azul"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "ford"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "volkswagen",
+  "name": "Volkswagen",
+  "attrs": {},
+  "triviaHints": [
+   "cuyo nombre significa auto del pueblo",
+   "de Alemania y el Escarabajo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "volkswagen"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "fiat",
+  "name": "Fiat",
+  "attrs": {},
+  "triviaHints": [
+   "que es italiana de Turín",
+   "del pequeño 600"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "fiat"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "peugeot",
+  "name": "Peugeot",
+  "attrs": {},
+  "triviaHints": [
+   "del león francés",
+   "que antes hacía molinillos"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "peugeot"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "chevrolet",
+  "name": "Chevrolet",
+  "attrs": {},
+  "triviaHints": [
+   "del moño dorado",
+   "que pertenece a General Motors"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "chevrolet"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "ferrari",
+  "name": "Ferrari",
+  "attrs": {},
+  "triviaHints": [
+   "del caballito rampante",
+   "que viste de rojo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "ferrari"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "porsche",
+  "name": "Porsche",
+  "attrs": {},
+  "triviaHints": [
+   "que creó el 911",
+   "de Stuttgart y los deportivos"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "porsche"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "bmw",
+  "name": "BMW",
+  "attrs": {},
+  "triviaHints": [
+   "de Baviera y la hélice azul",
+   "que fabrica autos y motos en Múnich"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "bmw"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "audi",
+  "name": "Audi",
+  "attrs": {},
+  "triviaHints": [
+   "de cuatro anillos",
+   "que usa la tracción quattro"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "audi"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "honda",
+  "name": "Honda",
+  "attrs": {},
+  "triviaHints": [
+   "de la moto Wave",
+   "que también hizo el robot Asimo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "honda"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "yamaha",
+  "name": "Yamaha",
+  "attrs": {},
+  "triviaHints": [
+   "que también fabrica pianos",
+   "de tres diapasones en el logo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "yamahamotorcorporation"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "citroen",
+  "name": "Citroën",
+  "attrs": {},
+  "triviaHints": [
+   "de los dos galones",
+   "del viejo 3CV"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "citroen"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "nissan",
+  "name": "Nissan",
+  "attrs": {},
+  "triviaHints": [
+   "de Japón y la camioneta Frontier",
+   "que antes se llamó Datsun"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "nissan"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "kia",
+  "name": "Kia",
+  "attrs": {},
+  "triviaHints": [
+   "que es coreana y fabrica el Sportage",
+   "de letras estilizadas unidas"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "kia"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "ducati",
+  "name": "Ducati",
+  "attrs": {},
+  "triviaHints": [
+   "de motos rojas de Bolonia",
+   "que brilla en MotoGP"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "ducati"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "jeep",
+  "name": "Jeep",
+  "attrs": {},
+  "triviaHints": [
+   "de los todoterreno de la guerra",
+   "que dio nombre a un tipo de vehículo"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "jeep"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "lamborghini",
+  "name": "Lamborghini",
+  "attrs": {},
+  "triviaHints": [
+   "del toro",
+   "que empezó fabricando tractores"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "lamborghini"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "volvo",
+  "name": "Volvo",
+  "attrs": {},
+  "triviaHints": [
+   "de Suecia y la seguridad",
+   "que regaló el cinturón de tres puntos"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "volvo"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "tesla",
+  "name": "Tesla",
+  "attrs": {},
+  "triviaHints": [
+   "de autos eléctricos",
+   "que dirige Elon Musk"
+  ],
+  "visual": {
+   "type": "simple-icon",
+   "value": "tesla"
+  },
+  "kind": "marca"
+ },
+ {
+  "id": "ford-falcon",
+  "name": "Ford Falcon",
+  "attrs": {},
+  "triviaHints": [
+   "de la industria argentina de los sesenta",
+   "que corrió mucho en el TC"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "automobile"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "fiat-600",
+  "name": "Fiat 600",
+  "attrs": {},
+  "triviaHints": [
+   "a quien llaman Fitito",
+   "de motor trasero y muy chiquito"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mouse-face"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "citroen-3cv",
+  "name": "Citroën 3CV",
+  "attrs": {},
+  "triviaHints": [
+   "de suspensión blanda y techo de lona",
+   "que era económico y saltarín"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "frog"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "renault-12",
+  "name": "Renault 12",
+  "attrs": {},
+  "triviaHints": [
+   "de la familia argentina de los setenta",
+   "que salió de Santa Isabel, Córdoba"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "oncoming-automobile"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "torino",
+  "name": "Torino",
+  "attrs": {},
+  "triviaHints": [
+   "que fue orgullo nacional de IKA",
+   "del toro en el emblema"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cow-face"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "chevy",
+  "name": "Chevy",
+  "attrs": {},
+  "triviaHints": [
+   "de Chevrolet en el turismo carretera",
+   "que rivalizaba con el Falcon"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sport-utility-vehicle"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "escarabajo",
+  "name": "Escarabajo",
+  "attrs": {},
+  "triviaHints": [
+   "de forma redondeada de Volkswagen",
+   "que se fabricó durante décadas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beetle"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "mustang",
+  "name": "Mustang",
+  "attrs": {},
+  "triviaHints": [
+   "del caballo salvaje de Ford",
+   "que apareció en 1964"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "corolla",
+  "name": "Corolla",
+  "attrs": {},
+  "triviaHints": [
+   "que es de los autos más vendidos del mundo",
+   "de Toyota"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "trophy"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "delorean",
+  "name": "DeLorean",
+  "attrs": {},
+  "triviaHints": [
+   "de Volver al futuro",
+   "de puertas que se abren hacia arriba"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "mini-cooper",
+  "name": "Mini Cooper",
+  "attrs": {},
+  "triviaHints": [
+   "de Inglaterra y muy compacto",
+   "que manejaba Mr. Bean"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "puzzle-piece"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "gol",
+  "name": "Gol",
+  "attrs": {},
+  "triviaHints": [
+   "de Volkswagen y muy popular en Argentina",
+   "que nació en Brasil"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soccer-ball"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "hilux",
+  "name": "Hilux",
+  "attrs": {},
+  "triviaHints": [
+   "de Toyota que se fabrica en Zárate",
+   "que es la camioneta del campo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pickup-truck"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "ferrari-f40",
+  "name": "Ferrari F40",
+  "attrs": {},
+  "triviaHints": [
+   "que celebró los cuarenta años de la marca",
+   "de alerón trasero enorme"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fire"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "renault-clio",
+  "name": "Renault Clio",
+  "attrs": {},
+  "triviaHints": [
+   "que es un compacto francés",
+   "de nombre de musa griega"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "peugeot-504",
+  "name": "Peugeot 504",
+  "attrs": {},
+  "triviaHints": [
+   "que fue un taxi clásico",
+   "de sedán francés muy visto en Argentina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "taxi"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "jeep-willys",
+  "name": "Jeep Willys",
+  "attrs": {},
+  "triviaHints": [
+   "de la Segunda Guerra Mundial",
+   "que no tenía puertas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "military-helmet"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "ford-t",
+  "name": "Ford T",
+  "attrs": {},
+  "triviaHints": [
+   "que puso al mundo sobre ruedas",
+   "que se vendía en negro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "racing-car"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "porsche-911",
+  "name": "Porsche 911",
+  "attrs": {},
+  "triviaHints": [
+   "de motor trasero y silueta que no cambia",
+   "que nació en los años sesenta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sports-medal"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "rastrojero",
+  "name": "Rastrojero",
+  "attrs": {},
+  "triviaHints": [
+   "que fue una camioneta nacional de Córdoba",
+   "de trabajo rural"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tractor"
+  },
+  "kind": "modelo"
+ },
+ {
+  "id": "vespa",
+  "name": "Vespa",
+  "attrs": {},
+  "triviaHints": [
+   "que es la scooter italiana por excelencia",
+   "de la película La princesa que quería vivir"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "motor-scooter"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "siambretta",
+  "name": "Siambretta",
+  "attrs": {},
+  "triviaHints": [
+   "que fabricó SIAM en Argentina",
+   "de la scooter nacional de los sesenta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "kick-scooter"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "zanella",
+  "name": "Zanella",
+  "attrs": {},
+  "triviaHints": [
+   "de motos argentinas",
+   "que llenó las calles con ciclomotores"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "motorcycle"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "puma",
+  "name": "Puma",
+  "attrs": {},
+  "triviaHints": [
+   "de la moto del plan estatal cordobés",
+   "de dos ruedas hecha por IAME"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "leopard"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "gilera",
+  "name": "Gilera",
+  "attrs": {},
+  "triviaHints": [
+   "de Italia con fábrica en Argentina",
+   "de la clásica Smash"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wrench"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "harley-davidson",
+  "name": "Harley-Davidson",
+  "attrs": {},
+  "triviaHints": [
+   "de motor que ruge en Estados Unidos",
+   "que nació en Milwaukee"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eagle"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "royal-enfield",
+  "name": "Royal Enfield",
+  "attrs": {},
+  "triviaHints": [
+   "que nació inglesa y hoy es india",
+   "de estilo clásico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "kawasaki",
+  "name": "Kawasaki",
+  "attrs": {},
+  "triviaHints": [
+   "de motos verdes de carrera",
+   "que es japonesa y hace la Ninja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chequered-flag"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "suzuki",
+  "name": "Suzuki",
+  "attrs": {},
+  "triviaHints": [
+   "de la clásica AX 100",
+   "que es japonesa de Hamamatsu"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "ktm",
+  "name": "KTM",
+  "attrs": {},
+  "triviaHints": [
+   "que es austríaca y naranja",
+   "que domina el enduro y el Dakar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mountain"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "triumph",
+  "name": "Triumph",
+  "attrs": {},
+  "triviaHints": [
+   "que es británica",
+   "que montaba Marlon Brando"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "star"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "honda-wave",
+  "name": "Honda Wave",
+  "attrs": {},
+  "triviaHints": [
+   "de la moto del delivery",
+   "de baja cilindrada muy vendida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "package"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "honda-cg",
+  "name": "Honda CG",
+  "attrs": {},
+  "triviaHints": [
+   "de 125 o 150 muy aguantadora",
+   "que se usa para trabajar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fuel-pump"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "motomel",
+  "name": "Motomel",
+  "attrs": {},
+  "triviaHints": [
+   "de marca argentina de San Nicolás",
+   "de la popular Skua"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "gear"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "corven",
+  "name": "Corven",
+  "attrs": {},
+  "triviaHints": [
+   "que ensambla motos en Venado Tuerto",
+   "de la Energy"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hammer"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "beta",
+  "name": "Beta",
+  "attrs": {},
+  "triviaHints": [
+   "de motos italianas de enduro",
+   "que es famosa en pruebas de trial"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "it"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "bajaj",
+  "name": "Bajaj",
+  "attrs": {},
+  "triviaHints": [
+   "de la Rouser",
+   "que fabrica en la India"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "in"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "benelli",
+  "name": "Benelli",
+  "attrs": {},
+  "triviaHints": [
+   "de origen italiano y dueños chinos",
+   "que tiene como emblema un león"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cn"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "guzzi",
+  "name": "Guzzi",
+  "attrs": {},
+  "triviaHints": [
+   "del águila de Mandello del Lario",
+   "que puso el motor atravesado en V"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "kind": "moto"
+ },
+ {
+  "id": "jawa",
+  "name": "Jawa",
+  "attrs": {},
+  "triviaHints": [
+   "de motos checas clásicas",
+   "que fue popular en los años cincuenta"
+  ],
+  "visual": {
+   "type": "flag",
+   "value": "cz"
+  },
+  "kind": "moto"
+ }
+]
