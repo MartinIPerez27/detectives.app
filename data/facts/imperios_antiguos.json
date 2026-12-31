@@ -71,7 +71,8 @@
    "obra": "Templo en Deir el-Bahari"
   },
   "triviaHints": [
-   "mujer que gobernó como faraón"
+   "mujer que gobernó como faraón",
+   "del templo de Deir el-Bahari"
   ],
   "visual": {
    "type": "icon",
@@ -198,7 +199,8 @@
    "obra": "Persépolis"
   },
   "triviaHints": [
-   "derrotado en Maratón"
+   "derrotado en Maratón",
+   "rey persa que mandó construir Persépolis"
   ],
   "visual": {
    "type": "icon",
@@ -261,7 +263,8 @@
    "obra": "Método mayéutico"
   },
   "triviaHints": [
-   "que bebió la cicuta"
+   "que bebió la cicuta",
+   "maestro de Platón"
   ],
   "visual": {
    "type": "icon",

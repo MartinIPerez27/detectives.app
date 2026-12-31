@@ -170,7 +170,8 @@
   },
   "continent": "América",
   "triviaHints": [
-   "del Gran Cañón"
+   "del Gran Cañón",
+   "de la Estatua de la Libertad"
   ],
   "visual": {
    "type": "flag",
@@ -313,7 +314,8 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "del fado"
+   "del fado",
+   "cuya capital es Lisboa"
   ],
   "visual": {
    "type": "flag",
@@ -330,7 +332,8 @@
   },
   "continent": "Europa",
   "triviaHints": [
-   "del Partenón"
+   "del Partenón",
+   "de miles de islas en el Egeo"
   ],
   "visual": {
    "type": "flag",
@@ -473,7 +476,8 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "del monte Fuji"
+   "del monte Fuji",
+   "del sol naciente"
   ],
   "visual": {
    "type": "flag",
@@ -490,7 +494,8 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "de la Gran Muralla"
+   "de la Gran Muralla",
+   "de los osos panda"
   ],
   "visual": {
    "type": "flag",
@@ -507,7 +512,8 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "del Taj Mahal"
+   "del Taj Mahal",
+   "del río Ganges"
   ],
   "visual": {
    "type": "flag",
@@ -542,7 +548,8 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "del K-pop"
+   "del K-pop",
+   "cuya capital es Seúl"
   ],
   "visual": {
    "type": "flag",
@@ -559,7 +566,8 @@
   },
   "continent": "Asia",
   "triviaHints": [
-   "de la bahía de Ha Long"
+   "de la bahía de Ha Long",
+   "cuya capital es Hanói"
   ],
   "visual": {
    "type": "flag",

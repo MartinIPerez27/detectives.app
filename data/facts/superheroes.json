@@ -178,7 +178,8 @@
    "base": "Torre del Reloj"
   },
   "triviaHints": [
-   "que es Barbara Gordon"
+   "que es Barbara Gordon",
+   "de Gotham que después fue Oráculo"
   ],
   "visual": {
    "type": "icon",
@@ -211,7 +212,8 @@
    "base": "San Francisco"
   },
   "triviaHints": [
-   "maga que habla al revés"
+   "maga que habla al revés",
+   "de sombrero de copa y varita"
   ],
   "visual": {
    "type": "icon",
@@ -261,7 +263,8 @@
    "base": "Torre Stark"
   },
   "triviaHints": [
-   "que es Tony Stark"
+   "que es Tony Stark",
+   "de la armadura roja y dorada"
   ],
   "visual": {
    "type": "icon",
@@ -396,7 +399,8 @@
    "base": "Canadá"
   },
   "triviaHints": [
-   "de las garras de adamantium"
+   "de las garras de adamantium",
+   "de los X-Men nacido en Canadá"
   ],
   "visual": {
    "type": "icon",
@@ -480,7 +484,8 @@
    "base": "Vancouver"
   },
   "triviaHints": [
-   "que rompe la cuarta pared"
+   "que rompe la cuarta pared",
+   "del traje rojo y el humor negro"
   ],
   "visual": {
    "type": "icon",
@@ -530,7 +535,8 @@
    "base": "Boston"
   },
   "triviaHints": [
-   "que es Carol Danvers"
+   "que es Carol Danvers",
+   "piloto de la fuerza aérea"
   ],
   "visual": {
    "type": "icon",
@@ -563,7 +569,8 @@
    "base": "Torre Vengadores"
   },
   "triviaHints": [
-   "androide con una gema en la frente"
+   "androide con una gema en la frente",
+   "que es pareja de la Bruja Escarlata"
   ],
   "visual": {
    "type": "icon",

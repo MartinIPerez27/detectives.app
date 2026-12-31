@@ -6,7 +6,8 @@
   "group": "Wimbledon",
   "attrs": {},
   "triviaHints": [
-   "que se juega sobre césped en Londres"
+   "que se juega sobre césped en Londres",
+   "donde se visten de blanco"
   ],
   "visual": {
    "type": "icon",
@@ -20,7 +21,8 @@
   "group": "Roland Garros",
   "attrs": {},
   "triviaHints": [
-   "que se juega en polvo de ladrillo en París"
+   "que se juega en polvo de ladrillo en París",
+   "que se juega en París"
   ],
   "visual": {
    "type": "icon",
@@ -34,7 +36,8 @@
   "group": "US Open",
   "attrs": {},
   "triviaHints": [
-   "que se juega en Flushing Meadows"
+   "que se juega en Flushing Meadows",
+   "de Nueva York"
   ],
   "visual": {
    "type": "icon",
@@ -48,7 +51,8 @@
   "group": "Australian Open",
   "attrs": {},
   "triviaHints": [
-   "el primer Grand Slam de cada año"
+   "el primer Grand Slam de cada año",
+   "de Melbourne Park"
   ],
   "visual": {
    "type": "icon",
@@ -62,7 +66,8 @@
   "group": "Copa Davis",
   "attrs": {},
   "triviaHints": [
-   "que Argentina ganó en 2016"
+   "que Argentina ganó en 2016",
+   "que es el torneo masculino por equipos"
   ],
   "visual": {
    "type": "icon",
@@ -76,7 +81,8 @@
   "group": "Billie Jean King Cup",
   "attrs": {},
   "triviaHints": [
-   "el mundial femenino por equipos"
+   "el mundial femenino por equipos",
+   "que antes se llamaba Fed Cup"
   ],
   "visual": {
    "type": "icon",
@@ -90,7 +96,8 @@
   "group": "ATP Finals",
   "attrs": {},
   "triviaHints": [
-   "que reúne a los ocho mejores del año"
+   "que reúne a los ocho mejores del año",
+   "que es el torneo de maestros"
   ],
   "visual": {
    "type": "icon",
@@ -104,7 +111,8 @@
   "group": "Indian Wells",
   "attrs": {},
   "triviaHints": [
-   "que se juega en el desierto de California"
+   "que se juega en el desierto de California",
+   "llamado el quinto Grand Slam"
   ],
   "visual": {
    "type": "icon",
@@ -118,7 +126,8 @@
   "group": "Miami Open",
   "attrs": {},
   "triviaHints": [
-   "que se juega en Florida después de Indian Wells"
+   "que se juega en Florida después de Indian Wells",
+   "de la ciudad de Florida"
   ],
   "visual": {
    "type": "icon",
@@ -132,7 +141,8 @@
   "group": "Montecarlo",
   "attrs": {},
   "triviaHints": [
-   "sobre polvo de ladrillo frente al Mediterráneo"
+   "sobre polvo de ladrillo frente al Mediterráneo",
+   "que se juega junto al principado de Mónaco"
   ],
   "visual": {
    "type": "icon",
@@ -146,7 +156,8 @@
   "group": "Roma",
   "attrs": {},
   "triviaHints": [
-   "que se juega en el Foro Itálico"
+   "que se juega en el Foro Itálico",
+   "que es la gran cita italiana de polvo"
   ],
   "visual": {
    "type": "icon",
@@ -160,7 +171,8 @@
   "group": "Madrid Open",
   "attrs": {},
   "triviaHints": [
-   "que se juega en la altura de la capital española"
+   "que se juega en la altura de la capital española",
+   "que se juega en la Caja Mágica"
   ],
   "visual": {
    "type": "icon",
@@ -174,7 +186,8 @@
   "group": "Argentina Open",
   "attrs": {},
   "triviaHints": [
-   "que se juega en el Buenos Aires Lawn Tennis Club"
+   "que se juega en el Buenos Aires Lawn Tennis Club",
+   "del barrio de Palermo"
   ],
   "visual": {
    "type": "icon",
@@ -188,7 +201,8 @@
   "group": "Juegos Olímpicos",
   "attrs": {},
   "triviaHints": [
-   "que entrega oro, plata y bronce"
+   "que entrega oro, plata y bronce",
+   "que se juega cada cuatro años"
   ],
   "visual": {
    "type": "icon",
@@ -202,7 +216,8 @@
   "group": "Suiza",
   "attrs": {},
   "triviaHints": [
-   "de ocho títulos en Wimbledon"
+   "de ocho títulos en Wimbledon",
+   "de Basilea y 20 Grand Slam"
   ],
   "visual": {
    "type": "flag",
@@ -216,7 +231,8 @@
   "group": "España",
   "attrs": {},
   "triviaHints": [
-   "de catorce Roland Garros"
+   "de catorce Roland Garros",
+   "de Manacor y 22 Grand Slam"
   ],
   "visual": {
    "type": "flag",
@@ -230,7 +246,8 @@
   "group": "Serbia",
   "attrs": {},
   "triviaHints": [
-   "de diez títulos en Australia"
+   "de diez títulos en Australia",
+   "de Serbia, récord de Grand Slam masculinos"
   ],
   "visual": {
    "type": "flag",
@@ -244,7 +261,8 @@
   "group": "Reino Unido",
   "attrs": {},
   "triviaHints": [
-   "que ganó dos oros olímpicos en singles"
+   "que ganó dos oros olímpicos en singles",
+   "de Escocia"
   ],
   "visual": {
    "type": "flag",
@@ -258,7 +276,8 @@
   "group": "España",
   "attrs": {},
   "triviaHints": [
-   "número uno más joven de la historia"
+   "número uno más joven de la historia",
+   "de Murcia"
   ],
   "visual": {
    "type": "flag",
@@ -272,7 +291,8 @@
   "group": "it",
   "attrs": {},
   "triviaHints": [
-   "italiano campeón en Australia 2024"
+   "italiano campeón en Australia 2024",
+   "del Tirol italiano"
   ],
   "visual": {
    "type": "flag",
@@ -286,7 +306,8 @@
   "group": "Rusia",
   "attrs": {},
   "triviaHints": [
-   "que ganó el US Open 2021"
+   "que ganó el US Open 2021",
+   "ruso de juego muy incómodo"
   ],
   "visual": {
    "type": "flag",
@@ -300,7 +321,8 @@
   "group": "Suiza",
   "attrs": {},
   "triviaHints": [
-   "del revés a una mano y tres Grand Slams"
+   "del revés a una mano y tres Grand Slams",
+   "de Suiza y amigo de Federer"
   ],
   "visual": {
    "type": "flag",
@@ -314,7 +336,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "apodado Pistol Pete"
+   "apodado Pistol Pete",
+   "estadounidense de 14 Grand Slam"
   ],
   "visual": {
    "type": "flag",
@@ -328,7 +351,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "que ganó los cuatro Grand Slam y el oro"
+   "que ganó los cuatro Grand Slam y el oro",
+   "esposo de Steffi Graf"
   ],
   "visual": {
    "type": "flag",
@@ -342,7 +366,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "famoso por sus enojos con los árbitros"
+   "famoso por sus enojos con los árbitros",
+   "zurdo neoyorquino de saque y volea"
   ],
   "visual": {
    "type": "flag",
@@ -356,7 +381,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "que ganó cinco US Open"
+   "que ganó cinco US Open",
+   "zurdo estadounidense número uno en los 70"
   ],
   "visual": {
    "type": "flag",
@@ -370,7 +396,8 @@
   "group": "se",
   "attrs": {},
   "triviaHints": [
-   "que ganó cinco Wimbledon seguidos"
+   "que ganó cinco Wimbledon seguidos",
+   "sueco de la vincha"
   ],
   "visual": {
    "type": "flag",
@@ -384,7 +411,8 @@
   "group": "cz",
   "attrs": {},
   "triviaHints": [
-   "que jugó ocho finales seguidas del US Open"
+   "que jugó ocho finales seguidas del US Open",
+   "checo que dominó los 80"
   ],
   "visual": {
    "type": "flag",
@@ -398,7 +426,8 @@
   "group": "Alemania",
   "attrs": {},
   "triviaHints": [
-   "que ganó Wimbledon a los 17 años"
+   "que ganó Wimbledon a los 17 años",
+   "alemán del saque potente"
   ],
   "visual": {
    "type": "flag",
@@ -412,7 +441,8 @@
   "group": "Brasil",
   "attrs": {},
   "triviaHints": [
-   "apodado Guga, tres veces campeón en París"
+   "apodado Guga, tres veces campeón en París",
+   "brasileño de Florianópolis"
   ],
   "visual": {
    "type": "flag",
@@ -426,7 +456,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "que ganó cuatro Grand Slam"
+   "que ganó cuatro Grand Slam",
+   "zurdo de Mar del Plata"
   ],
   "visual": {
    "type": "flag",
@@ -440,7 +471,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "campeón del US Open 2009"
+   "campeón del US Open 2009",
+   "de Tandil"
   ],
   "visual": {
    "type": "flag",
@@ -454,7 +486,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "finalista de Wimbledon 2002"
+   "finalista de Wimbledon 2002",
+   "de Unquillo, Córdoba"
   ],
   "visual": {
    "type": "flag",
@@ -468,7 +501,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "campeón de Roland Garros 2004"
+   "campeón de Roland Garros 2004",
+   "que le ganó aquella final a Coria"
   ],
   "visual": {
    "type": "flag",
@@ -482,7 +516,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "apodado el Mago"
+   "apodado el Mago",
+   "de Rufino que perdió la final de París 2004"
   ],
   "visual": {
    "type": "flag",
@@ -496,7 +531,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "compañero y rival de Vilas"
+   "compañero y rival de Vilas",
+   "argentino que fue top cinco en 1981"
   ],
   "visual": {
    "type": "flag",
@@ -510,7 +546,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "apodado el Peque"
+   "apodado el Peque",
+   "semifinalista de Roland Garros 2020"
   ],
   "visual": {
    "type": "flag",
@@ -524,7 +561,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "que ganó el punto decisivo de la Davis 2016"
+   "que ganó el punto decisivo de la Davis 2016",
+   "zurdo de Azul"
   ],
   "visual": {
    "type": "flag",
@@ -538,7 +576,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "de 23 Grand Slam individuales"
+   "de 23 Grand Slam individuales",
+   "de la derecha demoledora, hermana de Venus"
   ],
   "visual": {
    "type": "flag",
@@ -552,7 +591,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "hermana mayor, cinco veces campeona de Wimbledon"
+   "hermana mayor, cinco veces campeona de Wimbledon",
+   "estadounidense de saque altísimo"
   ],
   "visual": {
    "type": "flag",
@@ -566,7 +606,8 @@
   "group": "Alemania",
   "attrs": {},
   "triviaHints": [
-   "que logró el Golden Slam en 1988"
+   "que logró el Golden Slam en 1988",
+   "alemana de 22 Grand Slam"
   ],
   "visual": {
    "type": "flag",
@@ -580,7 +621,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "que ganó nueve Wimbledon"
+   "que ganó nueve Wimbledon",
+   "nacida en Checoslovaquia"
   ],
   "visual": {
    "type": "flag",
@@ -594,7 +636,8 @@
   "group": "Estados Unidos",
   "attrs": {},
   "triviaHints": [
-   "que ganó siete Roland Garros"
+   "que ganó siete Roland Garros",
+   "estadounidense del revés a dos manos"
   ],
   "visual": {
    "type": "flag",
@@ -608,7 +651,8 @@
   "group": "Serbia",
   "attrs": {},
   "triviaHints": [
-   "que ganó Roland Garros a los 16"
+   "que ganó Roland Garros a los 16",
+   "que sufrió un ataque en la cancha en 1993"
   ],
   "visual": {
    "type": "flag",
@@ -622,7 +666,8 @@
   "group": "Rusia",
   "attrs": {},
   "triviaHints": [
-   "campeona de Wimbledon a los 17"
+   "campeona de Wimbledon a los 17",
+   "rusa de los gritos en cada golpe"
   ],
   "visual": {
    "type": "flag",
@@ -636,7 +681,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "campeona del US Open 1990"
+   "campeona del US Open 1990",
+   "que tiene una línea de perfumes"
   ],
   "visual": {
    "type": "flag",
@@ -650,7 +696,8 @@
   "group": "Argentina",
   "attrs": {},
   "triviaHints": [
-   "número uno del mundo en dobles"
+   "número uno del mundo en dobles",
+   "de Pergamino"
   ],
   "visual": {
    "type": "flag",
@@ -664,7 +711,8 @@
   "group": "pl",
   "attrs": {},
   "triviaHints": [
-   "polaca cuatro veces campeona en París"
+   "polaca cuatro veces campeona en París",
+   "número uno de Polonia"
   ],
   "visual": {
    "type": "flag",
@@ -678,7 +726,8 @@
   "group": "jp",
   "attrs": {},
   "triviaHints": [
-   "primera asiática número uno del mundo"
+   "primera asiática número uno del mundo",
+   "japonesa campeona en Nueva York y Australia"
   ],
   "visual": {
    "type": "flag",
@@ -692,7 +741,8 @@
   "group": "be",
   "attrs": {},
   "triviaHints": [
-   "belga del revés a una mano"
+   "belga del revés a una mano",
+   "que ganó cuatro Roland Garros"
   ],
   "visual": {
    "type": "flag",

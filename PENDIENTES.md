@@ -24,7 +24,7 @@ Lista acordada. Lo marcado ya está publicado.
 
 ## Contenido
 - [x] Unos 60 elementos por categoría y más contenido argentino
-- [ ] Segunda pista para los elementos que tienen una sola
+- [x] Segunda pista para los elementos que tienen una sola
 
 ## Niveles
 - [x] 200 casos por dificultad (1000 por categoría), generados en el celular al abrirlos

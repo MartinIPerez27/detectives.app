@@ -76,7 +76,8 @@
    "rubro": "streaming"
   },
   "triviaHints": [
-   "que empezó alquilando DVD por correo"
+   "que empezó alquilando DVD por correo",
+   "de la serie El juego del calamar"
   ],
   "visual": {
    "type": "simple-icon",
@@ -126,7 +127,8 @@
    "rubro": "indumentaria"
   },
   "triviaHints": [
-   "de las tres tiras"
+   "de las tres tiras",
+   "que fundó Adi Dassler"
   ],
   "visual": {
    "type": "simple-icon",
@@ -176,7 +178,8 @@
    "rubro": "comida rápida"
   },
   "triviaHints": [
-   "de los arcos dorados"
+   "de los arcos dorados",
+   "del payaso Ronald"
   ],
   "visual": {
    "type": "simple-icon",
@@ -209,7 +212,8 @@
    "rubro": "entretenimiento"
   },
   "triviaHints": [
-   "de Mickey Mouse"
+   "de Mickey Mouse",
+   "del castillo de los cuentos"
   ],
   "visual": {
    "type": "image",
@@ -531,7 +535,8 @@
    "rubro": "indumentaria"
   },
   "triviaHints": [
-   "sueca de moda rápida"
+   "sueca de moda rápida",
+   "de letras rojas en sus locales de ropa"
   ],
   "visual": {
    "type": "simple-icon",
