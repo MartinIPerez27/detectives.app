@@ -1,4 +1,4 @@
-export const PRICES = { cell: 40, life: 60, clue: 25, extraLife: 500, theme: 1000 };
+export const PRICES = { cell: 40, life: 60, clue: 25, extraLife: 500, theme: 250 };
 export const START_COINS = 150;
 
 /** Visual themes recolour the backdrop. */

@@ -6,6 +6,7 @@
     "dev": "vite",
     "generate:art": "tsx scripts/generate-art.ts",
     "verify:levels": "tsx scripts/verify-levels.ts",
+    "list:content": "tsx scripts/list-content.ts",
     "test": "tsx --test src/engine/*.test.ts src/store/*.test.ts",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"

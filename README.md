@@ -20,6 +20,7 @@ npm test                # solver y economía
 npm run generate:art    # personajes e íconos
 npm run verify:levels   # falla si algún caso no tiene solución única
 npm run build           # chequeo de tipos y build
+npm run list:content    # actualiza CONTENIDO.md
 ```
 
 Además: **Caso del día** (uno distinto por fecha, paga una vez) con resultado para compartir, **Modo Culpable** (1000 casos que terminan acusando a una persona), **Contrarreloj** (casos chicos seguidos contra el tiempo), tres juegos cortos (**El sospechoso**, **Línea de tiempo**, **El intruso**), **Tu detective** (avatar y estadísticas) y **Cómo se juega**.
