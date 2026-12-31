@@ -1,0 +1,842 @@
+[
+ {
+  "id": "torre-eiffel",
+  "name": "Torre Eiffel",
+  "attrs": {},
+  "triviaHints": [
+   "de hierro en París",
+   "que se levantó para la Exposición de 1889"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tokyo-tower"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "coliseo",
+  "name": "Coliseo",
+  "attrs": {},
+  "triviaHints": [
+   "de los gladiadores en Roma",
+   "que albergaba a unas 50 mil personas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "stadium"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "taj-mahal",
+  "name": "Taj Mahal",
+  "attrs": {},
+  "triviaHints": [
+   "de mármol blanco en Agra",
+   "que un emperador dedicó a su esposa"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mosque"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "big-ben",
+  "name": "Big Ben",
+  "attrs": {},
+  "triviaHints": [
+   "de la campana del reloj de Londres",
+   "que acompaña al Parlamento británico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mantelpiece-clock"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "cristo-redentor",
+  "name": "Cristo Redentor",
+  "attrs": {},
+  "triviaHints": [
+   "que abre los brazos sobre Río",
+   "de la cima del Corcovado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "folded-hands"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "estatua-libertad",
+  "name": "Estatua Libertad",
+  "attrs": {},
+  "triviaHints": [
+   "que Francia regaló a Estados Unidos",
+   "de la antorcha en el puerto de Nueva York"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "statue-of-liberty"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "pisa",
+  "name": "Pisa",
+  "attrs": {},
+  "triviaHints": [
+   "de la famosa torre inclinada",
+   "que tiene su campanario torcido"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "classical-building"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "partenon",
+  "name": "Partenón",
+  "attrs": {},
+  "triviaHints": [
+   "de la Acrópolis de Atenas",
+   "que estaba dedicado a Atenea"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hindu-temple"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "stonehenge",
+  "name": "Stonehenge",
+  "attrs": {},
+  "triviaHints": [
+   "de piedras en círculo en Inglaterra",
+   "que se armó en la prehistoria"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "moai"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "sagrada-familia",
+  "name": "Sagrada Familia",
+  "attrs": {},
+  "triviaHints": [
+   "de Gaudí en Barcelona",
+   "que lleva más de un siglo en obra"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "church"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "opera-de-sidney",
+  "name": "Ópera de Sídney",
+  "attrs": {},
+  "triviaHints": [
+   "con techos como velas",
+   "que está en la bahía de Australia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sailboat"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "kremlin",
+  "name": "Kremlin",
+  "attrs": {},
+  "triviaHints": [
+   "de las murallas junto a la Plaza Roja",
+   "que es sede del poder ruso"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "castle"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "alhambra",
+  "name": "Alhambra",
+  "attrs": {},
+  "triviaHints": [
+   "de los reyes nazaríes en Granada",
+   "que tiene el Patio de los Leones"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fountain"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "angkor-wat",
+  "name": "Angkor Wat",
+  "attrs": {},
+  "triviaHints": [
+   "de los templos de Camboya",
+   "que figura en la bandera de su país"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shinto-shrine"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "puente-golden-gate",
+  "name": "Puente Golden Gate",
+  "attrs": {},
+  "triviaHints": [
+   "de color naranja en San Francisco",
+   "que cruza la entrada de una bahía"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bridge-at-night"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "monte-rushmore",
+  "name": "Monte Rushmore",
+  "attrs": {},
+  "triviaHints": [
+   "de cuatro presidentes tallados",
+   "que está en Dakota del Sur"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mountain"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "arco-del-triunfo",
+  "name": "Arco del Triunfo",
+  "attrs": {},
+  "triviaHints": [
+   "que mandó levantar Napoleón",
+   "de la punta de los Campos Elíseos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crown"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "santa-sofia",
+  "name": "Santa Sofía",
+  "attrs": {},
+  "triviaHints": [
+   "de la cúpula gigante de Estambul",
+   "que fue basílica y es mezquita"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "synagogue"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "versalles",
+  "name": "Versalles",
+  "attrs": {},
+  "triviaHints": [
+   "del palacio de Luis XIV",
+   "que tiene la Galería de los Espejos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "japanese-castle"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "puerta-de-brandeburgo",
+  "name": "Puerta de Brandeburgo",
+  "attrs": {},
+  "triviaHints": [
+   "que es símbolo de Berlín",
+   "de la cuadriga en lo alto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "door"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "atomium",
+  "name": "Atomium",
+  "attrs": {},
+  "triviaHints": [
+   "de Bruselas con forma de cristal",
+   "que se hizo para la Expo de 1958"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "atom-symbol"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "burj-khalifa",
+  "name": "Burj Khalifa",
+  "attrs": {},
+  "triviaHints": [
+   "que es el edificio más alto del mundo",
+   "de la ciudad de Dubái"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cityscape"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "moai",
+  "name": "Moai",
+  "attrs": {},
+  "triviaHints": [
+   "de las cabezas de Isla de Pascua",
+   "que miran casi todos tierra adentro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "volcano"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "fontana-di-trevi",
+  "name": "Fontana di Trevi",
+  "attrs": {},
+  "triviaHints": [
+   "donde se tiran monedas en Roma",
+   "de la fuente de la película La dolce vita"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coin"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "torre-de-londres",
+  "name": "Torre de Londres",
+  "attrs": {},
+  "triviaHints": [
+   "de los cuervos guardianes",
+   "que guarda las joyas de la corona"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bird"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "notre-dame",
+  "name": "Notre Dame",
+  "attrs": {},
+  "triviaHints": [
+   "de la catedral gótica de París",
+   "que sufrió un incendio en 2019"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bell"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "angel-de-mexico",
+  "name": "Ángel de México",
+  "attrs": {},
+  "triviaHints": [
+   "que corona una columna en México",
+   "de la figura dorada del Paseo de la Reforma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dove"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "cabildo",
+  "name": "Cabildo",
+  "attrs": {},
+  "triviaHints": [
+   "de la Revolución de Mayo",
+   "que mira a la Plaza de Mayo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "house"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "manneken-pis",
+  "name": "Manneken Pis",
+  "attrs": {},
+  "triviaHints": [
+   "de un niño que orina en Bruselas",
+   "que suele vestirse con trajes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "potable-water"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "la-sirenita",
+  "name": "La Sirenita",
+  "attrs": {},
+  "triviaHints": [
+   "que mira el puerto de Copenhague",
+   "de un cuento de Andersen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spiral-shell"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "puente-carlos",
+  "name": "Puente Carlos",
+  "attrs": {},
+  "triviaHints": [
+   "de estatuas sobre el río Moldava",
+   "que es un paseo clásico de Praga"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "foggy"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "torres-petronas",
+  "name": "Torres Petronas",
+  "attrs": {},
+  "triviaHints": [
+   "que son dos torres gemelas unidas",
+   "de Kuala Lumpur"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "office-building"
+  },
+  "kind": "monumento"
+ },
+ {
+  "id": "muralla-china",
+  "name": "Muralla China",
+  "attrs": {},
+  "triviaHints": [
+   "que recorre miles de kilómetros",
+   "de defensa contra los pueblos del norte"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snake"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "chichen-itza",
+  "name": "Chichén Itzá",
+  "attrs": {},
+  "triviaHints": [
+   "de la pirámide de Kukulkán",
+   "que está en Yucatán"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sun"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "petra",
+  "name": "Petra",
+  "attrs": {},
+  "triviaHints": [
+   "de la ciudad tallada en la roca",
+   "que está en Jordania"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hut"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "machu-picchu",
+  "name": "Machu Picchu",
+  "attrs": {},
+  "triviaHints": [
+   "de los incas entre las montañas",
+   "que Hiram Bingham dio a conocer en 1911"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "llama"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "piramide-de-keops",
+  "name": "Pirámide de Keops",
+  "attrs": {},
+  "triviaHints": [
+   "de Giza, la más grande",
+   "que es la única maravilla antigua en pie"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "camel"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "jardines-de-babilonia",
+  "name": "Jardines de Babilonia",
+  "attrs": {},
+  "triviaHints": [
+   "que se describen colgantes",
+   "de la ciudad de Nabucodonosor"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "herb"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "faro-de-alejandria",
+  "name": "Faro de Alejandría",
+  "attrs": {},
+  "triviaHints": [
+   "que guiaba barcos en Egipto",
+   "de la isla de Faros"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "light-bulb"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "coloso-de-rodas",
+  "name": "Coloso de Rodas",
+  "attrs": {},
+  "triviaHints": [
+   "de una estatua gigante junto al puerto",
+   "que derribó un terremoto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "man-lifting-weights"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "estatua-de-zeus",
+  "name": "Estatua de Zeus",
+  "attrs": {},
+  "triviaHints": [
+   "de Fidias en Olimpia",
+   "que era de oro y marfil"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "templo-de-artemisa",
+  "name": "Templo de Artemisa",
+  "attrs": {},
+  "triviaHints": [
+   "de Éfeso",
+   "que incendió un tal Eróstrato"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bow-and-arrow"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "mausoleo",
+  "name": "Mausoleo",
+  "attrs": {},
+  "triviaHints": [
+   "de la tumba de Mausolo",
+   "que dio nombre a las tumbas grandes"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "headstone"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "gran-canon",
+  "name": "Gran Cañón",
+  "attrs": {},
+  "triviaHints": [
+   "que excavó el río Colorado",
+   "de paredes rojizas en Arizona"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "national-park"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "aurora-boreal",
+  "name": "Aurora boreal",
+  "attrs": {},
+  "triviaHints": [
+   "que ilumina el cielo del norte",
+   "de cortinas verdes en la noche polar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "milky-way"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "monte-everest",
+  "name": "Monte Everest",
+  "attrs": {},
+  "triviaHints": [
+   "que es la cumbre más alta",
+   "del Himalaya"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "snow-capped-mountain"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "gran-barrera",
+  "name": "Gran Barrera",
+  "attrs": {},
+  "triviaHints": [
+   "de coral frente a Australia",
+   "que se llega a ver desde el espacio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coral"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "cataratas-victoria",
+  "name": "Cataratas Victoria",
+  "attrs": {},
+  "triviaHints": [
+   "del río Zambeze",
+   "que los locales llaman el humo que truena"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "droplet"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "perito-moreno",
+  "name": "Perito Moreno",
+  "attrs": {},
+  "triviaHints": [
+   "del glaciar que rompe su frente",
+   "que está en Santa Cruz"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ice"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "uluru",
+  "name": "Uluru",
+  "attrs": {},
+  "triviaHints": [
+   "de la roca roja sagrada de Australia",
+   "que antes se llamaba Ayers Rock"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "desert"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "kilimanjaro",
+  "name": "Kilimanjaro",
+  "attrs": {},
+  "triviaHints": [
+   "que es el techo de África",
+   "de un volcán nevado en Tanzania"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "elephant"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "salar-de-uyuni",
+  "name": "Salar de Uyuni",
+  "attrs": {},
+  "triviaHints": [
+   "de sal en Bolivia",
+   "que se vuelve un espejo cuando llueve"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "salt"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "mar-muerto",
+  "name": "Mar Muerto",
+  "attrs": {},
+  "triviaHints": [
+   "donde se flota sin esfuerzo",
+   "de agua salada en la depresión más baja"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-wave"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "amazonas",
+  "name": "Amazonas",
+  "attrs": {},
+  "triviaHints": [
+   "del río más caudaloso",
+   "que atraviesa la selva más grande"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "evergreen-tree"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "monte-fuji",
+  "name": "Monte Fuji",
+  "attrs": {},
+  "triviaHints": [
+   "que es el volcán sagrado de Japón",
+   "de cono casi perfecto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mount-fuji"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "geiranger",
+  "name": "Geiranger",
+  "attrs": {},
+  "triviaHints": [
+   "de un fiordo de Noruega",
+   "que recorren los cruceros entre cascadas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ship"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "antelope-canyon",
+  "name": "Antelope Canyon",
+  "attrs": {},
+  "triviaHints": [
+   "de paredes onduladas en Arizona",
+   "que iluminan rayos de sol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sunrise"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "calzada-del-gigante",
+  "name": "Calzada del Gigante",
+  "attrs": {},
+  "triviaHints": [
+   "de columnas de basalto en Irlanda del Norte",
+   "que la leyenda atribuye a un gigante"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "foot"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "capadocia",
+  "name": "Capadocia",
+  "attrs": {},
+  "triviaHints": [
+   "de las chimeneas de hadas turcas",
+   "que se recorre en globo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "balloon"
+  },
+  "kind": "maravilla"
+ },
+ {
+  "id": "cueva-de-las-manos",
+  "name": "Cueva de las Manos",
+  "attrs": {},
+  "triviaHints": [
+   "de pinturas en Santa Cruz",
+   "que tiene miles de años"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "raised-hand"
+  },
+  "kind": "maravilla"
+ }
+]

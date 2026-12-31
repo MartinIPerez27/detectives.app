@@ -20,6 +20,32 @@ const CARRY: Spec['flavor'] = { label: 'Llevaba', icon: '', verb: 'llevaba {x}',
 const PET: Spec['flavor'] = { label: 'Mascota', icon: '', verb: 'tiene {x}', values: [['dog', 'un perro', 'dog-face'], ['cat', 'un gato', 'cat-face'], ['parrot', 'un loro', 'parrot'], ['fish', 'un pez', 'tropical-fish'], ['rabbit', 'un conejo', 'rabbit-face'], ['turtle', 'una tortuga', 'turtle']] };
 
 const SPECS: Record<string, Spec> = {
+  comidas: {
+    entity: { label: 'Comida', icon: '', verb: 'pidió {x}', know: 'pidió algo {x}' },
+    kinds: {
+      plato: { label: 'Plato', icon: '', verb: 'cocinó: {x}', know: 'cocinó un plato {x}' },
+      postre: { label: 'Postre', icon: '', verb: 'eligió de postre: {x}', know: 'eligió un postre {x}' },
+      bebida: { label: 'Bebida', icon: '', verb: 'brindó con: {x}', know: 'brindó con una bebida {x}' },
+    },
+    flavor: PAY,
+  },
+  monumentos: {
+    entity: { label: 'Lugar', icon: '', verb: 'fotografió: {x}', know: 'fotografió un lugar {x}' },
+    kinds: {
+      monumento: { label: 'Monumento', icon: '', verb: 'fotografió: {x}', know: 'fotografió un monumento {x}' },
+      maravilla: { label: 'Maravilla', icon: '', verb: 'recorrió: {x}', know: 'recorrió una maravilla {x}' },
+    },
+    flavor: TRAVEL,
+  },
+  cuerpo: {
+    entity: { label: 'Tema', icon: '', verb: 'estudió: {x}', know: 'estudió una parte del cuerpo {x}' },
+    kinds: {
+      organo: { label: 'Órgano', icon: '', verb: 'estudió: {x}', know: 'estudió un órgano {x}' },
+      hueso: { label: 'Hueso', icon: '', verb: 'estudió: {x}', know: 'estudió un hueso {x}' },
+      parte: { label: 'Parte', icon: '', verb: 'estudió: {x}', know: 'estudió algo del cuerpo {x}' },
+    },
+    flavor: CARRY,
+  },
   historia: {
     entity: { label: 'Personaje', icon: '', verb: 'estudió a {x}', know: 'estudió al personaje {x}' },
     flavor: NOTES,

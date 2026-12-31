@@ -1,0 +1,842 @@
+[
+ {
+  "id": "corazon",
+  "name": "Corazón",
+  "attrs": {},
+  "triviaHints": [
+   "que bombea la sangre",
+   "de cuatro cavidades"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "anatomical-heart"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "cerebro",
+  "name": "Cerebro",
+  "attrs": {},
+  "triviaHints": [
+   "que dirige el sistema nervioso",
+   "de dos hemisferios"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "brain"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "pulmones",
+  "name": "Pulmones",
+  "attrs": {},
+  "triviaHints": [
+   "que intercambian oxígeno",
+   "de tres lóbulos del lado derecho"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lungs"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "higado",
+  "name": "Hígado",
+  "attrs": {},
+  "triviaHints": [
+   "que produce la bilis",
+   "de gran capacidad para regenerarse"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "rinones",
+  "name": "Riñones",
+  "attrs": {},
+  "triviaHints": [
+   "que filtran la sangre",
+   "de donde sale la orina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beans"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "estomago",
+  "name": "Estómago",
+  "attrs": {},
+  "triviaHints": [
+   "que digiere con ácido",
+   "de forma de bolsa bajo el diafragma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pot-of-food"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "piel",
+  "name": "Piel",
+  "attrs": {},
+  "triviaHints": [
+   "que es el órgano más grande",
+   "de tres capas principales"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "person-bowing"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "pancreas",
+  "name": "Páncreas",
+  "attrs": {},
+  "triviaHints": [
+   "que fabrica la insulina",
+   "de una función digestiva y otra hormonal"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "candy"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "intestino-delgado",
+  "name": "Intestino delgado",
+  "attrs": {},
+  "triviaHints": [
+   "que absorbe los nutrientes",
+   "de varios metros enrollados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "knot"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "intestino-grueso",
+  "name": "Intestino grueso",
+  "attrs": {},
+  "triviaHints": [
+   "que reabsorbe agua",
+   "del colon y el recto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hole"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "bazo",
+  "name": "Bazo",
+  "attrs": {},
+  "triviaHints": [
+   "que recicla glóbulos rojos viejos",
+   "del lado izquierdo del abdomen"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "drop-of-blood"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "vesicula",
+  "name": "Vesícula",
+  "attrs": {},
+  "triviaHints": [
+   "que guarda la bilis",
+   "de la que salen los cálculos biliares"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "green-apple"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "vejiga",
+  "name": "Vejiga",
+  "attrs": {},
+  "triviaHints": [
+   "que almacena la orina",
+   "de paredes elásticas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "water-pistol"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "tiroides",
+  "name": "Tiroides",
+  "attrs": {},
+  "triviaHints": [
+   "con forma de mariposa en el cuello",
+   "que regula el metabolismo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "butterfly"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "esofago",
+  "name": "Esófago",
+  "attrs": {},
+  "triviaHints": [
+   "que lleva la comida al estómago",
+   "de un tubo que empuja con ondas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "backhand-index-pointing-down"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "traquea",
+  "name": "Tráquea",
+  "attrs": {},
+  "triviaHints": [
+   "que lleva el aire a los bronquios",
+   "de anillos de cartílago"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cyclone"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "apendice",
+  "name": "Apéndice",
+  "attrs": {},
+  "triviaHints": [
+   "que suele operarse de urgencia",
+   "de forma de gusano junto al colon"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bug"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "amigdalas",
+  "name": "Amígdalas",
+  "attrs": {},
+  "triviaHints": [
+   "que defienden la garganta",
+   "de las anginas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mouth"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "utero",
+  "name": "Útero",
+  "attrs": {},
+  "triviaHints": [
+   "donde se desarrolla el embarazo",
+   "de músculo muy elástico"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "baby"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "diafragma",
+  "name": "Diafragma",
+  "attrs": {},
+  "triviaHints": [
+   "que manda en la respiración",
+   "de músculo que causa el hipo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wind-face"
+  },
+  "kind": "organo"
+ },
+ {
+  "id": "craneo",
+  "name": "Cráneo",
+  "attrs": {},
+  "triviaHints": [
+   "que protege el encéfalo",
+   "de varios huesos soldados"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "skull"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "columna",
+  "name": "Columna",
+  "attrs": {},
+  "triviaHints": [
+   "de vértebras apiladas",
+   "que protege la médula"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ladder"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "costillas",
+  "name": "Costillas",
+  "attrs": {},
+  "triviaHints": [
+   "que forman la caja torácica",
+   "de doce pares"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shield"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "femur",
+  "name": "Fémur",
+  "attrs": {},
+  "triviaHints": [
+   "que es el hueso más largo",
+   "del muslo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bone"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "tibia",
+  "name": "Tibia",
+  "attrs": {},
+  "triviaHints": [
+   "de la parte delantera de la pierna",
+   "que se golpea en la canilla"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "leg"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "perone",
+  "name": "Peroné",
+  "attrs": {},
+  "triviaHints": [
+   "que acompaña a la tibia",
+   "de la cara externa de la pierna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chopsticks"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "humero",
+  "name": "Húmero",
+  "attrs": {},
+  "triviaHints": [
+   "que va del hombro al codo",
+   "del brazo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "flexed-biceps"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "radio",
+  "name": "Radio",
+  "attrs": {},
+  "triviaHints": [
+   "del antebrazo, del lado del pulgar",
+   "que gira para dar vuelta la mano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pinching-hand"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "cubito",
+  "name": "Cúbito",
+  "attrs": {},
+  "triviaHints": [
+   "que forma la punta del codo",
+   "del antebrazo, del lado del meñique"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ok-hand"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "clavicula",
+  "name": "Clavícula",
+  "attrs": {},
+  "triviaHints": [
+   "que une el esternón con el hombro",
+   "de forma de ese"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "key"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "omoplato",
+  "name": "Omóplato",
+  "attrs": {},
+  "triviaHints": [
+   "que es plano y triangular en la espalda",
+   "de donde se mueve el hombro"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wing"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "esternon",
+  "name": "Esternón",
+  "attrs": {},
+  "triviaHints": [
+   "del centro del pecho",
+   "que se presiona al hacer reanimación"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "necktie"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis",
+  "attrs": {},
+  "triviaHints": [
+   "que sostiene la cadera",
+   "de forma de cuenco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chair"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "rotula",
+  "name": "Rótula",
+  "attrs": {},
+  "triviaHints": [
+   "de la rodilla",
+   "que se conoce como choquezuela"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "yellow-circle"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "mandibula",
+  "name": "Mandíbula",
+  "attrs": {},
+  "triviaHints": [
+   "que es el único hueso móvil de la cara",
+   "de los dientes de abajo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tooth"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "estribo",
+  "name": "Estribo",
+  "attrs": {},
+  "triviaHints": [
+   "que es el hueso más chico",
+   "del oído medio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "falanges",
+  "name": "Falanges",
+  "attrs": {},
+  "triviaHints": [
+   "de los dedos",
+   "que son catorce en cada mano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hand-with-fingers-splayed"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "sacro",
+  "name": "Sacro",
+  "attrs": {},
+  "triviaHints": [
+   "de vértebras fusionadas sobre el cóccix",
+   "que cierra la pelvis por detrás"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "peach"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "coccix",
+  "name": "Cóccix",
+  "attrs": {},
+  "triviaHints": [
+   "que es el resto de una cola",
+   "del final de la columna"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "foot"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "hioides",
+  "name": "Hioides",
+  "attrs": {},
+  "triviaHints": [
+   "que no se une a ningún otro hueso",
+   "de forma de herradura en el cuello"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "horse"
+  },
+  "kind": "hueso"
+ },
+ {
+  "id": "ojo",
+  "name": "Ojo",
+  "attrs": {},
+  "triviaHints": [
+   "que capta la luz",
+   "de córnea, iris y retina"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "eye"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "oido",
+  "name": "Oído",
+  "attrs": {},
+  "triviaHints": [
+   "que también controla el equilibrio",
+   "del tímpano y el caracol"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "ear-with-hearing-aid"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "nariz",
+  "name": "Nariz",
+  "attrs": {},
+  "triviaHints": [
+   "que huele y filtra el aire",
+   "de dos fosas separadas por un tabique"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "nose"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "lengua",
+  "name": "Lengua",
+  "attrs": {},
+  "triviaHints": [
+   "que percibe los sabores",
+   "de papilas gustativas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tongue"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "dientes",
+  "name": "Dientes",
+  "attrs": {},
+  "triviaHints": [
+   "de esmalte, lo más duro del cuerpo",
+   "que son 32 en un adulto"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "toothbrush"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "cabello",
+  "name": "Cabello",
+  "attrs": {},
+  "triviaHints": [
+   "de queratina que crece en la cabeza",
+   "que se llena de canas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "person-curly-hair"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "unas",
+  "name": "Uñas",
+  "attrs": {},
+  "triviaHints": [
+   "que protegen la punta de los dedos",
+   "de queratina dura"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "nail-polish"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "sangre",
+  "name": "Sangre",
+  "attrs": {},
+  "triviaHints": [
+   "que transporta oxígeno",
+   "de glóbulos, plaquetas y plasma"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "syringe"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "neurona",
+  "name": "Neurona",
+  "attrs": {},
+  "triviaHints": [
+   "que transmite impulsos eléctricos",
+   "de dendritas y axón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "high-voltage"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "adn",
+  "name": "ADN",
+  "attrs": {},
+  "triviaHints": [
+   "que guarda la información genética",
+   "de doble hélice"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dna"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "globulos-blancos",
+  "name": "Glóbulos blancos",
+  "attrs": {},
+  "triviaHints": [
+   "que combaten infecciones",
+   "del sistema de defensas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "crossed-swords"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "plaquetas",
+  "name": "Plaquetas",
+  "attrs": {},
+  "triviaHints": [
+   "que ayudan a coagular",
+   "de las heridas que dejan de sangrar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "adhesive-bandage"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "musculo-biceps",
+  "name": "Músculo bíceps",
+  "attrs": {},
+  "triviaHints": [
+   "que se marca al flexionar el codo",
+   "de dos cabezas en el brazo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "mechanical-arm"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "gluteo-mayor",
+  "name": "Glúteo mayor",
+  "attrs": {},
+  "triviaHints": [
+   "que es el músculo más voluminoso",
+   "de la cola"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "seat"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "tendon-de-aquiles",
+  "name": "Tendón de Aquiles",
+  "attrs": {},
+  "triviaHints": [
+   "que une el gemelo con el talón",
+   "de nombre tomado de un héroe griego"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "running-shoe"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "ombligo",
+  "name": "Ombligo",
+  "attrs": {},
+  "triviaHints": [
+   "que recuerda el cordón umbilical",
+   "de una cicatriz en la panza"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hollow-red-circle"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "cejas",
+  "name": "Cejas",
+  "attrs": {},
+  "triviaHints": [
+   "que desvían el sudor de los ojos",
+   "de pelitos sobre la mirada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "face-with-raised-eyebrow"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "pupila",
+  "name": "Pupila",
+  "attrs": {},
+  "triviaHints": [
+   "que se agranda en la oscuridad",
+   "del agujero negro en el centro del iris"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "new-moon"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "cuerdas-vocales",
+  "name": "Cuerdas vocales",
+  "attrs": {},
+  "triviaHints": [
+   "que vibran para hablar",
+   "de la laringe"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "microphone"
+  },
+  "kind": "parte"
+ },
+ {
+  "id": "medula-osea",
+  "name": "Médula ósea",
+  "attrs": {},
+  "triviaHints": [
+   "donde se fabrica la sangre",
+   "del interior de algunos huesos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "factory"
+  },
+  "kind": "parte"
+ }
+]

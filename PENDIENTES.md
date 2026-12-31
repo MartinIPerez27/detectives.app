@@ -12,14 +12,14 @@ Lista acordada. Lo marcado ya está publicado.
 ## Categorías
 - [x] Argentina
 - [x] Animales
-- [ ] Comidas del mundo
+- [x] Comidas del mundo
 - [ ] Televisión argentina
 - [ ] Animación y dibujitos
 - [ ] Libros y autores
 - [ ] Arte
-- [ ] Cuerpo humano
+- [x] Cuerpo humano
 - [ ] Autos y motos
-- [ ] Monumentos y maravillas
+- [x] Monumentos y maravillas
 - [ ] Años 80 y 90
 
 ## Contenido
@@ -39,8 +39,6 @@ Lista acordada. Lo marcado ya está publicado.
 - [x] Caso del día
 - [x] Culpable
 - [x] Contrarreloj
-- [ ] Sin errores
-- [ ] Modo fácil para chicos
 
 ## Juegos relacionados
 - [ ] El sospechoso

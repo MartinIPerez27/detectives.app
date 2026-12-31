@@ -22,5 +22,8 @@ export const CATEGORIES: Category[] = [
   { id: 'misterios', name: 'Misterios sin Resolver', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'magnifying-glass-tilted-left', columnNoun: 'Sabueso' },
   { id: 'asesinos_seriales', name: 'Asesinos Seriales', group: 'Misterio y Fe', color: '#3B8EA5', icon: 'card-file-box', columnNoun: 'Perito' },
   { id: 'deportes', name: 'Otros Deportes', group: 'Deportes', color: '#3B8EA5', icon: 'soccer-ball', columnNoun: 'Cronista' },
+  { id: 'comidas', name: 'Comidas del Mundo', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'shallow-pan-of-food', columnNoun: 'Comensal' },
+  { id: 'monumentos', name: 'Monumentos y Maravillas', group: 'Historia y Mundo', color: '#3B8EA5', icon: 'statue-of-liberty', columnNoun: 'Turista' },
+  { id: 'cuerpo', name: 'Cuerpo Humano', group: 'Ciencia y Tecnología', color: '#3B8EA5', icon: 'anatomical-heart', columnNoun: 'Doctor' },
   { id: 'marcas', name: 'Marcas y Logos', group: 'Deportes y Marcas', color: '#C2703D', icon: 'bags', columnNoun: 'Cliente' },
 ];

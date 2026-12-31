@@ -62,7 +62,9 @@ export function mystery(level: Level): Mystery {
       const now = left(statements).length;
       if (now === 1) break;
       const next = left([...statements, s]).length;
-      if (next < now && !(patient && next === 1 && statements.length < wanted - 1)) statements.push(s);
+      // A statement that names the culprit on its own would make the others pointless.
+      const tooStrong = wanted > 1 && (left([s]).length === 1 || (next === 1 && statements.length < wanted - 1));
+      if (next < now && !(patient && tooStrong)) statements.push(s);
     }
   }
   for (let i = statements.length - 1; i >= 0; i--) {

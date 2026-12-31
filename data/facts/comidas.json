@@ -1,0 +1,842 @@
+[
+ {
+  "id": "pizza",
+  "name": "Pizza",
+  "attrs": {},
+  "triviaHints": [
+   "que nació en Nápoles",
+   "de masa al horno con muzzarella"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pizza"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "sushi",
+  "name": "Sushi",
+  "attrs": {},
+  "triviaHints": [
+   "que se prepara con arroz avinagrado",
+   "de Japón con pescado crudo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sushi"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "paella",
+  "name": "Paella",
+  "attrs": {},
+  "triviaHints": [
+   "de arroz con azafrán",
+   "que es típica de Valencia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shallow-pan-of-food"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "tacos",
+  "name": "Tacos",
+  "attrs": {},
+  "triviaHints": [
+   "de tortilla rellena mexicana",
+   "que se comen doblados con la mano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "taco"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "ramen",
+  "name": "Ramen",
+  "attrs": {},
+  "triviaHints": [
+   "de fideos en caldo japonés",
+   "que suele llevar huevo marinado"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "steaming-bowl"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "hamburguesa",
+  "name": "Hamburguesa",
+  "attrs": {},
+  "triviaHints": [
+   "de medallón de carne en pan",
+   "que popularizó la comida rápida"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hamburger"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "lasana",
+  "name": "Lasaña",
+  "attrs": {},
+  "triviaHints": [
+   "de láminas de pasta en capas",
+   "que lleva salsa boloñesa y bechamel"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "spaghetti"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "ceviche",
+  "name": "Ceviche",
+  "attrs": {},
+  "triviaHints": [
+   "de pescado marinado en limón",
+   "que es orgullo del Perú"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fish"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "curry",
+  "name": "Curry",
+  "attrs": {},
+  "triviaHints": [
+   "de salsa especiada de la India",
+   "que se sirve con arroz basmati"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "curry-rice"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "fondue",
+  "name": "Fondue",
+  "attrs": {},
+  "triviaHints": [
+   "de queso fundido suizo",
+   "que se come pinchando pan"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "fondue"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "croissant",
+  "name": "Croissant",
+  "attrs": {},
+  "triviaHints": [
+   "de hojaldre en forma de medialuna",
+   "que se asocia con Francia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "croissant"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "falafel",
+  "name": "Falafel",
+  "attrs": {},
+  "triviaHints": [
+   "de bolitas fritas de garbanzo",
+   "que es popular en Medio Oriente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "falafel"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "goulash",
+  "name": "Goulash",
+  "attrs": {},
+  "triviaHints": [
+   "de carne con pimentón húngaro",
+   "que es el guiso insignia de Hungría"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pot-of-food"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "pad-thai",
+  "name": "Pad thai",
+  "attrs": {},
+  "triviaHints": [
+   "de fideos de arroz salteados",
+   "que es un clásico de Tailandia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chopsticks"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "feijoada",
+  "name": "Feijoada",
+  "attrs": {},
+  "triviaHints": [
+   "de porotos negros con cerdo",
+   "que es el plato nacional de Brasil"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beans"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "kebab",
+  "name": "Kebab",
+  "attrs": {},
+  "triviaHints": [
+   "de carne asada en un pincho giratorio",
+   "que popularizaron los turcos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "meat-on-bone"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "dim-sum",
+  "name": "Dim sum",
+  "attrs": {},
+  "triviaHints": [
+   "de bocados chinos al vapor",
+   "que se acompañan con té"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dumpling"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "cuscus",
+  "name": "Cuscús",
+  "attrs": {},
+  "triviaHints": [
+   "de sémola del norte de África",
+   "que es típico de Marruecos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bowl-with-spoon"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "guacamole",
+  "name": "Guacamole",
+  "attrs": {},
+  "triviaHints": [
+   "de palta pisada",
+   "que se come con nachos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "avocado"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "waffles",
+  "name": "Waffles",
+  "attrs": {},
+  "triviaHints": [
+   "de masa con cuadrícula",
+   "que se cocinan en una plancha doble"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "waffle"
+  },
+  "kind": "plato"
+ },
+ {
+  "id": "tiramisu",
+  "name": "Tiramisú",
+  "attrs": {},
+  "triviaHints": [
+   "de café y queso mascarpone",
+   "que significa algo así como «levantame»"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shortcake"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "brownie",
+  "name": "Brownie",
+  "attrs": {},
+  "triviaHints": [
+   "de chocolate húmedo y cuadrado",
+   "que nació en Estados Unidos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chocolate-bar"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "helado",
+  "name": "Helado",
+  "attrs": {},
+  "triviaHints": [
+   "que se sirve en cucurucho",
+   "de crema batida y congelada"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "soft-ice-cream"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "cheesecake",
+  "name": "Cheesecake",
+  "attrs": {},
+  "triviaHints": [
+   "de queso crema sobre galletas",
+   "que tiene una versión famosa en Nueva York"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "birthday-cake"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "creme-brulee",
+  "name": "Crème brûlée",
+  "attrs": {},
+  "triviaHints": [
+   "de crema con azúcar quemada",
+   "que se rompe con la cuchara"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "custard"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "churros",
+  "name": "Churros",
+  "attrs": {},
+  "triviaHints": [
+   "de masa frita con azúcar",
+   "que en España se mojan en chocolate"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "french-fries"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "baklava",
+  "name": "Baklava",
+  "attrs": {},
+  "triviaHints": [
+   "de masa filo, nueces y miel",
+   "que viene de la cocina otomana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "honey-pot"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "strudel",
+  "name": "Strudel",
+  "attrs": {},
+  "triviaHints": [
+   "de manzana envuelta en masa fina",
+   "que es típico de Austria"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pie"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "macarons",
+  "name": "Macarons",
+  "attrs": {},
+  "triviaHints": [
+   "de almendra y colores pastel",
+   "que son dos tapitas con relleno"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cookie"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "donas",
+  "name": "Donas",
+  "attrs": {},
+  "triviaHints": [
+   "de masa frita con un agujero",
+   "que le encantan a Homero Simpson"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "doughnut"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "panqueques",
+  "name": "Panqueques",
+  "attrs": {},
+  "triviaHints": [
+   "de masa finita a la sartén",
+   "que se rellenan con dulce de leche"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "pancakes"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "gelatina",
+  "name": "Gelatina",
+  "attrs": {},
+  "triviaHints": [
+   "que tiembla en el plato",
+   "de textura blanda y transparente"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "custard"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "alfajor",
+  "name": "Alfajor",
+  "attrs": {},
+  "triviaHints": [
+   "de dos tapas unidas con relleno",
+   "que es un clásico de los kioscos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cupcake"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "mochi",
+  "name": "Mochi",
+  "attrs": {},
+  "triviaHints": [
+   "de arroz glutinoso japonés",
+   "que es una masa muy elástica"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "dango"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "pavlova",
+  "name": "Pavlova",
+  "attrs": {},
+  "triviaHints": [
+   "de merengue con frutas",
+   "que se disputan Australia y Nueva Zelanda"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "strawberry"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "profiteroles",
+  "name": "Profiteroles",
+  "attrs": {},
+  "triviaHints": [
+   "de bolitas de masa rellenas de crema",
+   "que se bañan con chocolate"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lollipop"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "turron",
+  "name": "Turrón",
+  "attrs": {},
+  "triviaHints": [
+   "de miel y almendras",
+   "que aparece en la mesa navideña"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "candy"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "flan",
+  "name": "Flan",
+  "attrs": {},
+  "triviaHints": [
+   "de huevo y leche con caramelo",
+   "que se desmolda dado vuelta"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "egg"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "sorbete",
+  "name": "Sorbete",
+  "attrs": {},
+  "triviaHints": [
+   "de fruta y sin leche",
+   "que refresca entre platos"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "shaved-ice"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "marshmallows",
+  "name": "Marshmallows",
+  "attrs": {},
+  "triviaHints": [
+   "de azúcar esponjosa",
+   "que se doran en la fogata"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cloud"
+  },
+  "kind": "postre"
+ },
+ {
+  "id": "cafe",
+  "name": "Café",
+  "attrs": {},
+  "triviaHints": [
+   "que se hace con granos tostados",
+   "de la cafeína por excelencia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "hot-beverage"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "te-verde",
+  "name": "Té verde",
+  "attrs": {},
+  "triviaHints": [
+   "de hojas sin fermentar",
+   "que se toma mucho en Japón"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "teacup-without-handle"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "vino",
+  "name": "Vino",
+  "attrs": {},
+  "triviaHints": [
+   "de uvas fermentadas",
+   "que se guarda en bodegas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "wine-glass"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "cerveza",
+  "name": "Cerveza",
+  "attrs": {},
+  "triviaHints": [
+   "de cebada y lúpulo",
+   "que se celebra en el Oktoberfest"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beer-mug"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "champan",
+  "name": "Champán",
+  "attrs": {},
+  "triviaHints": [
+   "con burbujas de una región francesa",
+   "que se descorcha para brindar"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "bottle-with-popping-cork"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "mojito",
+  "name": "Mojito",
+  "attrs": {},
+  "triviaHints": [
+   "de ron, menta y lima",
+   "que es un clásico cubano"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tropical-drink"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "margarita",
+  "name": "Margarita",
+  "attrs": {},
+  "triviaHints": [
+   "de tequila con sal en el borde",
+   "que se sirve en copa ancha"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cocktail-glass"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "sake",
+  "name": "Sake",
+  "attrs": {},
+  "triviaHints": [
+   "de arroz fermentado",
+   "que se bebe en Japón en copitas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "sake"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "whisky",
+  "name": "Whisky",
+  "attrs": {},
+  "triviaHints": [
+   "de malta añejada en barrica",
+   "que es emblema de Escocia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tumbler-glass"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "limonada",
+  "name": "Limonada",
+  "attrs": {},
+  "triviaHints": [
+   "de limón, agua y azúcar",
+   "que venden los chicos en las veredas"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "lemon"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "chocolate-caliente",
+  "name": "Chocolate caliente",
+  "attrs": {},
+  "triviaHints": [
+   "de cacao en taza",
+   "que se toma en las fechas patrias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "chocolate-bar"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "licuado",
+  "name": "Licuado",
+  "attrs": {},
+  "triviaHints": [
+   "de fruta batida con leche",
+   "que sale de la licuadora"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "banana"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "agua-de-coco",
+  "name": "Agua de coco",
+  "attrs": {},
+  "triviaHints": [
+   "que sale de un fruto tropical",
+   "de sabor suave y muy hidratante"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "coconut"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "sidra",
+  "name": "Sidra",
+  "attrs": {},
+  "triviaHints": [
+   "de manzana fermentada",
+   "que se asocia con Asturias"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "red-apple"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "horchata",
+  "name": "Horchata",
+  "attrs": {},
+  "triviaHints": [
+   "de chufa o arroz bien fría",
+   "que es famosa en Valencia"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cup-with-straw"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "kombucha",
+  "name": "Kombucha",
+  "attrs": {},
+  "triviaHints": [
+   "de té fermentado con un hongo",
+   "que se puso de moda como bebida sana"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "jar"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "jugo-de-naranja",
+  "name": "Jugo de naranja",
+  "attrs": {},
+  "triviaHints": [
+   "que se exprime en el desayuno",
+   "de un cítrico rico en vitamina C"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "tangerine"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "gaseosa-cola",
+  "name": "Gaseosa cola",
+  "attrs": {},
+  "triviaHints": [
+   "con gas y color caramelo",
+   "que tiene marcas famosas en todo el mundo"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "beverage-box"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "leche",
+  "name": "Leche",
+  "attrs": {},
+  "triviaHints": [
+   "que viene de la vaca",
+   "de color blanco y rica en calcio"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "glass-of-milk"
+  },
+  "kind": "bebida"
+ },
+ {
+  "id": "tequila",
+  "name": "Tequila",
+  "attrs": {},
+  "triviaHints": [
+   "que se destila del agave azul",
+   "de una ciudad de Jalisco"
+  ],
+  "visual": {
+   "type": "icon",
+   "value": "cactus"
+  },
+  "kind": "bebida"
+ }
+]
